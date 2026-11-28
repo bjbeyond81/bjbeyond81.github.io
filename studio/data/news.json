@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T14:11:28Z",
+  "updated": "2026-11-28T20:54:36Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
     {
@@ -10,9 +10,30 @@
       "topic": "AI"
     },
     {
-      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts warn",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "date": "2026-11-28",
+      "topic": "AI"
+    },
+    {
+      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+      "date": "2026-11-28",
+      "topic": "AI"
+    },
+    {
+      "title": "Google told to cease building Belgian datacentre over lack of planning permit",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+      "date": "2026-11-28",
+      "topic": "AI"
+    },
+    {
+      "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
       "date": "2026-11-28",
       "topic": "AI"
     },
@@ -24,16 +45,23 @@
       "topic": "AI"
     },
     {
-      "title": "Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/28/grand-theft-anthropic-gta-fightback-against-ai",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "date": "2026-11-28",
       "topic": "AI"
     },
     {
-      "title": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "date": "2026-11-28",
+      "topic": "AI"
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "date": "2026-11-28",
       "topic": "AI"
     },
@@ -80,13 +108,6 @@
       "topic": "AI"
     },
     {
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "date": "2026-11-26",
-      "topic": "AI"
-    },
-    {
       "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
       "source": "WIRED",
       "url": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
@@ -125,27 +146,6 @@
       "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
       "source": "The Verge",
       "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-      "date": "2026-11-25",
-      "topic": "AI"
-    },
-    {
-      "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-      "date": "2026-11-25",
-      "topic": "AI"
-    },
-    {
-      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "date": "2026-11-25",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
       "date": "2026-11-25",
       "topic": "AI"
     },
