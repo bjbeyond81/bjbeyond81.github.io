@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T14:13:40Z",
+  "updated": "2026-11-29T21:17:39Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
     {
@@ -8,6 +8,20 @@
       "url": "https://gptzero.me/news/claude-ai-watermarking/",
       "date": "2026-11-29",
       "topic": "AI detection"
+    },
+    {
+      "title": "AI may not have a soul, but our encounters with it may transform ours | Letter",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/nov/29/ai-may-not-have-a-soul-but-our-encounters-with-it-may-transform-ours",
+      "date": "2026-11-29",
+      "topic": "AI"
+    },
+    {
+      "title": "This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
+      "date": "2026-11-29",
+      "topic": "AI"
     },
     {
       "title": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
@@ -24,9 +38,9 @@
       "topic": "AI"
     },
     {
-      "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
       "date": "2026-11-29",
       "topic": "AI"
     },
@@ -41,13 +55,6 @@
       "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
       "source": "The Verge",
       "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "date": "2026-11-28",
-      "topic": "AI"
-    },
-    {
-      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
       "date": "2026-11-28",
       "topic": "AI"
     },
@@ -104,13 +111,6 @@
       "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
       "source": "The Verge",
       "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "date": "2026-11-26",
-      "topic": "AI"
-    },
-    {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
       "date": "2026-11-26",
       "topic": "AI"
     },
