@@ -240,6 +240,24 @@
  "substack": [
   {
    "platform": "Substack",
+   "url": "https://bjbeyond.substack.com/p/a-machine-that-always-agrees-is-not",
+   "title": "A machine that always agrees is not a judge",
+   "date": "2026-11-28",
+   "dek": "In November I published an essay on HackerNoon about the biggest lie of the AI era. My book 22 is what that lie looks like when you live with it.",
+   "image": "https://substackcdn.com/image/fetch/$s_!Y-m2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b8d1e10-0032-4b3c-befb-0820fd0826ab_1280x720.jpeg",
+   "minutes": 4
+  },
+  {
+   "platform": "Substack",
+   "url": "https://bjbeyond.substack.com/p/a-machine-agreed-with-me-for-seven",
+   "title": "A machine agreed with me for seven months",
+   "date": "2026-11-28",
+   "dek": "My book 22 is coming out. It’s about what happens to judgment when you ask a chat to confirm you.",
+   "image": "https://substackcdn.com/image/fetch/$s_!rTXu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F39777cd4-00c7-4f7a-8f26-0cfa47911491_1280x720.jpeg",
+   "minutes": 2
+  },
+  {
+   "platform": "Substack",
    "url": "https://bjbeyond.substack.com/p/i-primi-22-ricevono-ventidue",
    "title": "I primi 22 ricevono Ventidue",
    "date": "2026-11-21",

@@ -1,7 +1,45 @@
 {
-  "updated": "2026-11-28T20:54:36Z",
-  "count": 26,
+  "updated": "2026-11-29T14:13:40Z",
+  "count": 28,
   "articles": [
+    {
+      "id": "a-machine-that-always-agrees-is-not",
+      "title": "A machine that always agrees is not a judge",
+      "date": "2026-11-28",
+      "dek": "In November I published an essay on HackerNoon about the biggest lie of the AI era. My book 22 is what that lie looks like when you live with it.",
+      "minutes": 4,
+      "image": "https://substackcdn.com/image/fetch/$s_!Y-m2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b8d1e10-0032-4b3c-befb-0820fd0826ab_1280x720.jpeg",
+      "lang": "en",
+      "links": [
+        {
+          "platform": "Substack",
+          "url": "https://bjbeyond.substack.com/p/a-machine-that-always-agrees-is-not",
+          "date": "2026-11-28"
+        }
+      ],
+      "platforms": [
+        "Substack"
+      ]
+    },
+    {
+      "id": "a-machine-agreed-with-me-for-seven",
+      "title": "A machine agreed with me for seven months",
+      "date": "2026-11-28",
+      "dek": "My book 22 is coming out. It’s about what happens to judgment when you ask a chat to confirm you.",
+      "minutes": 2,
+      "image": "https://substackcdn.com/image/fetch/$s_!rTXu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F39777cd4-00c7-4f7a-8f26-0cfa47911491_1280x720.jpeg",
+      "lang": "en",
+      "links": [
+        {
+          "platform": "Substack",
+          "url": "https://bjbeyond.substack.com/p/a-machine-agreed-with-me-for-seven",
+          "date": "2026-11-28"
+        }
+      ],
+      "platforms": [
+        "Substack"
+      ]
+    },
     {
       "id": "the-night-i-asked-a-machine-which-posts-to-delete",
       "title": "The Night I Asked a Machine Which Posts to Delete",
