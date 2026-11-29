@@ -1,1 +1,101 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Liquid Glass Christmas Tree · BJ Beyond</title><style>body{margin:0;background:#080e18;color:#eee;font:16px system-ui;text-align:center}h1{font:26px Georgia;color:#e8c879}button,input,select{font:inherit;padding:12px;border:1px solid #b89a56;border-radius:10px;background:#172333;color:white;margin:5px}canvas{width:min(90vw,340px);height:auto;touch-action:none;border-radius:20px;border:1px solid #b89a56}small{display:block;margin:12px}#preview img{max-width:90vw;max-height:65vh}</style><h1>Liquid Glass Christmas Tree</h1><p>BJ Beyond · iPhone Wallpaper Studio</p><section id="gate"><input id="code" placeholder="Access code / Codice"><button id="unlock">Unlock / Sblocca</button><p id="error"></p></section><main id="studio" hidden><canvas id="c" width="450" height="960"></canvas><div><select id="scene"><option>Golden glass</option><option>Moonlight silver</option><option>Emerald glass</option><option>Ice blue</option></select></div><select id="size"><option>1290×2796</option><option>1179×2556</option><option>1320×2868</option><option>1206×2622</option></select><button id="save">Save / Salva PNG</button><small>Drag to move the tree · Trascina per muovere l'albero</small><small>Exported wallpapers are still images · Sfondi statici</small><div id="preview"></div></main><script>const $=id=>document.getElementById(id),c=$('c');let offset=0,active=false;const snow=Array.from({length:180},(_,i)=>[Math.sin(i*127.1)*.5+.5,Math.sin(i*311.7)*.5+.5,1+(i%5),.03+(i%7)*.01]);function draw(canvas,t){const g=canvas.getContext('2d'),w=canvas.width,h=canvas.height;g.setTransform(w/450,0,0,h/960,0,0);let k=$('scene').selectedIndex,colors=['#ffd28a','#e0eaff','#65ffc1','#8edfff'],a=colors[k],bg=g.createLinearGradient(0,0,0,960);bg.addColorStop(0,['#061923','#101a35','#04251e','#092940'][k]);bg.addColorStop(1,'#02060d');g.fillStyle=bg;g.fillRect(0,0,450,960);for(let i=0;i<180;i++){let [x,y,r,v]=snow[i];g.fillStyle='rgba(230,245,255,'+(.15+i%5*.11)+')';g.beginPath();g.arc(x*450,((y+t*v)%1)*960,r*.6,0,7);g.fill()}g.save();g.translate(225+offset,0);for(let j=0;j<10;j++){let y=230+j*48,b=12+j*15;let grad=g.createLinearGradient(-b,y,b,y+100);grad.addColorStop(0,'#ffffffaa');grad.addColorStop(.24,'#ffffff10');grad.addColorStop(.55,a+'66');grad.addColorStop(.8,'#ffffffbb');grad.addColorStop(1,a+'22');g.beginPath();g.moveTo(0,y-70);g.bezierCurveTo(-b*.3,y+15,-b,y+36,-b,y+65);g.quadraticCurveTo(0,y+95,b,y+65);g.bezierCurveTo(b,y+36,b*.3,y+15,0,y-70);g.fillStyle=grad;g.fill();g.strokeStyle=a;g.lineWidth=1.5;g.shadowColor=a;g.shadowBlur=8;g.stroke();g.shadowBlur=0;for(let i=0;i<13;i++){let x=Math.sin(i*13+j*9)*b*.8,yy=y+35+Math.cos(i*7)*22;g.globalAlpha=.55+.45*Math.sin(t*3+i+j);g.fillStyle=a;g.shadowColor=a;g.shadowBlur=12;g.beginPath();g.arc(x,yy,2.1,0,7);g.fill();g.shadowBlur=0;g.globalAlpha=1}}g.fillStyle=a;g.shadowColor=a;g.shadowBlur=25;g.beginPath();for(let i=0;i<10;i++){let r=i%2?7:19,ang=i*Math.PI/5-Math.PI/2;g.lineTo(Math.cos(ang)*r,150+Math.sin(ang)*r)}g.closePath();g.fill();g.restore()}function loop(t){if(active)draw(c,t/1000);requestAnimationFrame(loop)}requestAnimationFrame(loop);$('unlock').onclick=()=>{if($('code').value.replace(/\s/g,'').toUpperCase()==='NATALE2026'){$('gate').hidden=true;$('studio').hidden=false;active=true}else $('error').textContent='Invalid code / Codice errato'};c.onpointerdown=e=>c.setPointerCapture(e.pointerId);c.onpointermove=e=>{if(c.hasPointerCapture(e.pointerId))offset=Math.max(-65,Math.min(65,(e.clientX-c.getBoundingClientRect().left)/c.clientWidth*450-225))};$('save').onclick=()=>{let [w,h]=$('size').value.split('×').map(Number),out=document.createElement('canvas');out.width=w;out.height=h;draw(out,performance.now()/1000);out.toBlob(blob=>{let url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='BJ-Beyond-Christmas-'+w+'x'+h+'.png';a.textContent='Download PNG';let img=new Image();img.src=url;$('preview').replaceChildren(a,document.createElement('br'),img);a.click()},'image/png')};if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});</script></html>
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101713">
+  <meta name="description" content="30 wallpaper natalizi Liquid Glass per iPhone. Scegli una palette ed esporta in PNG, JPG o ZIP.">
+  <title>Liquid Glass Christmas Tree · BJ Beyond</title>
+  <link rel="stylesheet" href="./studio.css">
+  <script src="./art.js" defer></script>
+  <script src="./studio.js" defer></script>
+</head>
+<body>
+  <header class="top shell">
+    <a class="brand" href="./"><span aria-hidden="true">✦</span> BJ BEYOND</a>
+    <nav aria-label="Studio">
+      <a href="#gallery" data-copy="gallery">Galleria</a>
+      <button type="button" class="lang" id="language" lang="en" aria-label="View in English">EN</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero shell" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow" data-copy="eyebrow">COLLEZIONE WALLPAPER PER IPHONE</p>
+        <h1 id="title">Liquid Glass<br><em>Christmas Tree</em></h1>
+        <p class="intro" data-copy="intro">Trenta interpretazioni di un albero di Natale in vetro, dalle notti dorate alle aurore di ghiaccio. Scegli lo sfondo per il tuo iPhone e scaricalo nella misura che preferisci.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#gallery" data-copy="explore">Esplora i 30 wallpaper ↓</a>
+          <button type="button" class="button secondary" id="hero-collection" data-copy="collection">Scarica la collezione</button>
+        </div>
+      </div>
+      <div class="hero-art">
+        <button id="featured" type="button" class="feature-frame" aria-label="Apri l’anteprima del wallpaper in evidenza">
+          <canvas id="hero-wallpaper" width="530" height="920" aria-hidden="true"></canvas>
+        </button>
+        <div class="feature-label"><span data-copy="featured">IN EVIDENZA</span><span id="feature-name"></span></div>
+      </div>
+    </section>
+
+    <section class="gallery shell" id="gallery" aria-labelledby="gallery-title">
+      <div class="gallery-heading">
+        <h2 id="gallery-title" data-copy="wallpapers">I wallpaper</h2>
+        <button type="button" class="button secondary" id="selected-download" disabled></button>
+      </div>
+      <div class="gallery-controls">
+        <div class="filters" id="filters" role="group" aria-label="Filtra per palette"></div>
+        <p id="result-count" aria-live="polite"></p>
+      </div>
+      <div class="grid" id="wallpapers"></div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <span>✦ &nbsp; BJ Beyond</span><span data-copy="footer">Liquid Glass Christmas Tree · Wallpaper per iPhone</span>
+  </footer>
+
+  <dialog id="export-dialog" aria-labelledby="export-title">
+    <div class="dialog-body">
+      <button type="button" id="close-dialog" class="close" aria-label="Chiudi">×</button>
+      <div class="dialog-art">
+        <canvas id="preview-wallpaper" width="300" height="652" aria-hidden="true"></canvas>
+        <label id="position-row"><span data-copy="position">Posizione orizzontale</span>
+          <input id="position" type="range" min="-56" max="56" value="0">
+        </label>
+      </div>
+      <div class="dialog-copy">
+        <h2 id="export-title"></h2>
+        <p id="export-details"></p>
+        <div class="export-options">
+          <label><span data-copy="resolution">Risoluzione</span>
+            <select id="resolution">
+              <option value="1290x2796">1290 × 2796</option>
+              <option value="1179x2556">1179 × 2556</option>
+              <option value="1320x2868">1320 × 2868</option>
+              <option value="1206x2622">1206 × 2622</option>
+              <option value="1080x2340">1080 × 2340</option>
+              <option value="750x1624">750 × 1624</option>
+            </select>
+          </label>
+          <label><span data-copy="format">Formato</span>
+            <select id="format"><option value="png">PNG</option><option value="jpg">JPG</option></select>
+          </label>
+        </div>
+        <form id="access-form">
+          <label for="access-code" data-copy="accessCode">Codice di accesso Etsy</label>
+          <div class="access-row">
+            <input id="access-code" type="text" required autocomplete="off" autocapitalize="characters" spellcheck="false">
+            <button class="button secondary" data-copy="unlock">Sblocca</button>
+          </div>
+          <p id="access-error" role="alert"></p>
+        </form>
+        <button type="button" class="button primary" id="download" disabled></button>
+        <progress id="progress" hidden></progress>
+        <p id="download-status" role="status"></p>
+        <a id="ready-download" class="button secondary" hidden></a>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
