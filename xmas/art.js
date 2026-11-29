@@ -244,7 +244,17 @@ function renderArtwork(canvas, artwork, offset = 0) {
   const random = randomFrom(artwork.seed);
   ctx.save();
   ctx.setTransform(canvas.width / artWidth, 0, 0, canvas.height / artHeight, 0, 0);
-  drawLandscape(ctx, artwork.palette, artwork.design, random);
-  drawTree(ctx, artwork.palette, artwork.design, offset, random);
+  if (artwork.draw) {
+    if (artwork.image) {
+      const zoom = 1 + Math.abs(offset) / artWidth * 2;
+      ctx.drawImage(artwork.image, (artWidth - artWidth * zoom) / 2 + offset,
+        (artHeight - artHeight * zoom) / 2, artWidth * zoom, artHeight * zoom);
+    } else {
+      renderSubject(ctx, artwork, offset, random);
+    }
+  } else {
+    drawLandscape(ctx, artwork.palette, artwork.design, random);
+    drawTree(ctx, artwork.palette, artwork.design, offset, random);
+  }
   ctx.restore();
 }

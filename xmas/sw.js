@@ -1,7 +1,7 @@
 'use strict';
 
-const cacheName = 'xmas-studio-v2';
-const appFiles = ['', 'index.html', 'studio.css', 'art.js', 'studio.js']
+const cacheName = 'xmas-studio-v3';
+const appFiles = ['', 'index.html', 'studio.css', 'art.js', 'subjects.js', 'studio.js', 'crystal-reindeer.webp']
   .map(path => new URL(path || './', self.registration.scope).href);
 
 self.addEventListener('install', event => {

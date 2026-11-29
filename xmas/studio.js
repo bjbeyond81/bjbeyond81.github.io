@@ -2,15 +2,16 @@
 
 const copy = {
   it: {
-    gallery: 'Galleria', eyebrow: 'COLLEZIONE WALLPAPER PER IPHONE',
-    intro: 'Trenta interpretazioni di un albero di Natale in vetro, dalle notti dorate alle aurore di ghiaccio. Scegli lo sfondo per il tuo iPhone e scaricalo nella misura che preferisci.',
-    explore: 'Esplora i 30 wallpaper ↓', collection: 'Scarica la collezione', featured: 'IN EVIDENZA',
-    wallpapers: 'I wallpaper', footer: 'Liquid Glass Christmas Tree · Wallpaper per iPhone',
-    all: 'Tutti', filters: 'Filtra per palette', count: n => `${n} wallpaper`,
+    gallery: 'Galleria', eyebrow: '60 WALLPAPER PER IPHONE',
+    intro: 'Renne di cristallo, slitte sotto la luna e boschi illuminati. Scegli il tuo Natale in vetro e portalo sulla schermata di blocco.',
+    explore: 'Esplora 60 wallpaper ↓', collection: 'Scarica la collezione', previous: 'Wallpaper precedente', next: 'Wallpaper successivo',
+    wallpapers: 'I wallpaper', footer: 'Liquid Glass Christmas · Wallpaper per iPhone',
+    all: 'Tutti', new: 'Nuovi soggetti', trees: 'Alberi di Natale', collections: 'Collezioni',
+    allCategories: 'Tutte le categorie', categories: 'Categorie', allPalettes: 'Tutte', paletteLabel: 'Palette', reset: 'Azzera filtri', count: n => `${n} wallpaper`,
     picked: n => `Scarica selezione (${n})`, pick: name => `Includi ${name} nella selezione`,
     preview: name => `Apri l’anteprima di ${name}`, selection: 'La tua selezione',
     zipDetails: n => `${n} wallpaper in un unico ZIP. Scegli un formato e una risoluzione per l’intero archivio.`,
-    singleDetails: 'Scegli formato e risoluzione. Usa il cursore o trascina l’albero per spostarlo. Il wallpaper scaricato è un’immagine statica.',
+    singleDetails: 'Scegli formato e risoluzione. Usa il cursore o trascina il soggetto per spostarlo. Il wallpaper scaricato è un’immagine statica.',
     resolution: 'Risoluzione', format: 'Formato', position: 'Posizione orizzontale',
     accessCode: 'Codice di accesso Etsy', unlock: 'Sblocca', invalid: 'Codice errato. Controlla il PDF di Etsy.',
     downloadImage: 'Scarica immagine', downloadZip: 'Scarica ZIP', close: 'Chiudi',
@@ -19,15 +20,16 @@ const copy = {
     failed: 'Il file non è stato generato. Riprova o scegli una risoluzione più bassa.'
   },
   en: {
-    gallery: 'Gallery', eyebrow: 'IPHONE WALLPAPER COLLECTION',
-    intro: 'Thirty takes on a glass Christmas tree, from golden nights to icy auroras. Pick your iPhone wallpaper and download it in the size you prefer.',
-    explore: 'Explore all 30 wallpapers ↓', collection: 'Download the collection', featured: 'FEATURED',
-    wallpapers: 'The wallpapers', footer: 'Liquid Glass Christmas Tree · iPhone wallpapers',
-    all: 'All', filters: 'Filter by palette', count: n => `${n} wallpaper${n === 1 ? '' : 's'}`,
+    gallery: 'Gallery', eyebrow: '60 IPHONE WALLPAPERS',
+    intro: 'Crystal reindeer, moonlit sleighs and illuminated woodland. Bring a little Christmas glass to your iPhone lock screen.',
+    explore: 'Explore 60 wallpapers ↓', collection: 'Download the collection', previous: 'Previous wallpaper', next: 'Next wallpaper',
+    wallpapers: 'The wallpapers', footer: 'Liquid Glass Christmas · iPhone wallpapers',
+    all: 'All', new: 'New subjects', trees: 'Christmas trees', collections: 'Collections',
+    allCategories: 'All categories', categories: 'Categories', allPalettes: 'All', paletteLabel: 'Palette', reset: 'Clear filters', count: n => `${n} wallpaper${n === 1 ? '' : 's'}`,
     picked: n => `Download selection (${n})`, pick: name => `Include ${name} in your selection`,
     preview: name => `Preview ${name}`, selection: 'Your selection',
     zipDetails: n => `${n} wallpapers in one ZIP. Pick one format and resolution for the whole archive.`,
-    singleDetails: 'Pick a file format and size. Use the slider or drag the tree to move it. The downloaded wallpaper is a still image.',
+    singleDetails: 'Pick a file format and size. Use the slider or drag the subject to move it. The downloaded wallpaper is a still image.',
     resolution: 'Resolution', format: 'Format', position: 'Horizontal position',
     accessCode: 'Etsy access code', unlock: 'Unlock', invalid: 'Invalid code. Check your Etsy PDF.',
     downloadImage: 'Download image', downloadZip: 'Download ZIP', close: 'Close',
@@ -46,7 +48,11 @@ previewBase.height = preview.height;
 const previewContext = preview.getContext('2d', { alpha: false });
 const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
 const selected = new Set();
-const featured = artworks[0];
+const galleryArt = [...subjectArtworks, ...designs.flatMap(design => artworks.filter(artwork => artwork.design === design))];
+const reindeer = subjectArtworks[0];
+const spotlight = ['reindeer', 'santa', 'snow-globe', 'snowflake', 'gold-solstice']
+  .map(id => galleryArt.find(artwork => artwork.id === id));
+let featuredIndex = 0;
 
 function readPreference(key) {
   try { return sessionStorage.getItem(`xmas-${key}`); } catch { return null; }
@@ -59,6 +65,8 @@ function savePreference(key, value) {
 let locale = readPreference('language') === 'en' ? 'en' : 'it';
 let unlocked = readPreference('unlocked') === 'yes';
 let paletteFilter = 'all';
+let categoryFilter = 'all';
+let collectionFilter = 'all';
 let exportRequest;
 let busy = false;
 let invalidCode = false;
@@ -72,14 +80,14 @@ function localized() {
 }
 
 function artworkName(artwork) {
-  return `${artwork.design[locale]} · ${artwork.palette[locale]}`;
+  return artwork[locale] || `${artwork.design[locale]} · ${artwork.palette[locale]}`;
 }
 
 const thumbnails = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
   for (const entry of entries) {
     if (entry.isIntersecting) {
       const canvas = entry.target;
-      renderArtwork(canvas, artworks.find(artwork => artwork.id === canvas.dataset.artwork));
+      renderArtwork(canvas, galleryArt.find(artwork => artwork.id === canvas.dataset.artwork));
       thumbnails.unobserve(canvas);
     }
   }
@@ -118,34 +126,66 @@ function createCard(artwork) {
   if (thumbnails) thumbnails.observe(thumbnail);
   else renderArtwork(thumbnail, artwork);
 
-  return { artwork, card, button, name, input };
+  return { artwork, card, button, name, input, thumbnail };
 }
 
-const cards = designs.flatMap(design => artworks.filter(artwork => artwork.design === design)).map(createCard);
+const cards = galleryArt.map(createCard);
 $('wallpapers').append(...cards.map(entry => entry.card));
-const filterButtons = [{ id: 'all' }, ...palettes].map(palette => {
-  const button = document.createElement('button');
-  button.className = 'filter';
-  button.type = 'button';
-  button.addEventListener('click', () => {
-    paletteFilter = palette.id;
-    updateFilter();
+
+function createFilters(container, options, select) {
+  return options.map(option => {
+    const button = document.createElement('button');
+    button.className = 'filter';
+    button.type = 'button';
+    button.addEventListener('click', () => {
+      select(option.id);
+      updateFilter();
+    });
+    $(container).append(button);
+    return { option, button };
   });
-  $('filters').append(button);
-  return { palette, button };
+}
+
+const collectionButtons = createFilters('collections', ['all', 'new', 'trees'].map(id => ({ id })), id => {
+  collectionFilter = id;
+  categoryFilter = 'all';
+});
+const categoryButtons = createFilters('categories', [{ id: 'all' }, ...subjectCategories], id => {
+  categoryFilter = id;
+});
+const paletteOptions = [{ id: 'all' }, ...palettes].map(palette => {
+  const option = document.createElement('option');
+  option.value = palette.id;
+  $('palette-filter').append(option);
+  return { palette, option };
 });
 
 function updateFilter() {
   let count = 0;
-  for (const entry of cards) {
-    const visible = paletteFilter === 'all' || entry.artwork.palette.id === paletteFilter;
-    entry.card.hidden = !visible;
-    if (visible) count += 1;
+  for (const { card, artwork } of cards) {
+    const inCollection = collectionFilter === 'all' || (collectionFilter === 'new' ? artwork.category : !artwork.category);
+    const inCategory = categoryFilter === 'all' || artwork.category === categoryFilter;
+    const inPalette = paletteFilter === 'all' || artwork.palette.id === paletteFilter;
+    card.hidden = !(inCollection && inCategory && inPalette);
+    if (!card.hidden) count += 1;
   }
-  for (const { palette, button } of filterButtons) {
-    button.setAttribute('aria-pressed', String(palette.id === paletteFilter));
+  for (const { option, button } of collectionButtons) {
+    button.setAttribute('aria-pressed', String(option.id === collectionFilter));
   }
+  for (const { option, button } of categoryButtons) {
+    button.setAttribute('aria-pressed', String(option.id === categoryFilter));
+  }
+  $('categories').hidden = collectionFilter === 'trees';
+  $('palette-filter').value = paletteFilter;
   $('result-count').textContent = localized().count(count);
+  $('reset-filters').hidden = count !== 0;
+}
+
+function updateSpotlight() {
+  const artwork = spotlight[featuredIndex];
+  $('feature-name').textContent = artworkName(artwork);
+  $('featured').setAttribute('aria-label', localized().preview(artworkName(artwork)));
+  renderArtwork($('hero-wallpaper'), artwork);
 }
 
 function updateSelection() {
@@ -160,15 +200,19 @@ function updateLanguage() {
   $('language').lang = locale === 'it' ? 'en' : 'it';
   $('language').setAttribute('aria-label', locale === 'it' ? 'View in English' : 'Leggi in italiano');
   for (const element of document.querySelectorAll('[data-copy]')) element.textContent = text[element.dataset.copy];
-  $('feature-name').textContent = artworkName(featured);
-  $('featured').setAttribute('aria-label', text.preview(artworkName(featured)));
+  $('previous-feature').setAttribute('aria-label', text.previous);
+  $('next-feature').setAttribute('aria-label', text.next);
+  updateSpotlight();
   for (const { artwork, button, name, input } of cards) {
     name.textContent = artworkName(artwork);
     button.setAttribute('aria-label', text.preview(artworkName(artwork)));
     input.setAttribute('aria-label', text.pick(artworkName(artwork)));
   }
-  $('filters').setAttribute('aria-label', text.filters);
-  for (const { palette, button } of filterButtons) button.textContent = palette[locale] || text.all;
+  $('collections').setAttribute('aria-label', text.collections);
+  $('categories').setAttribute('aria-label', text.categories);
+  for (const { option, button } of collectionButtons) button.textContent = text[option.id];
+  for (const { option, button } of categoryButtons) button.textContent = option[locale] || text.allCategories;
+  for (const { palette, option } of paletteOptions) option.textContent = palette[locale] || text.allPalettes;
   updateFilter();
   updateSelection();
   if (dialog.open) updateDialog();
@@ -250,6 +294,7 @@ function openExport(mode, list) {
 }
 
 async function imageFile(canvas, artwork, width, height, extension, offset) {
+  if (artwork === reindeer) await reindeerReady;
   canvas.width = width;
   canvas.height = height;
   renderArtwork(canvas, artwork, offset);
@@ -357,10 +402,25 @@ $('language').addEventListener('click', () => {
   savePreference('language', locale);
   updateLanguage();
 });
-$('featured').addEventListener('click', () => openExport('single', [featured]));
-$('hero-collection').addEventListener('click', () => openExport('collection', artworks));
+$('featured').addEventListener('click', () => openExport('single', [spotlight[featuredIndex]]));
+for (const [id, direction] of [['previous-feature', -1], ['next-feature', 1]]) {
+  $(id).addEventListener('click', () => {
+    featuredIndex = (featuredIndex + direction + spotlight.length) % spotlight.length;
+    updateSpotlight();
+  });
+}
+$('palette-filter').addEventListener('change', () => {
+  paletteFilter = $('palette-filter').value;
+  updateFilter();
+});
+$('reset-filters').addEventListener('click', () => {
+  collectionFilter = categoryFilter = paletteFilter = 'all';
+  updateFilter();
+  collectionButtons[0].button.focus();
+});
+$('hero-collection').addEventListener('click', () => openExport('collection', galleryArt));
 $('selected-download').addEventListener('click', () => {
-  const list = artworks.filter(artwork => selected.has(artwork.id));
+  const list = galleryArt.filter(artwork => selected.has(artwork.id));
   if (list.length) openExport('selection', list);
 });
 $('close-dialog').addEventListener('click', () => {
@@ -397,6 +457,20 @@ preview.addEventListener('pointermove', event => {
 });
 $('download').addEventListener('click', download);
 
-renderArtwork($('hero-wallpaper'), featured);
+const reindeerReady = new Promise(resolve => {
+  const image = new Image();
+  image.onload = () => {
+    reindeer.image = image;
+    if (spotlight[featuredIndex] === reindeer) updateSpotlight();
+    const { thumbnail } = cards[0];
+    renderArtwork(thumbnail, reindeer);
+    thumbnails?.unobserve(thumbnail);
+    if (dialog.open && exportRequest.list[0] === reindeer) updatePreview();
+    resolve();
+  };
+  image.onerror = () => resolve();
+  image.src = './crystal-reindeer.webp';
+});
+
 updateLanguage();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(console.warn);

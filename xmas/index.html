@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101713">
-  <meta name="description" content="30 wallpaper natalizi Liquid Glass per iPhone. Scegli una palette ed esporta in PNG, JPG o ZIP.">
-  <title>Liquid Glass Christmas Tree · BJ Beyond</title>
+  <meta name="description" content="60 wallpaper natalizi Liquid Glass per iPhone: renne di cristallo, Babbo Natale, paesaggi innevati e alberi. Scegli ed esporta in PNG, JPG o ZIP.">
+  <title>Liquid Glass Christmas · 60 wallpaper per iPhone | BJ Beyond</title>
   <link rel="stylesheet" href="./studio.css">
   <script src="./art.js" defer></script>
+  <script src="./subjects.js" defer></script>
   <script src="./studio.js" defer></script>
 </head>
 <body>
@@ -22,19 +23,23 @@
   <main>
     <section class="hero shell" aria-labelledby="title">
       <div class="hero-copy">
-        <p class="eyebrow" data-copy="eyebrow">COLLEZIONE WALLPAPER PER IPHONE</p>
-        <h1 id="title">Liquid Glass<br><em>Christmas Tree</em></h1>
-        <p class="intro" data-copy="intro">Trenta interpretazioni di un albero di Natale in vetro, dalle notti dorate alle aurore di ghiaccio. Scegli lo sfondo per il tuo iPhone e scaricalo nella misura che preferisci.</p>
+        <p class="eyebrow" data-copy="eyebrow">60 WALLPAPER PER IPHONE</p>
+        <h1 id="title">Liquid Glass<br><em>Christmas</em></h1>
+        <p class="intro" data-copy="intro">Renne di cristallo, slitte sotto la luna e boschi illuminati. Scegli il tuo Natale in vetro e portalo sulla schermata di blocco.</p>
         <div class="hero-actions">
-          <a class="button primary" href="#gallery" data-copy="explore">Esplora i 30 wallpaper ↓</a>
+          <a class="button primary" href="#gallery" data-copy="explore">Esplora 60 wallpaper ↓</a>
           <button type="button" class="button secondary" id="hero-collection" data-copy="collection">Scarica la collezione</button>
         </div>
       </div>
       <div class="hero-art">
         <button id="featured" type="button" class="feature-frame" aria-label="Apri l’anteprima del wallpaper in evidenza">
-          <canvas id="hero-wallpaper" width="530" height="920" aria-hidden="true"></canvas>
+          <canvas id="hero-wallpaper" width="450" height="976" aria-hidden="true"></canvas>
         </button>
-        <div class="feature-label"><span data-copy="featured">IN EVIDENZA</span><span id="feature-name"></span></div>
+        <div class="feature-label">
+          <button type="button" class="feature-arrow" id="previous-feature" aria-label="Wallpaper precedente">←</button>
+          <span id="feature-name" aria-live="polite"></span>
+          <button type="button" class="feature-arrow" id="next-feature" aria-label="Wallpaper successivo">→</button>
+        </div>
       </div>
     </section>
 
@@ -44,15 +49,20 @@
         <button type="button" class="button secondary" id="selected-download" disabled></button>
       </div>
       <div class="gallery-controls">
-        <div class="filters" id="filters" role="group" aria-label="Filtra per palette"></div>
+        <div class="filters collections" id="collections" role="group" aria-label="Collezioni"></div>
         <p id="result-count" aria-live="polite"></p>
       </div>
+      <div class="detail-filters">
+        <div class="filters" id="categories" role="group" aria-label="Filtra per soggetto"></div>
+        <label class="palette-label" for="palette-filter"><span data-copy="paletteLabel">Palette</span> <select id="palette-filter"></select></label>
+      </div>
       <div class="grid" id="wallpapers"></div>
+      <button type="button" id="reset-filters" class="button secondary" data-copy="reset" hidden>Azzera filtri</button>
     </section>
   </main>
 
   <footer class="shell footer">
-    <span>✦ &nbsp; BJ Beyond</span><span data-copy="footer">Liquid Glass Christmas Tree · Wallpaper per iPhone</span>
+    <span>✦ &nbsp; BJ Beyond</span><span data-copy="footer">Liquid Glass Christmas · Wallpaper per iPhone</span>
   </footer>
 
   <dialog id="export-dialog" aria-labelledby="export-title">

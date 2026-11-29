@@ -14,7 +14,7 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0;
   color: var(--paper);
-  background: radial-gradient(ellipse 1000px 620px at 84% 9%, #203427 0%, transparent 65%), var(--bg);
+  background: radial-gradient(ellipse 1000px 860px at 76% 4%, #243c2d 0%, transparent 69%), var(--bg);
 }
 button, input, select { font: inherit; }
 button { cursor: pointer; }
@@ -29,7 +29,7 @@ a { color: inherit; text-decoration: none; }
 .top nav { gap: 25px; color: var(--muted); font-size: 14px; }
 .lang { min-height: 40px; padding: 0 12px; color: var(--paper); border: 1px solid var(--line); background: #111913; border-radius: 5px; }
 .hero { display: grid; grid-template-columns: 1fr minmax(290px, 470px); align-items: center; gap: clamp(32px, 7vw, 105px); padding-block: 52px 64px; }
-.eyebrow, .feature-label { text-transform: uppercase; color: var(--gold); letter-spacing: .18em; font-size: 11px; font-weight: 700; }
+.eyebrow { text-transform: uppercase; color: var(--gold); letter-spacing: .18em; font-size: 11px; font-weight: 700; }
 h1, h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; margin: 0; }
 h1 { margin: 20px 0 24px; font-size: clamp(55px, 7.3vw, 114px); line-height: .94; letter-spacing: -.057em; }
 h1 em { display: inline-block; white-space: nowrap; color: var(--gold); font-weight: 400; }
@@ -43,12 +43,18 @@ h1 em { display: inline-block; white-space: nowrap; color: var(--gold); font-wei
 .hero-art { padding: 11px; border: 1px solid #68735c; border-radius: 250px 250px 10px 10px; background: #26352b; justify-self: center; width: min(100%, 365px); box-shadow: 0 20px 75px #0005; }
 .feature-frame { display: block; width: 100%; height: clamp(330px, 41vw, 515px); border: 0; padding: 0; border-radius: 240px 240px 3px 3px; background: #091310; overflow: hidden; }
 .feature-frame canvas { width: 100%; height: 100%; object-fit: cover; object-position: center 56%; }
-.feature-label { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 13px 5px 3px; letter-spacing: .1em; }
-.feature-label span + span { text-transform: none; color: var(--paper); letter-spacing: 0; font-weight: 400; }
+.feature-label { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 8px 1px 1px; color: var(--paper); font-size: 13px; }
+.feature-label span { text-align: center; }
+.feature-arrow { min-width: 44px; min-height: 44px; border: 1px solid #526254; border-radius: 5px; background: #1a281e; color: var(--gold); font-size: 18px; }
+.feature-arrow:hover { background: #2f4234; }
 .gallery { border-top: 1px solid var(--line); padding-block: 33px 65px; }
 .gallery-heading, .gallery-controls { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 h2 { font-size: clamp(32px, 4vw, 55px); letter-spacing: -.045em; }
-.gallery-controls { margin-block: 20px; }
+.gallery-controls { margin-block: 20px 12px; }
+.detail-filters { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 20px; }
+.collections .filter { border-radius: 5px; font-weight: 700; }
+.palette-label { color: var(--muted); font-size: 13px; display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+.palette-label select { background: var(--surface); color: var(--paper); border: 1px solid var(--line); border-radius: 5px; padding: 8px; min-height: 40px; }
 .filters { display: flex; flex-wrap: wrap; gap: 7px; }
 .filter { border: 1px solid var(--line); padding: 9px 13px; border-radius: 99px; background: var(--surface); color: var(--muted); font-size: 13px; min-height: 40px; }
 .filter[aria-pressed="true"] { background: var(--gold); color: #201809; border-color: var(--gold); }
@@ -88,13 +94,15 @@ progress { margin-top: 12px; }
   h1 { font-size: clamp(38px, 8vw, 63px); }
   .hero-art { padding: 6px; }
   .feature-frame { height: clamp(160px, 40vw, 280px); }
-  .feature-label { display: none; }
+  .detail-filters { align-items: flex-start; flex-wrap: wrap; }
+  .feature-arrow { min-width: 34px; min-height: 36px; }
+  .feature-label { font-size: 11px; }
   .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; }
 }
 @media (max-width: 430px) {
   .hero { grid-template-columns: 1fr; }
-  .hero-art { width: min(65%, 245px); }
-  .feature-frame { height: clamp(235px, 71vw, 320px); }
+  .hero-art { width: min(60%, 245px); }
+  .feature-frame { height: clamp(206px, 61vw, 287px); }
   h1 { font-size: clamp(44px, 12vw, 56px); }
   .gallery-controls { flex-wrap: wrap; }
   .gallery-heading .button { font-size: 12px; padding-inline: 9px; }
