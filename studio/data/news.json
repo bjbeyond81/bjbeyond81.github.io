@@ -1,82 +1,159 @@
 {
-  "updated": "2026-12-01T03:50:51Z",
+  "updated": "2026-12-01T23:50:57Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
     {
-      "title": "What is Anthropic’s encryption breakthrough and how will it affect data security?",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "date": "2026-12-02",
+      "topic": "AI"
+    },
+    {
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "date": "2026-12-02",
+      "topic": "AI"
+    },
+    {
+      "title": "Securing the enterprise with AI detection and response",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "date": "2026-12-01",
+      "topic": "AI detection"
+    },
+    {
+      "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
       "date": "2026-12-01",
       "topic": "AI"
     },
     {
-      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "Will big AI regret its big Maga bet? – podcast",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/01/will-big-ai-regret-its-big-maga-bet-podcast",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "Anthropic says it has cracked form of advanced data protection encryption",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
       "source": "WIRED",
-      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-      "date": "2026-11-30",
+      "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "date": "2026-12-01",
       "topic": "AI"
     },
     {
-      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
       "source": "WIRED",
-      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-      "date": "2026-11-30",
+      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "date": "2026-12-01",
       "topic": "AI"
     },
     {
-      "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
       "source": "WIRED",
-      "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-      "date": "2026-11-30",
+      "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+      "date": "2026-12-01",
       "topic": "AI"
     },
     {
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "date": "2026-11-30",
+      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+      "date": "2026-12-01",
       "topic": "AI"
     },
     {
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "title": "Building the next cognitive network",
       "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "date": "2026-11-30",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "date": "2026-12-01",
       "topic": "AI"
     },
     {
-      "title": "Greater Zurich: A frontier lab for physical AI",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
       "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "date": "2026-11-30",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "date": "2026-12-01",
       "topic": "AI"
     },
     {
-      "title": "AI learns from us. How can we learn from AI?",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
       "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "date": "2026-11-30",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "date": "2026-12-01",
+      "topic": "AI"
+    },
+    {
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "date": "2026-12-01",
+      "topic": "AI"
+    },
+    {
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "date": "2026-12-01",
+      "topic": "AI"
+    },
+    {
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "date": "2026-12-01",
+      "topic": "AI"
+    },
+    {
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "date": "2026-12-01",
+      "topic": "AI"
+    },
+    {
+      "title": "Muse Charm launches this week, and it’s going on sale today",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "date": "2026-12-01",
+      "topic": "AI"
+    },
+    {
+      "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+      "date": "2026-12-01",
+      "topic": "AI"
+    },
+    {
+      "title": "The Guardian view on superintelligence: is AI becoming too big to slow down? | Editorial",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
+      "date": "2026-12-01",
+      "topic": "AI"
+    },
+    {
+      "title": "Threat of cyber-attacks today akin to that of war in 1939, head of UK financial regulator says",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/01/cyber-attacks-threat-nikhil-rathi-financial-conduct-authority",
+      "date": "2026-12-01",
+      "topic": "AI"
+    },
+    {
+      "title": "Jensen Huang faces congressional scrutiny as AI breakthroughs raise new concerns",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/global/2026/nov/30/nvidia-jensen-huang-congressional-scrutiny-ai-breakthroughs",
+      "date": "2026-12-01",
+      "topic": "AI"
+    },
+    {
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "date": "2026-12-01",
+      "topic": "AI"
+    },
+    {
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "date": "2026-12-01",
       "topic": "AI"
     },
     {
@@ -101,69 +178,6 @@
       "topic": "AI"
     },
     {
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "date": "2026-11-30",
-      "topic": "AI"
-    },
-    {
-      "title": "Anthropic says its AI hasn’t broken current encryption standards",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-      "date": "2026-11-30",
-      "topic": "AI"
-    },
-    {
-      "title": "The College Board says SAT test taker data was breached with help from AI",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "date": "2026-11-30",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "date": "2026-11-30",
-      "topic": "AI"
-    },
-    {
-      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-      "date": "2026-11-30",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "date": "2026-11-30",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "date": "2026-11-30",
-      "topic": "AI"
-    },
-    {
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "date": "2026-11-30",
-      "topic": "AI"
-    },
-    {
-      "title": "Google backtracks on controversial AI training policy",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "date": "2026-11-30",
-      "topic": "AI"
-    },
-    {
       "title": "How Claude’s Watermarking Actually Works",
       "source": "GPTZero",
       "url": "https://gptzero.me/news/claude-ai-watermarking/",
@@ -175,20 +189,6 @@
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
       "date": "2026-11-28",
-      "topic": "AI"
-    },
-    {
-      "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-      "date": "2026-11-27",
-      "topic": "AI"
-    },
-    {
-      "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-      "date": "2026-11-27",
       "topic": "AI"
     },
     {
