@@ -1,7 +1,42 @@
 {
-  "updated": "2026-11-30T16:53:25Z",
+  "updated": "2026-12-01T03:50:51Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "What is Anthropic’s encryption breakthrough and how will it affect data security?",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
+      "date": "2026-12-01",
+      "topic": "AI"
+    },
+    {
+      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+      "date": "2026-12-01",
+      "topic": "AI"
+    },
+    {
+      "title": "Will big AI regret its big Maga bet? – podcast",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/01/will-big-ai-regret-its-big-maga-bet-podcast",
+      "date": "2026-12-01",
+      "topic": "AI"
+    },
+    {
+      "title": "Anthropic says it has cracked form of advanced data protection encryption",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "date": "2026-12-01",
+      "topic": "AI"
+    },
+    {
+      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "date": "2026-11-30",
+      "topic": "AI"
+    },
     {
       "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
       "source": "WIRED",
@@ -13,6 +48,20 @@
       "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
       "source": "WIRED",
       "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+      "date": "2026-11-30",
+      "topic": "AI"
+    },
+    {
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "date": "2026-11-30",
+      "topic": "AI"
+    },
+    {
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
       "date": "2026-11-30",
       "topic": "AI"
     },
@@ -31,9 +80,51 @@
       "topic": "AI"
     },
     {
-      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "date": "2026-11-30",
+      "topic": "AI"
+    },
+    {
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "date": "2026-11-30",
+      "topic": "AI"
+    },
+    {
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "date": "2026-11-30",
+      "topic": "AI"
+    },
+    {
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "date": "2026-11-30",
+      "topic": "AI"
+    },
+    {
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "date": "2026-11-30",
+      "topic": "AI"
+    },
+    {
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "date": "2026-11-30",
+      "topic": "AI"
+    },
+    {
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
       "date": "2026-11-30",
       "topic": "AI"
     },
@@ -45,44 +136,23 @@
       "topic": "AI"
     },
     {
-      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
       "date": "2026-11-30",
       "topic": "AI"
     },
     {
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
       "date": "2026-11-30",
       "topic": "AI"
     },
     {
-      "title": "DWP hack was enabled by AI, Andy Burnham tells MPs",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
-      "date": "2026-11-30",
-      "topic": "AI"
-    },
-    {
-      "title": "Burnham calls for global action on AI to avoid ‘significant harm’",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
-      "date": "2026-11-30",
-      "topic": "AI"
-    },
-    {
-      "title": "In the west, people think AI will destroy the world. In China, they see it very differently | Lavender Au",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/30/europe-america-ai-destroy-world-china-adapting",
-      "date": "2026-11-30",
-      "topic": "AI"
-    },
-    {
-      "title": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
       "date": "2026-11-30",
       "topic": "AI"
     },
@@ -94,39 +164,11 @@
       "topic": "AI"
     },
     {
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-      "date": "2026-11-30",
-      "topic": "AI"
-    },
-    {
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "date": "2026-11-30",
-      "topic": "AI"
-    },
-    {
-      "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "date": "2026-11-30",
-      "topic": "AI"
-    },
-    {
       "title": "How Claude’s Watermarking Actually Works",
       "source": "GPTZero",
       "url": "https://gptzero.me/news/claude-ai-watermarking/",
       "date": "2026-11-29",
       "topic": "AI detection"
-    },
-    {
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "date": "2026-11-29",
-      "topic": "AI"
     },
     {
       "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
@@ -147,48 +189,6 @@
       "source": "WIRED",
       "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
       "date": "2026-11-27",
-      "topic": "AI"
-    },
-    {
-      "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-      "date": "2026-11-26",
-      "topic": "AI"
-    },
-    {
-      "title": "AI is straining America’s open records systems",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-      "date": "2026-11-25",
-      "topic": "AI"
-    },
-    {
-      "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
-      "date": "2026-11-25",
-      "topic": "AI"
-    },
-    {
-      "title": "AI may soon change what it means to be a theoretical physicist",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
-      "date": "2026-11-25",
-      "topic": "AI"
-    },
-    {
-      "title": "Why Does Voice AI Still Struggle With Kenyans’ Speech?",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/swahili-speech-recognition",
-      "date": "2026-11-24",
-      "topic": "AI"
-    },
-    {
-      "title": "What's going on with the Riemann hypothesis?",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/",
-      "date": "2026-11-24",
       "topic": "AI"
     },
     {
