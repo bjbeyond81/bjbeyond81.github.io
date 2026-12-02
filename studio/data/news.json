@@ -1,7 +1,42 @@
 {
-  "updated": "2026-12-01T23:50:57Z",
+  "updated": "2026-12-02T11:47:39Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+      "date": "2026-12-02",
+      "topic": "AI"
+    },
+    {
+      "title": "‘A line in the sand’: how Andy Burnham woke up to AI risks",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
+      "date": "2026-12-02",
+      "topic": "AI"
+    },
+    {
+      "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+      "date": "2026-12-02",
+      "topic": "AI"
+    },
+    {
+      "title": "US parents sue Google to ‘eliminate’ Gemini AI technology from schools",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
+      "date": "2026-12-02",
+      "topic": "AI"
+    },
+    {
+      "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+      "date": "2026-12-02",
+      "topic": "AI"
+    },
     {
       "title": "The unfolding Jensen Huang scandal: a timeline",
       "source": "TechCrunch",
@@ -48,13 +83,6 @@
       "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
       "source": "WIRED",
       "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
       "date": "2026-12-01",
       "topic": "AI"
     },
@@ -111,34 +139,6 @@
       "title": "Muse Charm launches this week, and it’s going on sale today",
       "source": "The Verge",
       "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "The Guardian view on superintelligence: is AI becoming too big to slow down? | Editorial",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "Threat of cyber-attacks today akin to that of war in 1939, head of UK financial regulator says",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/01/cyber-attacks-threat-nikhil-rathi-financial-conduct-authority",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "Jensen Huang faces congressional scrutiny as AI breakthroughs raise new concerns",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/global/2026/nov/30/nvidia-jensen-huang-congressional-scrutiny-ai-breakthroughs",
       "date": "2026-12-01",
       "topic": "AI"
     },
