@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-03T04:59:49Z",
+  "updated": "2026-12-03T15:52:03Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+      "date": "2026-12-03",
+      "topic": "AI"
+    },
+    {
+      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+      "date": "2026-12-03",
+      "topic": "AI"
+    },
     {
       "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
       "source": "WIRED",
@@ -10,9 +24,86 @@
       "topic": "AI"
     },
     {
-      "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+      "title": "Rethinking governance for AI at scale",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "date": "2026-12-03",
+      "topic": "AI"
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "date": "2026-12-03",
+      "topic": "AI"
+    },
+    {
+      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+      "date": "2026-12-03",
+      "topic": "AI"
+    },
+    {
+      "title": "The head of Zocdoc is preparing for a world without websites",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+      "date": "2026-12-03",
+      "topic": "AI"
+    },
+    {
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "date": "2026-12-03",
+      "topic": "AI"
+    },
+    {
+      "title": "Is the UK government prepared for an AI attack? – podcast",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+      "url": "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
+      "date": "2026-12-03",
+      "topic": "AI"
+    },
+    {
+      "title": "China proposes ‘emotions kill switch’ for robot companions",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+      "date": "2026-12-03",
+      "topic": "AI"
+    },
+    {
+      "title": "No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – as it happened",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+      "date": "2026-12-03",
+      "topic": "AI"
+    },
+    {
+      "title": "Sorry, what? The Alanis Morissette who wrote the emotionally electric Jagged Little Pill now chooses emotionless AI? | Rebecca Shaw",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/04/alanis-morissette-who-wrote-jagged-little-pill-chooses-emotionless-ai",
+      "date": "2026-12-03",
+      "topic": "AI"
+    },
+    {
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "date": "2026-12-03",
+      "topic": "AI"
+    },
+    {
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "date": "2026-12-03",
+      "topic": "AI"
+    },
+    {
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
       "date": "2026-12-03",
       "topic": "AI"
     },
@@ -38,20 +129,6 @@
       "topic": "AI"
     },
     {
-      "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
-      "date": "2026-12-02",
-      "topic": "AI"
-    },
-    {
-      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-      "date": "2026-12-02",
-      "topic": "AI"
-    },
-    {
       "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
       "source": "Ars Technica",
       "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
@@ -66,72 +143,9 @@
       "topic": "AI"
     },
     {
-      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "date": "2026-12-02",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI just dropped the cost of Dots by $80 a month",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "date": "2026-12-02",
-      "topic": "AI"
-    },
-    {
-      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-      "date": "2026-12-02",
-      "topic": "AI"
-    },
-    {
-      "title": "Anthropic announced its AI had cracked encryption. Here’s why not to panic",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai",
-      "date": "2026-12-02",
-      "topic": "AI"
-    },
-    {
-      "title": "Ministers announce CCTV camera trial in nurseries in England",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/education/2026/dec/02/ministers-announce-cctv-camera-trial-surveillance-nurseries-england",
-      "date": "2026-12-02",
-      "topic": "AI"
-    },
-    {
-      "title": "Let me be clear: AI is a national emergency | Bernie Sanders",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency",
-      "date": "2026-12-02",
-      "topic": "AI"
-    },
-    {
       "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "date": "2026-12-02",
-      "topic": "AI"
-    },
-    {
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "date": "2026-12-02",
-      "topic": "AI"
-    },
-    {
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "date": "2026-12-02",
-      "topic": "AI"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
       "date": "2026-12-02",
       "topic": "AI"
     },
@@ -153,20 +167,6 @@
       "title": "Building the next cognitive network",
       "source": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
       "date": "2026-12-01",
       "topic": "AI"
     },
