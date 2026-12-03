@@ -1,7 +1,49 @@
 {
-  "updated": "2026-12-02T11:47:39Z",
+  "updated": "2026-12-03T04:59:49Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "date": "2026-12-03",
+      "topic": "AI"
+    },
+    {
+      "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+      "date": "2026-12-03",
+      "topic": "AI"
+    },
+    {
+      "title": "The Proof That Shook Mathematics",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/riemann-ai-proof",
+      "date": "2026-12-02",
+      "topic": "AI detection"
+    },
+    {
+      "title": "AI detectors become must-have software for anyone working in journalism",
+      "source": "Nieman Lab",
+      "url": "https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/",
+      "date": "2026-12-02",
+      "topic": "AI detection"
+    },
+    {
+      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+      "date": "2026-12-02",
+      "topic": "AI"
+    },
+    {
+      "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+      "date": "2026-12-02",
+      "topic": "AI"
+    },
     {
       "title": "AI Has So Many Problems. Local AI Might Solve Them All",
       "source": "WIRED",
@@ -10,44 +52,86 @@
       "topic": "AI"
     },
     {
-      "title": "‘A line in the sand’: how Andy Burnham woke up to AI risks",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
       "date": "2026-12-02",
       "topic": "AI"
     },
     {
-      "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
       "date": "2026-12-02",
       "topic": "AI"
     },
     {
-      "title": "US parents sue Google to ‘eliminate’ Gemini AI technology from schools",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
       "date": "2026-12-02",
       "topic": "AI"
     },
     {
-      "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
       "date": "2026-12-02",
       "topic": "AI"
     },
     {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "date": "2026-12-02",
+      "topic": "AI"
+    },
+    {
+      "title": "Anthropic announced its AI had cracked encryption. Here’s why not to panic",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai",
+      "date": "2026-12-02",
+      "topic": "AI"
+    },
+    {
+      "title": "Ministers announce CCTV camera trial in nurseries in England",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/education/2026/dec/02/ministers-announce-cctv-camera-trial-surveillance-nurseries-england",
+      "date": "2026-12-02",
+      "topic": "AI"
+    },
+    {
+      "title": "Let me be clear: AI is a national emergency | Bernie Sanders",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency",
+      "date": "2026-12-02",
+      "topic": "AI"
+    },
+    {
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
       "date": "2026-12-02",
       "topic": "AI"
     },
     {
-      "title": "You can now use Claude by talking to your Apple Watch",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "date": "2026-12-02",
+      "topic": "AI"
+    },
+    {
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "date": "2026-12-02",
+      "topic": "AI"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
       "date": "2026-12-02",
       "topic": "AI"
     },
@@ -62,27 +146,6 @@
       "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
       "date": "2026-12-01",
       "topic": "AI"
     },
@@ -115,65 +178,9 @@
       "topic": "AI"
     },
     {
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "Anthropic seemed poised to end privacy — then its research dropped",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "Muse Charm launches this week, and it’s going on sale today",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
       "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
       "source": "Ars Technica",
       "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "date": "2026-11-30",
-      "topic": "AI"
-    },
-    {
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "date": "2026-11-30",
-      "topic": "AI"
-    },
-    {
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
       "date": "2026-11-30",
       "topic": "AI"
     },
@@ -183,13 +190,6 @@
       "url": "https://gptzero.me/news/claude-ai-watermarking/",
       "date": "2026-11-29",
       "topic": "AI detection"
-    },
-    {
-      "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
-      "date": "2026-11-28",
-      "topic": "AI"
     },
     {
       "title": "Introducing GPTZero 5.0",
