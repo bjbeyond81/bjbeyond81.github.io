@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-03T15:52:03Z",
+  "updated": "2026-12-04T05:56:23Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "date": "2026-12-04",
+      "topic": "AI"
+    },
+    {
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "date": "2026-12-04",
+      "topic": "AI"
+    },
+    {
+      "title": "AI Safety Has a Lot to Learn From Aviation",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/ai-safety-aviation-lessons",
+      "date": "2026-12-03",
+      "topic": "AI"
+    },
+    {
+      "title": "Jensen Huang’s Story Keeps Changing",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+      "date": "2026-12-03",
+      "topic": "AI"
+    },
     {
       "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
       "source": "WIRED",
@@ -38,72 +66,86 @@
       "topic": "AI"
     },
     {
-      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "date": "2026-12-03",
+      "topic": "AI"
+    },
+    {
+      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+      "date": "2026-12-03",
+      "topic": "AI"
+    },
+    {
+      "title": "Silicon Valley, is this your king?",
       "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
       "date": "2026-12-03",
       "topic": "AI"
     },
     {
-      "title": "The head of Zocdoc is preparing for a world without websites",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
       "source": "The Verge",
-      "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
       "date": "2026-12-03",
       "topic": "AI"
     },
     {
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
       "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
       "date": "2026-12-03",
       "topic": "AI"
     },
     {
-      "title": "Is the UK government prepared for an AI attack? – podcast",
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "date": "2026-12-03",
+      "topic": "AI"
+    },
+    {
+      "title": "Has AI cracked encryption? - The Latest",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
+      "url": "https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest",
       "date": "2026-12-03",
       "topic": "AI"
     },
     {
-      "title": "China proposes ‘emotions kill switch’ for robot companions",
+      "title": "‘No longer a drill’: has AI cracked encryption? – The Latest",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/03/no-longer-a-drill-has-ai-cracked-encryption-the-latest",
       "date": "2026-12-03",
       "topic": "AI"
     },
     {
-      "title": "No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – as it happened",
+      "title": "Ben Jennings on this year’s Christmas list – cartoon",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/03/ben-jennings-on-this-years-christmas-list-us-tech-companies-ai-el-nino-cartoon",
       "date": "2026-12-03",
       "topic": "AI"
     },
     {
-      "title": "Sorry, what? The Alanis Morissette who wrote the emotionally electric Jagged Little Pill now chooses emotionless AI? | Rebecca Shaw",
+      "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/04/alanis-morissette-who-wrote-jagged-little-pill-chooses-emotionless-ai",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
       "date": "2026-12-03",
       "topic": "AI"
     },
     {
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
       "date": "2026-12-03",
       "topic": "AI"
     },
     {
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "title": "The most important indicator in AI hasn’t turned red yet",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "date": "2026-12-03",
-      "topic": "AI"
-    },
-    {
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
       "date": "2026-12-03",
       "topic": "AI"
     },
@@ -122,30 +164,9 @@
       "topic": "AI detection"
     },
     {
-      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-      "date": "2026-12-02",
-      "topic": "AI"
-    },
-    {
       "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
       "source": "Ars Technica",
       "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "date": "2026-12-02",
-      "topic": "AI"
-    },
-    {
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "date": "2026-12-02",
-      "topic": "AI"
-    },
-    {
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
       "date": "2026-12-02",
       "topic": "AI"
     },
@@ -161,27 +182,6 @@
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
       "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "Building the next cognitive network",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "date": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "date": "2026-11-30",
       "topic": "AI"
     },
     {
