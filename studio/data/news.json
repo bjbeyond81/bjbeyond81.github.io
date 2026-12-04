@@ -1,18 +1,116 @@
 {
-  "updated": "2026-12-04T05:56:23Z",
+  "updated": "2026-12-04T21:29:00Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
     {
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "title": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
+      "date": "2026-12-04",
+      "topic": "AI detection"
+    },
+    {
+      "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "date": "2026-12-04",
       "topic": "AI"
     },
     {
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "title": "AI Kids Toys Are Close to Extinction This Christmas",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+      "date": "2026-12-04",
+      "topic": "AI"
+    },
+    {
+      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "date": "2026-12-04",
+      "topic": "AI"
+    },
+    {
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "date": "2026-12-04",
+      "topic": "AI"
+    },
+    {
+      "title": "Ars Live: How to make sure AI benefits society",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "date": "2026-12-04",
+      "topic": "AI"
+    },
+    {
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "date": "2026-12-04",
+      "topic": "AI"
+    },
+    {
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "date": "2026-12-04",
+      "topic": "AI"
+    },
+    {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "date": "2026-12-04",
+      "topic": "AI"
+    },
+    {
+      "title": "Why Nvidia and Jensen Huang should brace for further barrage of investigations",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+      "date": "2026-12-04",
+      "topic": "AI"
+    },
+    {
+      "title": "AI and the power to transform society",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society",
+      "date": "2026-12-04",
+      "topic": "AI"
+    },
+    {
+      "title": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
+      "date": "2026-12-04",
+      "topic": "AI"
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "date": "2026-12-04",
+      "topic": "AI"
+    },
+    {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "date": "2026-12-04",
+      "topic": "AI"
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "date": "2026-12-04",
+      "topic": "AI"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "date": "2026-12-04",
       "topic": "AI"
     },
@@ -34,20 +132,6 @@
       "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
       "source": "WIRED",
       "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
-      "date": "2026-12-03",
-      "topic": "AI"
-    },
-    {
-      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-      "date": "2026-12-03",
-      "topic": "AI"
-    },
-    {
-      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
       "date": "2026-12-03",
       "topic": "AI"
     },
@@ -80,76 +164,6 @@
       "topic": "AI"
     },
     {
-      "title": "Silicon Valley, is this your king?",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "date": "2026-12-03",
-      "topic": "AI"
-    },
-    {
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "date": "2026-12-03",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "date": "2026-12-03",
-      "topic": "AI"
-    },
-    {
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "date": "2026-12-03",
-      "topic": "AI"
-    },
-    {
-      "title": "Has AI cracked encryption? - The Latest",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest",
-      "date": "2026-12-03",
-      "topic": "AI"
-    },
-    {
-      "title": "‘No longer a drill’: has AI cracked encryption? – The Latest",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/03/no-longer-a-drill-has-ai-cracked-encryption-the-latest",
-      "date": "2026-12-03",
-      "topic": "AI"
-    },
-    {
-      "title": "Ben Jennings on this year’s Christmas list – cartoon",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/03/ben-jennings-on-this-years-christmas-list-us-tech-companies-ai-el-nino-cartoon",
-      "date": "2026-12-03",
-      "topic": "AI"
-    },
-    {
-      "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-      "date": "2026-12-03",
-      "topic": "AI"
-    },
-    {
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "date": "2026-12-03",
-      "topic": "AI"
-    },
-    {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "date": "2026-12-03",
-      "topic": "AI"
-    },
-    {
       "title": "The Proof That Shook Mathematics",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/riemann-ai-proof",
@@ -164,25 +178,11 @@
       "topic": "AI detection"
     },
     {
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "date": "2026-12-02",
-      "topic": "AI"
-    },
-    {
       "title": "Securing the enterprise with AI detection and response",
       "source": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
       "date": "2026-12-01",
       "topic": "AI detection"
-    },
-    {
-      "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
-      "date": "2026-12-01",
-      "topic": "AI"
     },
     {
       "title": "How Claude’s Watermarking Actually Works",
