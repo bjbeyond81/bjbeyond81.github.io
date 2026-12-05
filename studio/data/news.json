@@ -1,11 +1,39 @@
 {
-  "updated": "2026-12-05T14:20:22Z",
+  "updated": "2026-12-05T21:16:28Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
     {
       "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
       "source": "WIRED",
       "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "date": "2026-12-05",
+      "topic": "AI"
+    },
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "date": "2026-12-05",
+      "topic": "AI"
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "date": "2026-12-05",
+      "topic": "AI"
+    },
+    {
+      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+      "date": "2026-12-05",
+      "topic": "AI"
+    },
+    {
+      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
       "date": "2026-12-05",
       "topic": "AI"
     },
@@ -24,16 +52,23 @@
       "topic": "AI"
     },
     {
-      "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "date": "2026-12-05",
       "topic": "AI"
     },
     {
-      "title": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "date": "2026-12-05",
+      "topic": "AI"
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
       "date": "2026-12-05",
       "topic": "AI"
     },
@@ -41,13 +76,6 @@
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "date": "2026-12-05",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
       "date": "2026-12-05",
       "topic": "AI"
     },
@@ -101,27 +129,6 @@
       "topic": "AI"
     },
     {
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "date": "2026-12-04",
-      "topic": "AI"
-    },
-    {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "date": "2026-12-04",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "date": "2026-12-04",
-      "topic": "AI"
-    },
-    {
       "title": "AI Safety Has a Lot to Learn From Aviation",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/ai-safety-aviation-lessons",
@@ -153,13 +160,6 @@
       "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
       "source": "Ars Technica",
       "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "date": "2026-12-03",
-      "topic": "AI"
-    },
-    {
-      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
       "date": "2026-12-03",
       "topic": "AI"
     },

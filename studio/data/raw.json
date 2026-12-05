@@ -393,6 +393,46 @@
    "date": "2026-11-02",
    "dek": "An English edition of the Tamago-Zine essay on a seven-year promise, from a red IMPACT at ArtePadova to a white work linked to the Tanzania Pavilion project.",
    "lang": "en"
+  },
+  {
+   "platform": "bjbeyond.it",
+   "url": "https://bjbeyond.it/it/guide/perche-chatgpt-mi-da-sempre-ragione/",
+   "title": "Perché ChatGPT mi dà sempre ragione? Cosa dice la ricerca",
+   "date": "2026-12-05",
+   "dek": "Perché i chatbot come ChatGPT tendono a darti ragione, cosa hanno trovato i ricercatori di Anthropic, Google e Stanford, e cinque modi semplici per avere risposte più schiette.",
+   "lang": "it"
+  },
+  {
+   "platform": "bjbeyond.it",
+   "url": "https://bjbeyond.it/it/guide/cos-e-la-sicofanzia-dell-ai/",
+   "title": "Cos’è la sicofanzia dell’AI? Spiegazione semplice con esempi",
+   "date": "2026-12-05",
+   "dek": "La sicofanzia dell’AI è quando un chatbot ti dice quello che vuoi sentirti dire invece di ciò che è corretto. Una spiegazione semplice, con esempi reali, le forme principali e la ricerca.",
+   "lang": "it"
+  },
+  {
+   "platform": "bjbeyond.it",
+   "url": "https://bjbeyond.it/it/guide/prompt-per-risposte-oneste-dall-ai/",
+   "title": "Come avere un parere onesto da ChatGPT (e altre AI): un prompt che aiuta",
+   "date": "2026-12-05",
+   "dek": "Un prompt e un’istruzione personalizzata pronti da copiare che rendono ChatGPT, Claude o Gemini meno inclini a darti semplicemente ragione, più le abitudini che contano più di qualsiasi prompt.",
+   "lang": "it"
+  },
+  {
+   "platform": "bjbeyond.it",
+   "url": "https://bjbeyond.it/it/guide/chiedere-all-ai-di-un-litigio/",
+   "title": "Chiedi all’AI di un litigio con il partner? Perché ti dà ragione",
+   "date": "2026-12-05",
+   "dek": "Una ricerca su Science (2026) ha trovato che l’AI approva le azioni degli utenti il 49% più spesso delle persone. Cosa significa se chiedi a ChatGPT di una discussione, e come chiedere meglio.",
+   "lang": "it"
+  },
+  {
+   "platform": "bjbeyond.it",
+   "url": "https://bjbeyond.it/it/guide/come-capire-se-l-ai-ti-da-solo-ragione/",
+   "title": "Come capire se la tua AI ti dà solo ragione: 6 segnali",
+   "date": "2026-12-05",
+   "dek": "Sei segnali che il tuo assistente AI ti dice quello che vuoi sentirti dire, tre controlli veloci da fare in qualsiasi chat e un test gratuito di dieci minuti con nove prompt-trappola.",
+   "lang": "it"
   }
  ]
 }

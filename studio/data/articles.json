@@ -1,7 +1,92 @@
 {
-  "updated": "2026-12-05T14:20:22Z",
-  "count": 28,
+  "updated": "2026-12-05T21:16:28Z",
+  "count": 33,
   "articles": [
+    {
+      "id": "perche-chatgpt-mi-da-sempre-ragione",
+      "title": "Perché ChatGPT mi dà sempre ragione? Cosa dice la ricerca",
+      "date": "2026-12-05",
+      "dek": "Perché i chatbot come ChatGPT tendono a darti ragione, cosa hanno trovato i ricercatori di Anthropic, Google e Stanford, e cinque modi semplici per avere risposte più schiette.",
+      "lang": "it",
+      "links": [
+        {
+          "platform": "bjbeyond.it",
+          "url": "https://bjbeyond.it/it/guide/perche-chatgpt-mi-da-sempre-ragione/",
+          "date": "2026-12-05"
+        }
+      ],
+      "platforms": [
+        "bjbeyond.it"
+      ]
+    },
+    {
+      "id": "cos-e-la-sicofanzia-dell-ai",
+      "title": "Cos’è la sicofanzia dell’AI? Spiegazione semplice con esempi",
+      "date": "2026-12-05",
+      "dek": "La sicofanzia dell’AI è quando un chatbot ti dice quello che vuoi sentirti dire invece di ciò che è corretto. Una spiegazione semplice, con esempi reali, le forme principali e la ricerca.",
+      "lang": "it",
+      "links": [
+        {
+          "platform": "bjbeyond.it",
+          "url": "https://bjbeyond.it/it/guide/cos-e-la-sicofanzia-dell-ai/",
+          "date": "2026-12-05"
+        }
+      ],
+      "platforms": [
+        "bjbeyond.it"
+      ]
+    },
+    {
+      "id": "prompt-per-risposte-oneste-dall-ai",
+      "title": "Come avere un parere onesto da ChatGPT (e altre AI): un prompt che aiuta",
+      "date": "2026-12-05",
+      "dek": "Un prompt e un’istruzione personalizzata pronti da copiare che rendono ChatGPT, Claude o Gemini meno inclini a darti semplicemente ragione, più le abitudini che contano più di qualsiasi prompt.",
+      "lang": "it",
+      "links": [
+        {
+          "platform": "bjbeyond.it",
+          "url": "https://bjbeyond.it/it/guide/prompt-per-risposte-oneste-dall-ai/",
+          "date": "2026-12-05"
+        }
+      ],
+      "platforms": [
+        "bjbeyond.it"
+      ]
+    },
+    {
+      "id": "chiedere-all-ai-di-un-litigio",
+      "title": "Chiedi all’AI di un litigio con il partner? Perché ti dà ragione",
+      "date": "2026-12-05",
+      "dek": "Una ricerca su Science (2026) ha trovato che l’AI approva le azioni degli utenti il 49% più spesso delle persone. Cosa significa se chiedi a ChatGPT di una discussione, e come chiedere meglio.",
+      "lang": "it",
+      "links": [
+        {
+          "platform": "bjbeyond.it",
+          "url": "https://bjbeyond.it/it/guide/chiedere-all-ai-di-un-litigio/",
+          "date": "2026-12-05"
+        }
+      ],
+      "platforms": [
+        "bjbeyond.it"
+      ]
+    },
+    {
+      "id": "come-capire-se-l-ai-ti-da-solo-ragione",
+      "title": "Come capire se la tua AI ti dà solo ragione: 6 segnali",
+      "date": "2026-12-05",
+      "dek": "Sei segnali che il tuo assistente AI ti dice quello che vuoi sentirti dire, tre controlli veloci da fare in qualsiasi chat e un test gratuito di dieci minuti con nove prompt-trappola.",
+      "lang": "it",
+      "links": [
+        {
+          "platform": "bjbeyond.it",
+          "url": "https://bjbeyond.it/it/guide/come-capire-se-l-ai-ti-da-solo-ragione/",
+          "date": "2026-12-05"
+        }
+      ],
+      "platforms": [
+        "bjbeyond.it"
+      ]
+    },
     {
       "id": "a-machine-that-always-agrees-is-not",
       "title": "A machine that always agrees is not a judge",
