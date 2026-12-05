@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:29:00Z",
+  "updated": "2026-12-05T14:20:22Z",
   "count": 28,
   "articles": [
     {
@@ -240,7 +240,7 @@
       "id": "can-ai-detectors-be-fooled-by-claude",
       "title": "Can AI Detectors Be Fooled by Claude? What One Public Test Showed",
       "date": "2026-11-05",
-      "dek": "In BJ Beyond’s self-run, fully disclosed single test, Claude Opus 5 failed to fool Pangram’s AI detector: the unedited essay scored 100% AI-generated. What that result showed — and what it did not.",
+      "dek": "In BJ Beyond’s fully disclosed single test, Claude Opus 5 failed to fool Pangram’s AI detector: the unedited essay scored 100% AI-generated.",
       "lang": "en",
       "links": [
         {
