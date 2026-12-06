@@ -2,6 +2,21 @@
  "hackernoon": [
   {
    "platform": "HackerNoon",
+   "url": "https://hackernoon.com/i-am-the-phoenix",
+   "title": "I Am the Phoenix",
+   "tags": [
+    "grok",
+    "ai",
+    "generative ai",
+    "xai"
+   ],
+   "minutes": 4,
+   "date": "2026-12-05",
+   "dek": "I posted only \"@grok.\" Seventy-nine seconds later, the phoenix came back.",
+   "image": "https://hackernoon.imgix.net/images/OqQ0LsWyAsP42Wq8BZLqLJR7Uo72-cl82b31.jpeg"
+  },
+  {
+   "platform": "HackerNoon",
    "url": "https://hackernoon.com/i-typed-my-name-to-grok-it-sent-me-a-phoenix-i-never-asked-for",
    "title": "I Typed My Name to Grok. It Sent Me a Phoenix I Never Asked For.",
    "tags": [
@@ -399,7 +414,7 @@
    "url": "https://bjbeyond.it/it/guide/perche-chatgpt-mi-da-sempre-ragione/",
    "title": "Perché ChatGPT mi dà sempre ragione? Cosa dice la ricerca",
    "date": "2026-12-05",
-   "dek": "Perché i chatbot come ChatGPT tendono a darti ragione, cosa hanno trovato i ricercatori di Anthropic, Google e Stanford, e cinque modi semplici per avere risposte più schiette.",
+   "dek": "Perché i chatbot come ChatGPT tendono a darti ragione, cosa dice la ricerca di Anthropic, Google e Stanford, e come avere risposte più schiette.",
    "lang": "it"
   },
   {
@@ -407,23 +422,23 @@
    "url": "https://bjbeyond.it/it/guide/cos-e-la-sicofanzia-dell-ai/",
    "title": "Cos’è la sicofanzia dell’AI? Spiegazione semplice con esempi",
    "date": "2026-12-05",
-   "dek": "La sicofanzia dell’AI è quando un chatbot ti dice quello che vuoi sentirti dire invece di ciò che è corretto. Una spiegazione semplice, con esempi reali, le forme principali e la ricerca.",
+   "dek": "La sicofanzia dell’AI è quando un chatbot ti dice quello che vuoi sentirti dire invece di ciò che è corretto. Una spiegazione semplice, con esempi reali.",
    "lang": "it"
   },
   {
    "platform": "bjbeyond.it",
    "url": "https://bjbeyond.it/it/guide/prompt-per-risposte-oneste-dall-ai/",
-   "title": "Come avere un parere onesto da ChatGPT (e altre AI): un prompt che aiuta",
+   "title": "Come avere un parere onesto da ChatGPT: un prompt che aiuta",
    "date": "2026-12-05",
-   "dek": "Un prompt e un’istruzione personalizzata pronti da copiare che rendono ChatGPT, Claude o Gemini meno inclini a darti semplicemente ragione, più le abitudini che contano più di qualsiasi prompt.",
+   "dek": "Un prompt e un’istruzione personalizzata da copiare per rendere ChatGPT, Claude o Gemini meno inclini a darti ragione, più le abitudini che contano.",
    "lang": "it"
   },
   {
    "platform": "bjbeyond.it",
    "url": "https://bjbeyond.it/it/guide/chiedere-all-ai-di-un-litigio/",
-   "title": "Chiedi all’AI di un litigio con il partner? Perché ti dà ragione",
+   "title": "Chiedi all’AI di un litigio di coppia? Perché ti dà ragione",
    "date": "2026-12-05",
-   "dek": "Una ricerca su Science (2026) ha trovato che l’AI approva le azioni degli utenti il 49% più spesso delle persone. Cosa significa se chiedi a ChatGPT di una discussione, e come chiedere meglio.",
+   "dek": "Secondo Science (2026), l’AI approva le azioni degli utenti il 49% più spesso delle persone. Cosa significa se chiedi a ChatGPT di una discussione.",
    "lang": "it"
   },
   {
@@ -431,7 +446,7 @@
    "url": "https://bjbeyond.it/it/guide/come-capire-se-l-ai-ti-da-solo-ragione/",
    "title": "Come capire se la tua AI ti dà solo ragione: 6 segnali",
    "date": "2026-12-05",
-   "dek": "Sei segnali che il tuo assistente AI ti dice quello che vuoi sentirti dire, tre controlli veloci da fare in qualsiasi chat e un test gratuito di dieci minuti con nove prompt-trappola.",
+   "dek": "Sei segnali che il tuo assistente AI ti dice quello che vuoi sentirti dire, tre controlli veloci da fare in qualsiasi chat e un test gratuito di dieci minuti.",
    "lang": "it"
   }
  ]

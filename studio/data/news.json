@@ -1,11 +1,53 @@
 {
-  "updated": "2026-12-05T21:16:28Z",
+  "updated": "2026-12-06T14:23:38Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "date": "2026-12-06",
+      "topic": "AI"
+    },
+    {
+      "title": "UK business secretary rejects calls for new law to regulate AI",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
+      "date": "2026-12-06",
+      "topic": "AI"
+    },
+    {
+      "title": "Bedfordshire datacentre plan faces legal challenge over carbon emissions",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
+      "date": "2026-12-06",
+      "topic": "AI"
+    },
+    {
+      "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+      "date": "2026-12-06",
+      "topic": "AI"
+    },
+    {
+      "title": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+      "date": "2026-12-06",
+      "topic": "AI"
+    },
     {
       "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
       "source": "WIRED",
       "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "date": "2026-12-05",
+      "topic": "AI"
+    },
+    {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
       "date": "2026-12-05",
       "topic": "AI"
     },
@@ -20,34 +62,6 @@
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
       "source": "The Verge",
       "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "date": "2026-12-05",
-      "topic": "AI"
-    },
-    {
-      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
-      "date": "2026-12-05",
-      "topic": "AI"
-    },
-    {
-      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
-      "date": "2026-12-05",
-      "topic": "AI"
-    },
-    {
-      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-      "date": "2026-12-05",
-      "topic": "AI"
-    },
-    {
-      "title": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
       "date": "2026-12-05",
       "topic": "AI"
     },
@@ -122,23 +136,9 @@
       "topic": "AI"
     },
     {
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "date": "2026-12-04",
-      "topic": "AI"
-    },
-    {
       "title": "AI Safety Has a Lot to Learn From Aviation",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/ai-safety-aviation-lessons",
-      "date": "2026-12-03",
-      "topic": "AI"
-    },
-    {
-      "title": "Jensen Huang’s Story Keeps Changing",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
       "date": "2026-12-03",
       "topic": "AI"
     },
