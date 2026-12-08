@@ -6,7 +6,7 @@
 <atom:link href="https://bjbeyond.it/journal/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Every essay and public experiment by BJ Beyond, collected in one index.</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 16:57:59 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 02:58:24 +0000</lastBuildDate>
 <generator>studio/scripts/build_feed.py</generator>
 <item><title>I Am the Phoenix</title><link>https://hackernoon.com/i-am-the-phoenix</link><guid isPermaLink="true">https://hackernoon.com/i-am-the-phoenix</guid><pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate><description>I posted only "@grok." Seventy-nine seconds later, the phoenix came back.</description><category>HackerNoon</category></item>
 <item><title>Perché ChatGPT mi dà sempre ragione? Cosa dice la ricerca</title><link>https://bjbeyond.it/it/guide/perche-chatgpt-mi-da-sempre-ragione/</link><guid isPermaLink="true">https://bjbeyond.it/it/guide/perche-chatgpt-mi-da-sempre-ragione/</guid><pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate><description>Perché i chatbot come ChatGPT tendono a darti ragione, cosa dice la ricerca di Anthropic, Google e Stanford, e come avere risposte più schiette.</description><category>bjbeyond.it</category></item>

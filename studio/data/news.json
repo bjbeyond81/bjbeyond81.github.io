@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-07T16:57:59Z",
+  "updated": "2026-12-08T02:58:24Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+      "date": "2026-12-08",
+      "topic": "AI"
+    },
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "date": "2026-12-08",
+      "topic": "AI"
+    },
+    {
+      "title": "Elsevier journal previously targeted by paper mills has retracted 136 papers this year",
+      "source": "Retraction Watch",
+      "url": "https://retractionwatch.com/2026/12/07/biomedicine-pharmacotherapy-elsevier-journal-paper-mills-retracted-136-papers-this-year/",
+      "date": "2026-12-07",
+      "topic": "AI detection"
+    },
     {
       "title": "Brazil Bets on Building Its Own AI Capabilities",
       "source": "IEEE Spectrum",
@@ -10,9 +31,30 @@
       "topic": "AI"
     },
     {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "date": "2026-12-07",
+      "topic": "AI"
+    },
+    {
       "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
       "source": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "date": "2026-12-07",
+      "topic": "AI"
+    },
+    {
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+      "date": "2026-12-07",
+      "topic": "AI"
+    },
+    {
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
       "date": "2026-12-07",
       "topic": "AI"
     },
@@ -31,9 +73,23 @@
       "topic": "AI"
     },
     {
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "date": "2026-12-07",
+      "topic": "AI"
+    },
+    {
       "title": "Welcome to the age of AI paranoia",
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "date": "2026-12-07",
+      "topic": "AI"
+    },
+    {
+      "title": "Is this what life in wartime looks like? | Brief letters",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/07/is-this-what-life-in-wartime-looks-like",
       "date": "2026-12-07",
       "topic": "AI"
     },
@@ -52,21 +108,14 @@
       "topic": "AI"
     },
     {
-      "title": "Magnifica Humanitas by Pope Leo review – an urgent message on AI that everyone should hear",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/books/2026/dec/07/magnifica-humanitas-by-pope-leo-review-an-urgent-message-on-ai-that-everyone-should-hear",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
       "date": "2026-12-07",
       "topic": "AI"
     },
     {
-      "title": "AI-generated music left unlabelled on major streaming platforms, industry report finds",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
-      "date": "2026-12-07",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
       "date": "2026-12-07",
@@ -76,20 +125,6 @@
       "title": "Tesla, SpaceX call off merger over disagreements on valuation",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "date": "2026-12-07",
-      "topic": "AI"
-    },
-    {
-      "title": "Cohere updates its open-source transcription model, launches a nano version",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "date": "2026-12-07",
-      "topic": "AI"
-    },
-    {
-      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
       "date": "2026-12-07",
       "topic": "AI"
     },
@@ -122,13 +157,6 @@
       "topic": "AI"
     },
     {
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "date": "2026-12-05",
-      "topic": "AI"
-    },
-    {
       "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/anthropic-ipo-security",
@@ -150,37 +178,9 @@
       "topic": "AI"
     },
     {
-      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "date": "2026-12-04",
-      "topic": "AI"
-    },
-    {
-      "title": "AI Safety Has a Lot to Learn From Aviation",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/ai-safety-aviation-lessons",
-      "date": "2026-12-03",
-      "topic": "AI"
-    },
-    {
-      "title": "Rethinking governance for AI at scale",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "date": "2026-12-03",
-      "topic": "AI"
-    },
-    {
       "title": "The Proof That Shook Mathematics",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/riemann-ai-proof",
-      "date": "2026-12-02",
-      "topic": "AI detection"
-    },
-    {
-      "title": "AI detectors become must-have software for anyone working in journalism",
-      "source": "Nieman Lab",
-      "url": "https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/",
       "date": "2026-12-02",
       "topic": "AI detection"
     },
