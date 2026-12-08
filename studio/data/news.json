@@ -1,18 +1,95 @@
 {
-  "updated": "2026-12-08T02:58:24Z",
+  "updated": "2026-12-08T16:41:59Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
     {
-      "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
       "date": "2026-12-08",
       "topic": "AI"
     },
     {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "date": "2026-12-08",
+      "topic": "AI"
+    },
+    {
+      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "date": "2026-12-08",
+      "topic": "AI"
+    },
+    {
+      "title": "The Verge’s 2026 in review",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "date": "2026-12-08",
+      "topic": "AI"
+    },
+    {
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "date": "2026-12-08",
+      "topic": "AI"
+    },
+    {
+      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+      "date": "2026-12-08",
+      "topic": "AI"
+    },
+    {
+      "title": "AI companies are fueling fears of catastrophe. The US government is finally responding",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/global/2026/dec/08/ai-companies-catastrophe-fears-government-response",
+      "date": "2026-12-08",
+      "topic": "AI"
+    },
+    {
+      "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+      "date": "2026-12-08",
+      "topic": "AI"
+    },
+    {
+      "title": "‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb",
+      "date": "2026-12-08",
+      "topic": "AI"
+    },
+    {
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "date": "2026-12-08",
+      "topic": "AI"
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "date": "2026-12-08",
+      "topic": "AI"
+    },
+    {
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "date": "2026-12-08",
+      "topic": "AI"
+    },
+    {
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
       "date": "2026-12-08",
       "topic": "AI"
     },
@@ -59,13 +136,6 @@
       "topic": "AI"
     },
     {
-      "title": "Ars Live: How to make sure AI benefits society",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "date": "2026-12-07",
-      "topic": "AI"
-    },
-    {
       "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
       "source": "Ars Technica",
       "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
@@ -80,72 +150,9 @@
       "topic": "AI"
     },
     {
-      "title": "Welcome to the age of AI paranoia",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-      "date": "2026-12-07",
-      "topic": "AI"
-    },
-    {
-      "title": "Is this what life in wartime looks like? | Brief letters",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/07/is-this-what-life-in-wartime-looks-like",
-      "date": "2026-12-07",
-      "topic": "AI"
-    },
-    {
-      "title": "AI is raising concerns over digital security: tell us how you are responding",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
-      "date": "2026-12-07",
-      "topic": "AI"
-    },
-    {
-      "title": "A TV channel where I’m the star? Great, as long as it’s not based on my actual life",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/07/tv-channel-where-i-am-the-star-google-patent",
-      "date": "2026-12-07",
-      "topic": "AI"
-    },
-    {
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "date": "2026-12-07",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "date": "2026-12-07",
-      "topic": "AI"
-    },
-    {
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "date": "2026-12-07",
-      "topic": "AI"
-    },
-    {
       "title": "Tidal Is Building a Safe Haven From AI Music Slop",
       "source": "WIRED",
       "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "date": "2026-12-06",
-      "topic": "AI"
-    },
-    {
-      "title": "Apple could build an App Store for AI agents",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "date": "2026-12-06",
-      "topic": "AI"
-    },
-    {
-      "title": "YouTube is demonetizing AI music",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
       "date": "2026-12-06",
       "topic": "AI"
     },
@@ -167,13 +174,6 @@
       "title": "AI Kids Toys Are Close to Extinction This Christmas",
       "source": "WIRED",
       "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-      "date": "2026-12-04",
-      "topic": "AI"
-    },
-    {
-      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
       "date": "2026-12-04",
       "topic": "AI"
     },

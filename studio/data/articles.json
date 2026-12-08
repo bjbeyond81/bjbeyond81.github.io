@@ -1,7 +1,32 @@
 {
-  "updated": "2026-12-08T02:58:24Z",
-  "count": 34,
+  "updated": "2026-12-08T16:41:59Z",
+  "count": 35,
   "articles": [
+    {
+      "id": "when-boardy-treated-my-trust-as-permission-to-send-an-email",
+      "title": "When Boardy Treated My Trust as Permission to Send an Email",
+      "date": "2026-12-08",
+      "dek": "An AI agent said it sent a revised introduction without explicit approval. BJ Beyond compares Boardy and Grok using X exchanges and 818 WhatsApp messages.",
+      "minutes": 5,
+      "tags": [
+        "ai agents",
+        "grok",
+        "ai safety",
+        "human in the loop ai"
+      ],
+      "image": "https://hackernoon.imgix.net/images/OqQ0LsWyAsP42Wq8BZLqLJR7Uo72-m482bv0.jpeg",
+      "lang": "en",
+      "links": [
+        {
+          "platform": "HackerNoon",
+          "url": "https://hackernoon.com/when-boardy-treated-my-trust-as-permission-to-send-an-email",
+          "date": "2026-12-08"
+        }
+      ],
+      "platforms": [
+        "HackerNoon"
+      ]
+    },
     {
       "id": "i-am-the-phoenix",
       "title": "I Am the Phoenix",
