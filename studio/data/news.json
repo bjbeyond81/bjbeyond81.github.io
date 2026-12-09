@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T00:04:45Z",
+  "updated": "2026-12-09T18:56:37Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
     {
@@ -10,16 +10,121 @@
       "topic": "AI detection"
     },
     {
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "title": "New Data Center Demos an Energy-Saving Mode",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
       "date": "2026-12-09",
       "topic": "AI"
     },
     {
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "Fraud prevention as a catalyst for growth",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "At least 11 arrested at anti-datacenter protest outside New York AI summit",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "Nicola Jennings on artificial intelligence – cartoon",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/09/nicola-jennings-artificial-intelligence-cartoon",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
       "date": "2026-12-09",
       "topic": "AI"
     },
@@ -73,115 +178,10 @@
       "topic": "AI"
     },
     {
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "date": "2026-12-08",
-      "topic": "AI"
-    },
-    {
-      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "date": "2026-12-08",
-      "topic": "AI"
-    },
-    {
-      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "date": "2026-12-08",
-      "topic": "AI"
-    },
-    {
-      "title": "Canva’s new AI agent can design across its entire platform",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "date": "2026-12-08",
-      "topic": "AI"
-    },
-    {
-      "title": "Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users",
-      "date": "2026-12-08",
-      "topic": "AI"
-    },
-    {
-      "title": "Anthropic bans using Claude chatbot to crack encryption systems",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-      "date": "2026-12-08",
-      "topic": "AI"
-    },
-    {
-      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-      "date": "2026-12-08",
-      "topic": "AI"
-    },
-    {
-      "title": "The art of being wrong but not forgotten",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/08/the-art-of-being-wrong-but-not-forgotten",
-      "date": "2026-12-08",
-      "topic": "AI"
-    },
-    {
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "date": "2026-12-08",
-      "topic": "AI"
-    },
-    {
-      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-      "date": "2026-12-08",
-      "topic": "AI"
-    },
-    {
       "title": "Elsevier journal previously targeted by paper mills has retracted 136 papers this year",
       "source": "Retraction Watch",
       "url": "https://retractionwatch.com/2026/12/07/biomedicine-pharmacotherapy-elsevier-journal-paper-mills-retracted-136-papers-this-year/",
       "date": "2026-12-07",
-      "topic": "AI detection"
-    },
-    {
-      "title": "Brazil Bets on Building Its Own AI Capabilities",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
-      "date": "2026-12-07",
-      "topic": "AI"
-    },
-    {
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "date": "2026-12-07",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "date": "2026-12-07",
-      "topic": "AI"
-    },
-    {
-      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "date": "2026-12-06",
-      "topic": "AI"
-    },
-    {
-      "title": "The Proof That Shook Mathematics",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/riemann-ai-proof",
-      "date": "2026-12-02",
       "topic": "AI detection"
     },
     {
