@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secret Santa Studio — Babbo Segreto · BJ Beyond</title>
+<style>
+  :root{ --green:#14291f; --green2:#1d3a2a; --cream:#f7f1e3; --gold:#c9a227; --red:#a63a2e; --ink:#22301f; --muted:#6b6f66; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; font-family:Georgia,'Times New Roman',serif; background:linear-gradient(180deg,var(--green),var(--green2)); color:var(--ink); min-height:100vh; }
+  .snow{ position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:0; }
+  .snow span{ position:absolute; top:-8%; color:#fff; opacity:.7; animation:fall linear infinite; }
+  @keyframes fall{ to{ transform:translateY(110vh); } }
+  .wrap{ position:relative; z-index:1; max-width:720px; margin:0 auto; padding:24px 16px 64px; }
+  .card{ background:var(--cream); border-radius:16px; padding:24px; box-shadow:0 10px 30px rgba(0,0,0,.35); margin-bottom:16px; }
+  h1{ color:var(--cream); text-align:center; font-size:30px; margin:8px 0 4px; letter-spacing:.5px; }
+  .sub{ color:#d8cfae; text-align:center; margin:0 0 20px; font-style:italic; }
+  h2{ margin:0 0 12px; color:var(--green); font-size:22px; }
+  h3{ margin:18px 0 8px; color:var(--green); font-size:17px; }
+  p{ line-height:1.55; }
+  .small{ font-size:13px; color:var(--muted); }
+  label{ display:block; font-size:13px; font-weight:bold; margin:12px 0 4px; color:var(--green); }
+  input[type=text],input[type=date],input[type=number],select,textarea{ width:100%; padding:10px 12px; border:1px solid #cbbf9f; border-radius:8px; font-size:15px; font-family:inherit; background:#fff; }
+  textarea{ min-height:64px; resize:vertical; }
+  button{ font-family:inherit; cursor:pointer; border:none; border-radius:999px; padding:11px 20px; font-size:15px; font-weight:bold; }
+  .btn-red{ background:var(--red); color:#fff; }
+  .btn-gold{ background:var(--gold); color:#231a00; }
+  .btn-ghost{ background:transparent; border:1px solid var(--green); color:var(--green); }
+  .btn-row{ display:flex; gap:10px; flex-wrap:wrap; margin-top:14px; }
+  .lang{ text-align:center; margin-bottom:14px; }
+  .lang button{ background:rgba(255,255,255,.12); color:#fff; padding:6px 14px; font-size:13px; }
+  .lang button.on{ background:var(--gold); color:#231a00; }
+  .chip{ display:inline-flex; align-items:center; gap:8px; background:#fff; border:1px solid #d8cba6; border-radius:999px; padding:6px 8px 6px 14px; margin:4px 4px 0 0; font-size:14px; }
+  .chip button{ padding:2px 9px; font-size:13px; background:#eee2c4; color:var(--ink); }
+  .hidden{ display:none !important; }
+  .result-row{ display:flex; justify-content:space-between; align-items:center; gap:10px; background:#fff; border:1px solid #d8cba6; border-radius:10px; padding:10px 12px; margin:6px 0; }
+  .result-row b{ color:var(--green); }
+  .result-row .acts{ display:flex; gap:6px; flex-wrap:wrap; }
+  .result-row .acts button{ padding:6px 12px; font-size:13px; }
+  .reveal-big{ text-align:center; padding:12px 0; }
+  .reveal-big .for{ font-size:15px; color:var(--muted); }
+  .reveal-big .name{ font-size:34px; color:var(--red); font-weight:bold; margin:10px 0; }
+  .ideas{ background:#fff; border:1px dashed var(--gold); border-radius:10px; padding:12px 16px; margin-top:14px; text-align:left; }
+  .ideas li{ margin:4px 0; }
+  .msg{ border-radius:10px; padding:12px 14px; margin:10px 0; font-size:14px; line-height:1.5; }
+  .msg.ok{ background:#e6f0df; border:1px solid #9db98a; }
+  .msg.err{ background:#fbe9e5; border:1px solid #d69a8d; }
+  .msg.info{ background:#fdf6dd; border:1px solid #d9c37a; }
+  footer{ text-align:center; color:#b9ad8a; font-size:12px; margin-top:24px; line-height:1.6; }
+  .linkbox{ width:100%; font-size:12px; word-break:break-all; background:#fff; border:1px solid #d8cba6; border-radius:8px; padding:10px; margin-top:8px; }
+  @media print{ body{ background:#fff; } .snow,.lang,.btn-row,footer{ display:none !important; } .card{ box-shadow:none; } }
+</style>
+</head>
+<body>
+<div class="snow" id="snow" aria-hidden="true"></div>
+<div class="wrap">
+  <div class="lang">
+    <button id="langEn" onclick="setLang('en')">English</button>
+    <button id="langIt" onclick="setLang('it')">Italiano</button>
+  </div>
+  <h1 data-i18n="title">Secret Santa Studio</h1>
+  <p class="sub" data-i18n="subtitle">Babbo Segreto · the fair Secret Santa draw, in your browser</p>
+
+  <!-- UNLOCK -->
+  <div class="card" id="unlockCard">
+    <h2 data-i18n="unlockTitle">Unlock your studio</h2>
+    <p data-i18n="unlockText">Enter the activation code from your Etsy purchase PDF to open the studio.</p>
+    <label for="codeInput" data-i18n="codeLabel">Activation code</label>
+    <input type="text" id="codeInput" placeholder="XXXX-XXXX" autocomplete="off">
+    <div class="btn-row"><button class="btn-red" onclick="unlock()" data-i18n="unlockBtn">Unlock</button></div>
+    <div id="unlockMsg"></div>
+    <p class="small" data-i18n="unlockNote">No account. Nothing you type leaves this browser.</p>
+  </div>
+
+  <!-- REVEAL (opened from a personal link) -->
+  <div class="card hidden" id="revealCard">
+    <div class="reveal-big">
+      <div class="for" id="revealEvent"></div>
+      <p data-i18n="youAre">You are the Secret Santa for</p>
+      <div class="name" id="revealName"></div>
+      <p id="revealBudget"></p>
+      <div class="ideas"><b data-i18n="ideasTitle">Gift ideas</b><ul id="revealIdeas"></ul></div>
+      <div class="btn-row" style="justify-content:center"><button class="btn-ghost" onclick="hideReveal()" data-i18n="hideBtn">Hide it again</button></div>
+      <p class="small" data-i18n="keepSecret">Keep it secret until the day. This link is personal: do not share it.</p>
+    </div>
+  </div>
+
+  <!-- SETUP -->
+  <div class="card hidden" id="setupCard">
+    <h2 data-i18n="setupTitle">Set up your draw</h2>
+    <label for="eventName" data-i18n="eventLabel">Event name</label>
+    <input type="text" id="eventName" placeholder="Christmas 2026 — Family">
+    <label for="eventDate" data-i18n="dateLabel">Gift day (optional)</label>
+    <input type="date" id="eventDate">
+    <label for="budget" data-i18n="budgetLabel">Gift budget (optional, your currency)</label>
+    <input type="number" id="budget" min="0" step="1" placeholder="20">
+    <label data-i18n="peopleLabel">People in the draw (at least 3)</label>
+    <div style="display:flex; gap:8px">
+      <input type="text" id="personInput" placeholder="Name" onkeydown="if(event.key==='Enter'){addPerson();}">
+      <button class="btn-gold" onclick="addPerson()" data-i18n="addBtn">Add</button>
+    </div>
+    <div id="peopleList" style="margin-top:8px"></div>
+    <h3 data-i18n="exclTitle">Exclusions (optional)</h3>
+    <p class="small" data-i18n="exclText">Two people who must not draw each other, for example partners. Add as many pairs as you need.</p>
+    <div style="display:flex; gap:8px; flex-wrap:wrap">
+      <select id="exclA" style="flex:1; min-width:140px"></select>
+      <select id="exclB" style="flex:1; min-width:140px"></select>
+      <button class="btn-gold" onclick="addExclusion()" data-i18n="addBtn2">Add pair</button>
+    </div>
+    <div id="exclList" style="margin-top:8px"></div>
+    <div class="btn-row">
+      <button class="btn-red" onclick="runDraw()" data-i18n="drawBtn">Run the draw</button>
+      <button class="btn-ghost" onclick="resetAll()" data-i18n="resetBtn">Start over</button>
+    </div>
+    <div id="setupMsg"></div>
+  </div>
+
+  <!-- RESULTS -->
+  <div class="card hidden" id="resultsCard">
+    <h2 data-i18n="resultsTitle">Draw complete</h2>
+    <p data-i18n="resultsText">Every person has one recipient, and nobody drew themselves. Send each person their own link, or pass the phone around and reveal one at a time.</p>
+    <div id="resultsList"></div>
+    <div class="btn-row">
+      <button class="btn-gold" onclick="copyAllLinks()" data-i18n="copyAllBtn">Copy all links</button>
+      <button class="btn-ghost" onclick="newDraw()" data-i18n="newDrawBtn">Draw again</button>
+    </div>
+    <div id="copyMsg"></div>
+    <p class="small" data-i18n="savedNote">This draw is saved on this device only. If you clear this browser, it is gone.</p>
+  </div>
+
+  <footer>
+    <span data-i18n="foot1">A BJ Beyond studio · bjbeyond.studio</span><br>
+    <span data-i18n="foot2">No account, no tracking. Everything stays in your browser.</span>
+  </footer>
+</div>
+
+<script>
+/* ============================================================
+   SELLER CONFIG — read this before hosting the file.
+   Activation codes: put here the code(s) you issue in the Etsy
+   PDF instructions. Buyers receive ONE code in their PDF; the
+   link in the PDF can also carry it as ?code=XXXX-XXXX.
+   DEMO-2026 is a demo code so you can test the app: replace
+   it with your real code(s) before publishing the listing.
+   The check is client-side, as with the other BJ Beyond
+   studios: it keeps honest buyers honest, it is not a server.
+   ============================================================ */
+const CONFIG = {
+  validCodes: ["SEGRETO2026"],
+  appUrl: "https://bjbeyond81.github.io/secret-santa/" /* optional: full URL of this hosted file, used to build share links. Leave empty to use the current page URL. */
+};
+
+const I18N = {
+  en: {
+    title:"Secret Santa Studio", subtitle:"Babbo Segreto · the fair Secret Santa draw, in your browser",
+    unlockTitle:"Unlock your studio", unlockText:"Enter the activation code from your Etsy purchase PDF to open the studio.",
+    codeLabel:"Activation code", unlockBtn:"Unlock",
+    unlockNote:"No account. Nothing you type leaves this browser.",
+    wrongCode:"That code does not match. Check the PDF from your Etsy purchase.",
+    youAre:"You are the Secret Santa for", ideasTitle:"Gift ideas", hideBtn:"Hide it again",
+    keepSecret:"Keep it secret until the day. This link is personal: do not share it.",
+    setupTitle:"Set up your draw", eventLabel:"Event name", dateLabel:"Gift day (optional)",
+    budgetLabel:"Gift budget (optional, your currency)", peopleLabel:"People in the draw (at least 3)",
+    addBtn:"Add", addBtn2:"Add pair", exclTitle:"Exclusions (optional)",
+    exclText:"Two people who must not draw each other, for example partners. Add as many pairs as you need.",
+    drawBtn:"Run the draw", resetBtn:"Start over",
+    resultsTitle:"Draw complete",
+    resultsText:"Every person has one recipient, and nobody drew themselves. Send each person their own link, or pass the phone around and reveal one at a time.",
+    copyAllBtn:"Copy all links", newDrawBtn:"Draw again",
+    savedNote:"This draw is saved on this device only. If you clear this browser, it is gone.",
+    foot1:"A BJ Beyond studio · bjbeyond.studio", foot2:"No account, no tracking. Everything stays in your browser.",
+    need3:"Add at least 3 people before the draw.", needName:"Type a name first.", dupName:"That name is already in the list.",
+    exclNeed:"Pick two different people for an exclusion.", exclDup:"That pair is already excluded.",
+    noDraw:"No valid draw is possible with these exclusions. Remove one pair and try again.",
+    reveal:"Reveal", copyLink:"Copy link", copied:"Copied.",
+    budgetLine:"Suggested budget: ",
+    ideasLow:["A favourite mug","A good book","Cosy socks","A small plant","A scented candle"],
+    ideasMid:["A board game","A cooking gadget","A scarf or gloves","A puzzle","A bottle of something nice"],
+    ideasHigh:["A quality backpack","A cookbook set","Headphones","A weekend experience","A beautiful blanket"],
+    ideasNone:["Something handmade","Their favourite treat","A book they mentioned","A small plant","A handwritten note with the gift"],
+    allCopied:"All links copied. Send each person only their own line.",
+    drawSaved:"Draw saved on this device."
+  },
+  it: {
+    title:"Secret Santa Studio", subtitle:"Babbo Segreto · la pesca giusta, nel tuo browser",
+    unlockTitle:"Sblocca lo studio", unlockText:"Inserisci il codice di attivazione del PDF ricevuto con l'acquisto su Etsy.",
+    codeLabel:"Codice di attivazione", unlockBtn:"Sblocca",
+    unlockNote:"Nessun account. Niente di ciò che scrivi lascia questo browser.",
+    wrongCode:"Codice non valido. Controlla il PDF ricevuto con l'acquisto su Etsy.",
+    youAre:"Sei il Babbo Segreto di", ideasTitle:"Idee regalo", hideBtn:"Nascondi di nuovo",
+    keepSecret:"Tienilo segreto fino al giorno. Questo link è personale: non condividerlo.",
+    setupTitle:"Prepara la pesca", eventLabel:"Nome dell'evento", dateLabel:"Giorno dei regali (facoltativo)",
+    budgetLabel:"Budget regalo (facoltativo, nella tua valuta)", peopleLabel:"Persone partecipanti (almeno 3)",
+    addBtn:"Aggiungi", addBtn2:"Aggiungi coppia", exclTitle:"Esclusioni (facoltativo)",
+    exclText:"Due persone che non devono pescarsi a vicenda, per esempio due partner. Aggiungi le coppie che servono.",
+    drawBtn:"Fai la pesca", resetBtn:"Ricomincia",
+    resultsTitle:"Pesca completata",
+    resultsText:"Ognuno ha un destinatario e nessuno ha pescato se stesso. Invia a ciascuno il suo link, oppure passa il telefono e rivela uno alla volta.",
+    copyAllBtn:"Copia tutti i link", newDrawBtn:"Pesca di nuovo",
+    savedNote:"Questa pesca è salvata solo su questo dispositivo. Se cancelli il browser, sparisce.",
+    foot1:"Uno studio BJ Beyond · bjbeyond.studio", foot2:"Nessun account, nessun tracciamento. Tutto resta nel tuo browser.",
+    need3:"Aggiungi almeno 3 persone prima della pesca.", needName:"Scrivi prima un nome.", dupName:"Questo nome è già nella lista.",
+    exclNeed:"Scegli due persone diverse per l'esclusione.", exclDup:"Questa coppia è già esclusa.",
+    noDraw:"Con queste esclusioni non esiste una pesca valida. Togli una coppia e riprova.",
+    reveal:"Rivela", copyLink:"Copia link", copied:"Copiato.",
+    budgetLine:"Budget consigliato: ",
+    ideasLow:["Una tazza bella","Un buon libro","Calzini caldi","Una piantina","Una candela profumata"],
+    ideasMid:["Un gioco da tavolo","Un utensile da cucina","Sciarpa o guanti","Un puzzle","Una bottiglia speciale"],
+    ideasHigh:["Uno zaino di qualità","Un set di libri di cucina","Cuffie","Un'esperienza per un weekend","Una coperta bella"],
+    ideasNone:["Qualcosa fatto a mano","Il suo dolce preferito","Un libro che ha citato","Una piantina","Un biglietto scritto a mano con il regalo"],
+    allCopied:"Tutti i link copiati. Invia a ciascuno solo la sua riga.",
+    drawSaved:"Pesca salvata su questo dispositivo."
+  }
+};
+let lang = (navigator.language || "en").slice(0,2) === "it" ? "it" : "en";
+function t(k){ return I18N[lang][k]; }
+function setLang(l){ lang = l; document.documentElement.lang = l; applyI18n(); renderPeople(); renderExclusions(); if(state.result) renderResults(); }
+function applyI18n(){
+  document.querySelectorAll("[data-i18n]").forEach(el=>{ const k=el.getAttribute("data-i18n"); if(I18N[lang][k]) el.textContent = I18N[lang][k]; });
+  document.getElementById("langEn").classList.toggle("on", lang==="en");
+  document.getElementById("langIt").classList.toggle("on", lang==="it");
+}
+
+function encodeData(obj){
+  const s = btoa(unescape(encodeURIComponent(JSON.stringify(obj))));
+  return s.replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+}
+function decodeData(s){
+  s = s.replace(/-/g,"+").replace(/_/g,"/");
+  while(s.length % 4) s += "=";
+  return JSON.parse(decodeURIComponent(escape(atob(s))));
+}
+function baseUrl(){
+  if(CONFIG.appUrl) return CONFIG.appUrl;
+  return location.href.split("#")[0].split("?")[0];
+}
+
+/* Pure logic: fair draw with exclusions. Returns {giver: recipient} or null. */
+function drawAssignments(names, exclusions){
+  const n = names.length;
+  if(n < 3) return null;
+  const forbidden = new Map();
+  names.forEach(x=>forbidden.set(x, new Set([x])));
+  (exclusions||[]).forEach(pair=>{
+    const a=pair[0], b=pair[1];
+    if(forbidden.has(a)) forbidden.get(a).add(b);
+    if(forbidden.has(b)) forbidden.get(b).add(a);
+  });
+  for(let attempt=0; attempt<300; attempt++){
+    const givers=[...names].sort(()=>Math.random()-0.5);
+    const result={}, used=new Set(); let ok=true;
+    for(const g of givers){
+      const options = names.filter(r=>!used.has(r) && !forbidden.get(g).has(r));
+      if(!options.length){ ok=false; break; }
+      const pick = options[Math.floor(Math.random()*options.length)];
+      result[g]=pick; used.add(pick);
+    }
+    if(ok) return result;
+  }
+  return null;
+}
+function giftIdeas(budget){
+  if(!budget) return t("ideasNone");
+  if(budget <= 10) return t("ideasLow");
+  if(budget <= 25) return t("ideasMid");
+  return t("ideasHigh");
+}
+
+const store = {
+  load(){ try{ return JSON.parse(localStorage.getItem("ss-studio-v1")||"null"); }catch(e){ return null; } },
+  save(d){ try{ localStorage.setItem("ss-studio-v1", JSON.stringify(d)); }catch(e){} },
+  clear(){ try{ localStorage.removeItem("ss-studio-v1"); }catch(e){} }
+};
+let state = { event:"", date:"", budget:"", names:[], exclusions:[], result:null };
+
+function showMsg(id, text, kind){
+  const el = document.getElementById(id);
+  el.innerHTML = text ? '<div class="msg '+kind+'">'+text+'</div>' : "";
+}
+function renderPeople(){
+  const list = document.getElementById("peopleList");
+  list.innerHTML = state.names.map((n,i)=>'<span class="chip">'+escapeHtml(n)+' <button onclick="removePerson('+i+')" aria-label="remove">×</button></span>').join("");
+  const a = document.getElementById("exclA"), b = document.getElementById("exclB");
+  const opts = state.names.map(n=>'<option>'+escapeHtml(n)+'</option>').join("");
+  a.innerHTML = opts; b.innerHTML = opts;
+}
+function renderExclusions(){
+  const list = document.getElementById("exclList");
+  list.innerHTML = state.exclusions.map((p,i)=>'<span class="chip">'+escapeHtml(p[0])+" ✕ "+escapeHtml(p[1])+' <button onclick="removeExclusion('+i+')" aria-label="remove">×</button></span>').join("");
+}
+function escapeHtml(s){ return String(s).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+
+function addPerson(){
+  const inp = document.getElementById("personInput");
+  const name = inp.value.trim();
+  if(!name){ showMsg("setupMsg", t("needName"), "err"); return; }
+  if(state.names.includes(name)){ showMsg("setupMsg", t("dupName"), "err"); return; }
+  state.names.push(name); inp.value=""; showMsg("setupMsg","", ""); renderPeople(); saveState();
+}
+function removePerson(i){ const name = state.names[i]; state.names.splice(i,1); state.exclusions = state.exclusions.filter(p=>!p.includes(name)); renderPeople(); renderExclusions(); saveState(); }
+function addExclusion(){
+  const a = document.getElementById("exclA").value, b = document.getElementById("exclB").value;
+  if(!a || !b || a===b){ showMsg("setupMsg", t("exclNeed"), "err"); return; }
+  if(state.exclusions.some(p=>(p[0]===a&&p[1]===b)||(p[0]===b&&p[1]===a))){ showMsg("setupMsg", t("exclDup"), "err"); return; }
+  state.exclusions.push([a,b]); showMsg("setupMsg","", ""); renderExclusions(); saveState();
+}
+function removeExclusion(i){ state.exclusions.splice(i,1); renderExclusions(); saveState(); }
+function saveState(){
+  state.event = document.getElementById("eventName").value;
+  state.date = document.getElementById("eventDate").value;
+  state.budget = document.getElementById("budget").value;
+  store.save(state);
+}
+function runDraw(){
+  saveState();
+  if(state.names.length < 3){ showMsg("setupMsg", t("need3"), "err"); return; }
+  const result = drawAssignments(state.names, state.exclusions);
+  if(!result){ showMsg("setupMsg", t("noDraw"), "err"); return; }
+  state.result = result; store.save(state);
+  showMsg("setupMsg", t("drawSaved"), "ok");
+  document.getElementById("resultsCard").classList.remove("hidden");
+  renderResults();
+}
+function personalLink(giver){
+  const data = { e: state.event||"", d: state.date||"", b: state.budget||"", f: giver, t: state.result[giver] };
+  return baseUrl() + "#r=" + encodeData(data);
+}
+function renderResults(){
+  const list = document.getElementById("resultsList");
+  list.innerHTML = state.names.map(g=>{
+    return '<div class="result-row"><b>'+escapeHtml(g)+'</b><span class="acts">'
+      +'<button class="btn-gold" onclick="revealFor(\''+escapeHtml(g).replace(/'/g,"\\'")+'\')">'+t("reveal")+'</button>'
+      +'<button class="btn-ghost" onclick="copyLink(\''+escapeHtml(g).replace(/'/g,"\\'")+'\')">'+t("copyLink")+'</button>'
+      +'</span></div>';
+  }).join("");
+}
+function revealFor(giver){
+  const data = { e: state.event||"", d: state.date||"", b: state.budget||"", f: giver, t: state.result[giver] };
+  showReveal(data);
+}
+function showReveal(data){
+  document.getElementById("unlockCard").classList.add("hidden");
+  document.getElementById("setupCard").classList.add("hidden");
+  document.getElementById("resultsCard").classList.add("hidden");
+  document.getElementById("revealCard").classList.remove("hidden");
+  document.getElementById("revealEvent").textContent = (data.e||"Secret Santa") + (data.d ? " · " + data.d : "");
+  document.getElementById("revealName").textContent = data.t;
+  document.getElementById("revealBudget").textContent = data.b ? t("budgetLine") + data.b : "";
+  const ideas = giftIdeas(data.b ? Number(data.b) : 0);
+  document.getElementById("revealIdeas").innerHTML = ideas.map(i=>"<li>"+escapeHtml(i)+"</li>").join("");
+  window.scrollTo(0,0);
+}
+function hideReveal(){
+  document.getElementById("revealCard").classList.add("hidden");
+  document.getElementById("setupCard").classList.remove("hidden");
+  if(state.result) document.getElementById("resultsCard").classList.remove("hidden");
+}
+function copyText(txt, msgId, msg){
+  function done(){ if(msgId) showMsg(msgId, msg, "ok"); }
+  if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(done, ()=>fallbackCopy(txt, done)); }
+  else fallbackCopy(txt, done);
+}
+function fallbackCopy(txt, done){
+  const ta=document.createElement("textarea"); ta.value=txt; document.body.appendChild(ta); ta.select();
+  try{ document.execCommand("copy"); }catch(e){}
+  document.body.removeChild(ta); done();
+}
+function copyLink(giver){ copyText(personalLink(giver), "copyMsg", t("copied")); }
+function copyAllLinks(){
+  const lines = state.names.map(g=> g + ": " + personalLink(g)).join("\n");
+  copyText(lines, "copyMsg", t("allCopied"));
+}
+function newDraw(){ runDraw(); }
+function resetAll(){
+  state = { event:"", date:"", budget:"", names:[], exclusions:[], result:null };
+  store.clear();
+  document.getElementById("eventName").value=""; document.getElementById("eventDate").value=""; document.getElementById("budget").value="";
+  document.getElementById("resultsCard").classList.add("hidden");
+  showMsg("setupMsg","", ""); renderPeople(); renderExclusions();
+}
+function unlock(){
+  const code = document.getElementById("codeInput").value.trim().toUpperCase();
+  if(CONFIG.validCodes.includes(code)){
+    try{ sessionStorage.setItem("ss-unlocked","1"); }catch(e){}
+    openStudio();
+  } else {
+    showMsg("unlockMsg", t("wrongCode"), "err");
+  }
+}
+function openStudio(){
+  document.getElementById("unlockCard").classList.add("hidden");
+  document.getElementById("setupCard").classList.remove("hidden");
+}
+function snow(){
+  const box = document.getElementById("snow");
+  for(let i=0;i<24;i++){
+    const s=document.createElement("span"); s.textContent="❄";
+    s.style.left=(Math.random()*100)+"%";
+    s.style.fontSize=(10+Math.random()*16)+"px";
+    s.style.animationDuration=(9+Math.random()*10)+"s";
+    s.style.animationDelay=(-Math.random()*14)+"s";
+    box.appendChild(s);
+  }
+}
+function init(){
+  applyI18n(); snow();
+  const saved = store.load();
+  if(saved){ state = Object.assign(state, saved);
+    document.getElementById("eventName").value = state.event||"";
+    document.getElementById("eventDate").value = state.date||"";
+    document.getElementById("budget").value = state.budget||"";
+  }
+  renderPeople(); renderExclusions();
+  /* Reveal mode: a personal link opens the reveal screen directly. */
+  if(location.hash && location.hash.indexOf("#r=")===0){
+    try{
+      const data = decodeData(location.hash.slice(3));
+      if(data && data.t){ showReveal(data); return; }
+    }catch(e){}
+  }
+  let unlocked = false;
+  try{ unlocked = sessionStorage.getItem("ss-unlocked")==="1"; }catch(e){}
+  const params = new URLSearchParams(location.search);
+  const urlCode = (params.get("code")||"").trim().toUpperCase();
+  if(urlCode && CONFIG.validCodes.includes(urlCode)){ try{ sessionStorage.setItem("ss-unlocked","1"); }catch(e){} unlocked = true; }
+  if(unlocked) openStudio();
+  if(state.result && unlocked) { document.getElementById("resultsCard").classList.remove("hidden"); renderResults(); }
+}
+init();
+</script>
+</body>
+</html>

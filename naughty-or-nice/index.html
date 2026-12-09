@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Naughty or Nice Verdict — Christmas Quiz · BJ Beyond</title>
+<style>
+  :root{ --green:#14291f; --green2:#1d3a2a; --cream:#f7f1e3; --gold:#c9a227; --red:#a63a2e; --ink:#22301f; --muted:#6b6f66; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; font-family:Georgia,'Times New Roman',serif; background:linear-gradient(180deg,var(--green),var(--green2)); color:var(--ink); min-height:100vh; }
+  .snow{ position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:0; }
+  .snow span{ position:absolute; top:-8%; color:#fff; opacity:.7; animation:fall linear infinite; }
+  @keyframes fall{ to{ transform:translateY(110vh); } }
+  .wrap{ position:relative; z-index:1; max-width:720px; margin:0 auto; padding:24px 16px 64px; }
+  .card{ background:var(--cream); border-radius:16px; padding:24px; box-shadow:0 10px 30px rgba(0,0,0,.35); margin-bottom:16px; }
+  h1{ color:var(--cream); text-align:center; font-size:30px; margin:8px 0 4px; letter-spacing:.5px; }
+  .sub{ color:#d8cfae; text-align:center; margin:0 0 20px; font-style:italic; }
+  h2{ margin:0 0 12px; color:var(--green); font-size:22px; }
+  h3{ margin:18px 0 8px; color:var(--green); font-size:17px; }
+  p{ line-height:1.55; }
+  .small{ font-size:13px; color:var(--muted); }
+  label{ display:block; font-size:13px; font-weight:bold; margin:12px 0 4px; color:var(--green); }
+  input[type=text]{ width:100%; padding:10px 12px; border:1px solid #cbbf9f; border-radius:8px; font-size:15px; font-family:inherit; background:#fff; }
+  button{ font-family:inherit; cursor:pointer; border:none; border-radius:999px; padding:11px 20px; font-size:15px; font-weight:bold; }
+  .btn-red{ background:var(--red); color:#fff; }
+  .btn-gold{ background:var(--gold); color:#231a00; }
+  .btn-ghost{ background:transparent; border:1px solid var(--green); color:var(--green); }
+  .btn-row{ display:flex; gap:10px; flex-wrap:wrap; margin-top:14px; }
+  .lang{ text-align:center; margin-bottom:14px; }
+  .lang button{ background:rgba(255,255,255,.12); color:#fff; padding:6px 14px; font-size:13px; }
+  .lang button.on{ background:var(--gold); color:#231a00; }
+  .hidden{ display:none !important; }
+  .msg{ border-radius:10px; padding:12px 14px; margin:10px 0; font-size:14px; line-height:1.5; }
+  .msg.ok{ background:#e6f0df; border:1px solid #9db98a; }
+  .msg.err{ background:#fbe9e5; border:1px solid #d69a8d; }
+  .msg.info{ background:#fdf6dd; border:1px solid #d9c37a; }
+  footer{ text-align:center; color:#b9ad8a; font-size:12px; margin-top:24px; line-height:1.6; }
+  .linkbox{ width:100%; font-size:12px; word-break:break-all; background:#fff; border:1px solid #d8cba6; border-radius:8px; padding:10px; margin-top:8px; }
+  .opt{ display:block; width:100%; text-align:left; background:#fff; border:1px solid #d8cba6; color:var(--ink); border-radius:10px; padding:13px 16px; margin:8px 0; font-weight:normal; }
+  .opt:hover{ border-color:var(--gold); background:#fdf6dd; }
+  .progress{ font-size:13px; color:var(--muted); margin:0 0 6px; }
+  .question{ font-size:20px; color:var(--green); margin:6px 0 14px; line-height:1.4; }
+  .verdict-big{ text-align:center; padding:8px 0 4px; }
+  .verdict-big .for{ font-size:15px; color:var(--muted); }
+  .verdict-big .name{ font-size:34px; color:var(--red); font-weight:bold; margin:10px 0; }
+  .verdict-big .desc{ font-size:16px; font-style:italic; color:var(--ink); }
+  .score{ text-align:center; font-size:18px; color:var(--green); margin:14px 0 4px; }
+  .bar{ height:14px; background:#e5dcc0; border-radius:999px; overflow:hidden; margin:8px 0 4px; }
+  .barfill{ height:100%; background:linear-gradient(90deg,var(--gold),var(--red)); border-radius:999px; }
+  .points-line{ text-align:center; font-size:13px; color:var(--muted); margin:0 0 14px; }
+  @media print{ body{ background:#fff; } .snow,.lang,.btn-row,footer{ display:none !important; } .card{ box-shadow:none; } }
+</style>
+</head>
+<body>
+<div class="snow" id="snow" aria-hidden="true"></div>
+<div class="wrap">
+  <div class="lang">
+    <button id="langEn" onclick="setLang('en')">English</button>
+    <button id="langIt" onclick="setLang('it')">Italiano</button>
+  </div>
+  <h1 data-i18n="title">Naughty or Nice Verdict</h1>
+  <p class="sub" data-i18n="subtitle">Birba o Buono? · the Christmas quiz that delivers Santa's verdict</p>
+
+  <!-- UNLOCK -->
+  <div class="card" id="unlockCard">
+    <h2 data-i18n="unlockTitle">Unlock your studio</h2>
+    <p data-i18n="unlockText">Enter the activation code from your Etsy purchase PDF to open the studio.</p>
+    <label for="codeInput" data-i18n="codeLabel">Activation code</label>
+    <input type="text" id="codeInput" placeholder="XXXX-XXXX" autocomplete="off">
+    <div class="btn-row"><button class="btn-red" onclick="unlock()" data-i18n="unlockBtn">Unlock</button></div>
+    <div id="unlockMsg"></div>
+    <p class="small" data-i18n="unlockNote">No account. Nothing you type leaves this browser.</p>
+  </div>
+
+  <!-- QUIZ -->
+  <div class="card hidden" id="quizCard">
+    <div id="startStep">
+      <h2 data-i18n="startTitle">Take the quiz</h2>
+      <p data-i18n="startText">Six questions about how you behaved this year. Answer honestly: Santa is watching.</p>
+      <label for="nameInput" data-i18n="nameLabel">Your name (optional)</label>
+      <input type="text" id="nameInput" placeholder="Your name">
+      <div class="btn-row"><button class="btn-red" onclick="startQuiz()" data-i18n="startBtn">Start the quiz</button></div>
+    </div>
+    <div id="questionStep" class="hidden">
+      <p class="progress" id="progressText"></p>
+      <p class="question" id="questionText"></p>
+      <div id="optionsBox"></div>
+      <div class="btn-row"><button class="btn-ghost" id="backBtn" onclick="prevQuestion()" data-i18n="backBtn">Back</button></div>
+    </div>
+  </div>
+
+  <!-- VERDICT -->
+  <div class="card hidden" id="verdictCard">
+    <div class="verdict-big">
+      <div class="for" id="verdictFor"></div>
+      <div class="name" id="verdictName"></div>
+      <p class="desc" id="verdictDesc"></p>
+    </div>
+    <p class="score" id="scoreText"></p>
+    <div class="bar"><div class="barfill" id="scoreBar"></div></div>
+    <p class="points-line" id="pointsText"></p>
+    <h3 data-i18n="shareTitle">Share your verdict</h3>
+    <p class="small" data-i18n="shareText">Send this link to a friend: they will see your verdict and can take the quiz themselves. No code needed to open it.</p>
+    <div class="linkbox" id="shareLink"></div>
+    <div class="btn-row">
+      <button class="btn-gold" onclick="copyVerdictLink()" data-i18n="copyLink">Copy link</button>
+      <button class="btn-ghost" onclick="takeAgain()" data-i18n="againBtn">Take the quiz again</button>
+    </div>
+    <div id="copyMsg"></div>
+    <div id="inviteBox" class="hidden">
+      <p data-i18n="inviteText">Curious about your own verdict? Take the quiz and find out.</p>
+      <div class="btn-row" style="justify-content:center"><button class="btn-red" onclick="goToQuiz()" data-i18n="takeQuizBtn">Take the quiz</button></div>
+    </div>
+    <p class="small" data-i18n="savedNote">Your verdict is saved on this device only. If you clear this browser, it is gone.</p>
+  </div>
+
+  <footer>
+    <span data-i18n="foot1">A BJ Beyond studio · bjbeyond.studio</span><br>
+    <span data-i18n="foot2">No account, no tracking. Everything stays in your browser.</span>
+  </footer>
+</div>
+
+<script>
+/* ============================================================
+   SELLER CONFIG — read this before hosting the file.
+   Activation codes: put here the code(s) you issue in the Etsy
+   PDF instructions. Buyers receive ONE code in their PDF; the
+   link in the PDF can also carry it as ?code=XXXX-XXXX.
+   DEMO-2026 is a demo code so you can test the app: replace
+   it with your real code(s) before publishing the listing.
+   The check is client-side, as with the other BJ Beyond
+   studios: it keeps honest buyers honest, it is not a server.
+   ============================================================ */
+const CONFIG = {
+  validCodes: ["BIRBA2026"],
+  appUrl: "https://bjbeyond81.github.io/naughty-or-nice/" /* optional: full URL of this hosted file, used to build share links. Leave empty to use the current page URL. */
+};
+
+/* The 6 quiz questions. Options are always in 2 / 1 / 0 point order:
+   first option = nice (2 points), second = in between (1 point),
+   third = naughty (0 points). */
+const NAUGHTY_QUESTIONS = {
+  en: [
+    { q:"Did you finish your Christmas shopping before December?", options:["Yes, all done","I started","Not even started"] },
+    { q:"How often did you help at home this year?", options:["A lot","Sometimes","Rarely"] },
+    { q:"Did you keep a New Year's resolution?", options:["I kept one","I tried","I forgot it in January"] },
+    { q:"There is one last slice of cake. You...", options:["Share it","Ask who wants it","Take it quickly"] },
+    { q:"How often did you call your grandparents or relatives?", options:["Often","Sometimes","Rarely"] },
+    { q:"Someone is rude to you. You...", options:["Answer kindly","Ignore it","Are rude back"] }
+  ],
+  it: [
+    { q:"Hai finito i regali di Natale prima di dicembre?", options:["Sì, tutto fatto","Ho iniziato","Non ho nemmeno iniziato"] },
+    { q:"Quanto hai aiutato in casa quest'anno?", options:["Molto","A volte","Raramente"] },
+    { q:"Hai mantenuto un proposito di Capodanno?", options:["Ne ho mantenuto uno","Ci ho provato","L'ho dimenticato a gennaio"] },
+    { q:"Resta un'ultima fetta di torta. Tu...", options:["La condivido","Chiedo chi la vuole","La prendo in fretta"] },
+    { q:"Quanto spesso hai chiamato nonni o parenti?", options:["Spesso","A volte","Raramente"] },
+    { q:"Qualcuno è scortese con te. Tu...", options:["Rispondi con gentilezza","Lo ignori","Rispondi male"] }
+  ]
+};
+
+/* Pure logic: total points (0-12) -> verdict key + nice percentage. */
+function computeVerdict(points){
+  const pct = Math.round(points / 12 * 100);
+  let verdict;
+  if(points >= 11) verdict = "nice";
+  else if(points >= 8) verdict = "mostlyNice";
+  else if(points >= 5) verdict = "edge";
+  else if(points >= 3) verdict = "mostlyNaughty";
+  else verdict = "naughty";
+  return { pct: pct, verdict: verdict };
+}
+
+const I18N = {
+  en: {
+    title:"Naughty or Nice Verdict", subtitle:"Birba o Buono? · the Christmas quiz that delivers Santa's verdict",
+    unlockTitle:"Unlock your studio", unlockText:"Enter the activation code from your Etsy purchase PDF to open the studio.",
+    codeLabel:"Activation code", unlockBtn:"Unlock",
+    unlockNote:"No account. Nothing you type leaves this browser.",
+    wrongCode:"That code does not match. Check the PDF from your Etsy purchase.",
+    startTitle:"Take the quiz", startText:"Six questions about how you behaved this year. Answer honestly: Santa is watching.",
+    nameLabel:"Your name (optional)", startBtn:"Start the quiz",
+    questionOf:"Question {n} of 6", backBtn:"Back",
+    verdictFor:"The verdict for", yourVerdict:"Your verdict",
+    scoreLine:"Nice score: {pct}%", pointsLine:"{p} of 12 points",
+    shareTitle:"Share your verdict", shareText:"Send this link to a friend: they will see your verdict and can take the quiz themselves. No code needed to open it.",
+    copyLink:"Copy link", copied:"Copied.", againBtn:"Take the quiz again",
+    inviteText:"Curious about your own verdict? Take the quiz and find out.", takeQuizBtn:"Take the quiz",
+    savedNote:"Your verdict is saved on this device only. If you clear this browser, it is gone.",
+    foot1:"A BJ Beyond studio · bjbeyond.studio", foot2:"No account, no tracking. Everything stays in your browser.",
+    verdictNice:"Officially Nice", verdictMostlyNice:"Mostly Nice", verdictEdge:"On the Edge",
+    verdictMostlyNaughty:"Mostly Naughty", verdictNaughty:"Officially Naughty",
+    descNice:"Santa has already put your name on the good list. Twice.",
+    descMostlyNice:"Nearly perfect: one small slip, and Santa pretends not to have seen it.",
+    descEdge:"Santa is still deciding. One good deed before Christmas could tip the scales.",
+    descMostlyNaughty:"Santa raised an eyebrow more than once this year. Time to make up for it.",
+    descNaughty:"Santa checked the list twice: you are officially on the naughty side. Coal is on its way."
+  },
+  it: {
+    title:"Naughty or Nice Verdict", subtitle:"Birba o Buono? · il quiz di Natale che emette il verdetto di Babbo Natale",
+    unlockTitle:"Sblocca lo studio", unlockText:"Inserisci il codice di attivazione del PDF ricevuto con l'acquisto su Etsy.",
+    codeLabel:"Codice di attivazione", unlockBtn:"Sblocca",
+    unlockNote:"Nessun account. Niente di ciò che scrivi lascia questo browser.",
+    wrongCode:"Codice non valido. Controlla il PDF ricevuto con l'acquisto su Etsy.",
+    startTitle:"Fai il quiz", startText:"Sei domande su come ti sei comportato quest'anno. Rispondi onestamente: Babbo Natale sta guardando.",
+    nameLabel:"Il tuo nome (facoltativo)", startBtn:"Inizia il quiz",
+    questionOf:"Domanda {n} di 6", backBtn:"Indietro",
+    verdictFor:"Il verdetto per", yourVerdict:"Il tuo verdetto",
+    scoreLine:"Punteggio buono: {pct}%", pointsLine:"{p} di 12 punti",
+    shareTitle:"Condividi il tuo verdetto", shareText:"Invia questo link a un amico: vedrà il tuo verdetto e potrà fare il quiz a sua volta. Non serve il codice per aprirlo.",
+    copyLink:"Copia link", copied:"Copiato.", againBtn:"Fai di nuovo il quiz",
+    inviteText:"Curioso del tuo verdetto? Fai il quiz e scoprilo.", takeQuizBtn:"Fai il quiz",
+    savedNote:"Il tuo verdetto è salvato solo su questo dispositivo. Se cancelli il browser, sparisce.",
+    foot1:"Uno studio BJ Beyond · bjbeyond.studio", foot2:"Nessun account, nessun tracciamento. Tutto resta nel tuo browser.",
+    verdictNice:"Ufficialmente Buono", verdictMostlyNice:"Quasi Buono", verdictEdge:"Al Limite",
+    verdictMostlyNaughty:"Piuttosto Birba", verdictNaughty:"Ufficialmente Birba",
+    descNice:"Babbo Natale ha già scritto il tuo nome nella lista dei buoni. Due volte.",
+    descMostlyNice:"Quasi perfetto: un piccolo scivolone, e Babbo Natale finge di non averlo visto.",
+    descEdge:"Babbo Natale sta ancora decidendo. Una buona azione prima di Natale potrebbe far pendere la bilancia.",
+    descMostlyNaughty:"Babbo Natale ha alzato il sopracciglio più di una volta quest'anno. È ora di rimediare.",
+    descNaughty:"Babbo Natale ha controllato la lista due volte: sei ufficialmente dalla parte dei birba. Il carbone è in arrivo."
+  }
+};
+let lang = (navigator.language || "en").slice(0,2) === "it" ? "it" : "en";
+function t(k){ return I18N[lang][k]; }
+function setLang(l){ lang = l; document.documentElement.lang = l; applyI18n(); renderQuestion(); if(state.points !== null){ const fromLink = !document.getElementById("inviteBox").classList.contains("hidden"); showVerdict(state.name, state.points, fromLink); } }
+function applyI18n(){
+  document.querySelectorAll("[data-i18n]").forEach(el=>{ const k=el.getAttribute("data-i18n"); if(I18N[lang][k]) el.textContent = I18N[lang][k]; });
+  document.getElementById("langEn").classList.toggle("on", lang==="en");
+  document.getElementById("langIt").classList.toggle("on", lang==="it");
+}
+
+function encodeData(obj){
+  const s = btoa(unescape(encodeURIComponent(JSON.stringify(obj))));
+  return s.replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+}
+function decodeData(s){
+  s = s.replace(/-/g,"+").replace(/_/g,"/");
+  while(s.length % 4) s += "=";
+  return JSON.parse(decodeURIComponent(escape(atob(s))));
+}
+function baseUrl(){
+  if(CONFIG.appUrl) return CONFIG.appUrl;
+  return location.href.split("#")[0].split("?")[0];
+}
+
+const store = {
+  load(){ try{ return JSON.parse(localStorage.getItem("nn-studio-v1")||"null"); }catch(e){ return null; } },
+  save(d){ try{ localStorage.setItem("nn-studio-v1", JSON.stringify(d)); }catch(e){} },
+  clear(){ try{ localStorage.removeItem("nn-studio-v1"); }catch(e){} }
+};
+let state = { name:"", answers:[], qi:0, points:null, started:false, shared:false };
+
+function showMsg(id, text, kind){
+  const el = document.getElementById(id);
+  el.innerHTML = text ? '<div class="msg '+kind+'">'+text+'</div>' : "";
+}
+function escapeHtml(s){ return String(s).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+
+function startQuiz(){
+  state.name = document.getElementById("nameInput").value.trim();
+  state.answers = []; state.qi = 0; state.points = null; state.started = true;
+  store.save(state);
+  document.getElementById("startStep").classList.add("hidden");
+  document.getElementById("questionStep").classList.remove("hidden");
+  renderQuestion();
+}
+function renderQuestion(){
+  if(!state.started) return;
+  const step = document.getElementById("questionStep");
+  if(step.classList.contains("hidden")) return;
+  const qs = NAUGHTY_QUESTIONS[lang];
+  const q = qs[state.qi];
+  document.getElementById("progressText").textContent = t("questionOf").replace("{n}", String(state.qi + 1));
+  document.getElementById("questionText").textContent = q.q;
+  document.getElementById("optionsBox").innerHTML = q.options.map((opt,i)=>
+    '<button class="opt" onclick="answer('+i+')">'+escapeHtml(opt)+'</button>').join("");
+  document.getElementById("backBtn").style.visibility = state.qi === 0 ? "hidden" : "visible";
+}
+function answer(optionIndex){
+  /* Options are in 2 / 1 / 0 point order. */
+  state.answers[state.qi] = 2 - optionIndex;
+  state.qi++;
+  store.save(state);
+  if(state.qi >= NAUGHTY_QUESTIONS[lang].length){
+    finishQuiz();
+  } else {
+    renderQuestion();
+  }
+}
+function prevQuestion(){
+  if(state.qi > 0){ state.qi--; store.save(state); renderQuestion(); }
+}
+function finishQuiz(){
+  state.points = state.answers.reduce((a,b)=>a+b, 0);
+  state.started = false;
+  store.save(state);
+  showVerdict(state.name, state.points, false);
+}
+function verdictLink(name, points){
+  return baseUrl() + "#v=" + encodeData({ n: name||"", p: points });
+}
+function showVerdict(name, points, fromLink){
+  const v = computeVerdict(points);
+  /* Remember which verdict is on screen (own result, or a friend's
+     shared one) so a language switch re-renders the same verdict. */
+  state.name = name; state.points = points; state.shared = !!fromLink;
+  document.getElementById("unlockCard").classList.add("hidden");
+  document.getElementById("quizCard").classList.add("hidden");
+  document.getElementById("verdictCard").classList.remove("hidden");
+  document.getElementById("verdictFor").textContent = name ? t("verdictFor") + " " + name : t("yourVerdict");
+  document.getElementById("verdictName").textContent = t("verdict" + v.verdict.charAt(0).toUpperCase() + v.verdict.slice(1));
+  document.getElementById("verdictDesc").textContent = t("desc" + v.verdict.charAt(0).toUpperCase() + v.verdict.slice(1));
+  document.getElementById("scoreText").textContent = t("scoreLine").replace("{pct}", String(v.pct));
+  document.getElementById("scoreBar").style.width = v.pct + "%";
+  document.getElementById("pointsText").textContent = t("pointsLine").replace("{p}", String(points));
+  document.getElementById("shareLink").textContent = verdictLink(name, points);
+  document.getElementById("inviteBox").classList.toggle("hidden", !fromLink);
+  window.scrollTo(0,0);
+}
+function takeAgain(){
+  state = { name:"", answers:[], qi:0, points:null, started:false, shared:false };
+  store.clear();
+  document.getElementById("nameInput").value = "";
+  document.getElementById("verdictCard").classList.add("hidden");
+  document.getElementById("quizCard").classList.remove("hidden");
+  document.getElementById("startStep").classList.remove("hidden");
+  document.getElementById("questionStep").classList.add("hidden");
+  showMsg("copyMsg","", "");
+}
+function goToQuiz(){
+  document.getElementById("verdictCard").classList.add("hidden");
+  if(state.shared){
+    /* A friend's shared verdict is not the visitor's own result:
+       start fresh instead of re-showing it after unlocking. */
+    state = { name:"", answers:[], qi:0, points:null, started:false, shared:false };
+    document.getElementById("nameInput").value = "";
+  }
+  let unlocked = false;
+  try{ unlocked = sessionStorage.getItem("nn-unlocked")==="1"; }catch(e){}
+  if(unlocked){
+    document.getElementById("quizCard").classList.remove("hidden");
+    document.getElementById("startStep").classList.remove("hidden");
+    document.getElementById("questionStep").classList.add("hidden");
+  } else {
+    document.getElementById("unlockCard").classList.remove("hidden");
+  }
+}
+function copyText(txt, msgId, msg){
+  function done(){ if(msgId) showMsg(msgId, msg, "ok"); }
+  if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(done, ()=>fallbackCopy(txt, done)); }
+  else fallbackCopy(txt, done);
+}
+function fallbackCopy(txt, done){
+  const ta=document.createElement("textarea"); ta.value=txt; document.body.appendChild(ta); ta.select();
+  try{ document.execCommand("copy"); }catch(e){}
+  document.body.removeChild(ta); done();
+}
+function copyVerdictLink(){ copyText(verdictLink(state.name, state.points), "copyMsg", t("copied")); }
+function unlock(){
+  const code = document.getElementById("codeInput").value.trim().toUpperCase();
+  if(CONFIG.validCodes.includes(code)){
+    try{ sessionStorage.setItem("nn-unlocked","1"); }catch(e){}
+    openStudio();
+  } else {
+    showMsg("unlockMsg", t("wrongCode"), "err");
+  }
+}
+function openStudio(){
+  document.getElementById("unlockCard").classList.add("hidden");
+  document.getElementById("quizCard").classList.remove("hidden");
+  if(state.points !== null && !state.shared) showVerdict(state.name, state.points, false);
+}
+function snow(){
+  const box = document.getElementById("snow");
+  for(let i=0;i<24;i++){
+    const s=document.createElement("span"); s.textContent="❄";
+    s.style.left=(Math.random()*100)+"%";
+    s.style.fontSize=(10+Math.random()*16)+"px";
+    s.style.animationDuration=(9+Math.random()*10)+"s";
+    s.style.animationDelay=(-Math.random()*14)+"s";
+    box.appendChild(s);
+  }
+}
+function init(){
+  applyI18n(); snow();
+  const saved = store.load();
+  if(saved){ state = Object.assign(state, saved);
+    document.getElementById("nameInput").value = state.name||"";
+  }
+  /* Verdict mode: a share link opens the verdict card directly,
+     with no activation code needed, and invites the friend to play. */
+  if(location.hash && location.hash.indexOf("#v=")===0){
+    try{
+      const data = decodeData(location.hash.slice(3));
+      if(data && typeof data.p === "number"){ showVerdict(data.n||"", data.p, true); return; }
+    }catch(e){}
+  }
+  let unlocked = false;
+  try{ unlocked = sessionStorage.getItem("nn-unlocked")==="1"; }catch(e){}
+  const params = new URLSearchParams(location.search);
+  const urlCode = (params.get("code")||"").trim().toUpperCase();
+  if(urlCode && CONFIG.validCodes.includes(urlCode)){ try{ sessionStorage.setItem("nn-unlocked","1"); }catch(e){} unlocked = true; }
+  if(unlocked) openStudio();
+  if(state.points !== null && unlocked && !state.shared) showVerdict(state.name, state.points, false);
+}
+init();
+</script>
+</body>
+</html>

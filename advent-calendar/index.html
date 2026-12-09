@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advent Calendar Studio — Calendario dell'Avvento · BJ Beyond</title>
+<style>
+  :root{ --green:#14291f; --green2:#1d3a2a; --cream:#f7f1e3; --gold:#c9a227; --red:#a63a2e; --ink:#22301f; --muted:#6b6f66; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; font-family:Georgia,'Times New Roman',serif; background:linear-gradient(180deg,var(--green),var(--green2)); color:var(--ink); min-height:100vh; }
+  .snow{ position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:0; }
+  .snow span{ position:absolute; top:-8%; color:#fff; opacity:.7; animation:fall linear infinite; }
+  @keyframes fall{ to{ transform:translateY(110vh); } }
+  .wrap{ position:relative; z-index:1; max-width:760px; margin:0 auto; padding:24px 16px 64px; }
+  .card{ background:var(--cream); border-radius:16px; padding:24px; box-shadow:0 10px 30px rgba(0,0,0,.35); margin-bottom:16px; }
+  h1{ color:var(--cream); text-align:center; font-size:30px; margin:8px 0 4px; }
+  .sub{ color:#d8cfae; text-align:center; margin:0 0 20px; font-style:italic; }
+  h2{ margin:0 0 12px; color:var(--green); font-size:22px; }
+  h3{ margin:18px 0 8px; color:var(--green); font-size:17px; }
+  p{ line-height:1.55; }
+  .small{ font-size:13px; color:var(--muted); }
+  label{ display:block; font-size:13px; font-weight:bold; margin:12px 0 4px; color:var(--green); }
+  input[type=text],textarea{ width:100%; padding:10px 12px; border:1px solid #cbbf9f; border-radius:8px; font-size:15px; font-family:inherit; background:#fff; }
+  textarea{ min-height:56px; resize:vertical; }
+  button{ font-family:inherit; cursor:pointer; border:none; border-radius:999px; padding:11px 20px; font-size:15px; font-weight:bold; }
+  .btn-red{ background:var(--red); color:#fff; }
+  .btn-gold{ background:var(--gold); color:#231a00; }
+  .btn-ghost{ background:transparent; border:1px solid var(--green); color:var(--green); }
+  .btn-row{ display:flex; gap:10px; flex-wrap:wrap; margin-top:14px; }
+  .lang{ text-align:center; margin-bottom:14px; }
+  .lang button{ background:rgba(255,255,255,.12); color:#fff; padding:6px 14px; font-size:13px; }
+  .lang button.on{ background:var(--gold); color:#231a00; }
+  .hidden{ display:none !important; }
+  .msg{ border-radius:10px; padding:12px 14px; margin:10px 0; font-size:14px; line-height:1.5; }
+  .msg.ok{ background:#e6f0df; border:1px solid #9db98a; }
+  .msg.err{ background:#fbe9e5; border:1px solid #d69a8d; }
+  .msg.info{ background:#fdf6dd; border:1px solid #d9c37a; }
+  .grid{ display:grid; grid-template-columns:repeat(5,1fr); gap:10px; margin-top:14px; }
+  @media(max-width:560px){ .grid{ grid-template-columns:repeat(4,1fr); } }
+  .door{ aspect-ratio:1; border-radius:12px; border:2px solid var(--gold); background:var(--green); color:var(--cream); font-size:22px; font-weight:bold; display:flex; align-items:center; justify-content:center; cursor:pointer; font-family:inherit; padding:0; }
+  .door.locked{ opacity:.45; cursor:not-allowed; }
+  .door.open{ background:var(--cream); color:var(--green); border-color:var(--green); }
+  .door.today{ box-shadow:0 0 0 3px var(--red); }
+  .door-msg{ background:#fff; border:1px solid var(--gold); border-radius:12px; padding:18px; margin-top:14px; text-align:center; }
+  .door-msg .num{ font-size:13px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; }
+  .door-msg .txt{ font-size:20px; color:var(--green); margin:10px 0 4px; line-height:1.5; }
+  .edit-row{ display:flex; gap:8px; align-items:flex-start; margin:8px 0; }
+  .edit-row .n{ width:34px; height:34px; flex:0 0 34px; border-radius:50%; background:var(--green); color:var(--cream); display:flex; align-items:center; justify-content:center; font-weight:bold; font-size:14px; margin-top:6px; }
+  .edit-row textarea{ min-height:44px; font-size:14px; }
+  .count{ font-size:13px; color:var(--muted); text-align:right; margin-top:2px; }
+  .count.over{ color:var(--red); font-weight:bold; }
+  footer{ text-align:center; color:#b9ad8a; font-size:12px; margin-top:24px; line-height:1.6; }
+  .linkbox{ width:100%; font-size:12px; word-break:break-all; background:#fff; border:1px solid #d8cba6; border-radius:8px; padding:10px; margin-top:8px; }
+  .toggle{ display:flex; align-items:center; gap:8px; margin-top:12px; font-size:14px; }
+  @media print{ body{ background:#fff; } .snow,.lang,.btn-row,footer{ display:none !important; } .card{ box-shadow:none; } }
+</style>
+</head>
+<body>
+<div class="snow" id="snow" aria-hidden="true"></div>
+<div class="wrap">
+  <div class="lang">
+    <button id="langEn" onclick="setLang('en')">English</button>
+    <button id="langIt" onclick="setLang('it')">Italiano</button>
+  </div>
+  <h1 data-i18n="title">Advent Calendar Studio</h1>
+  <p class="sub" data-i18n="subtitle">Calendario dell'Avvento · 25 little doors, one message a day</p>
+
+  <!-- UNLOCK -->
+  <div class="card" id="unlockCard">
+    <h2 data-i18n="unlockTitle">Unlock your studio</h2>
+    <p data-i18n="unlockText">Enter the activation code from your Etsy purchase PDF to open the studio.</p>
+    <label for="codeInput" data-i18n="codeLabel">Activation code</label>
+    <input type="text" id="codeInput" placeholder="XXXX-XXXX" autocomplete="off">
+    <div class="btn-row"><button class="btn-red" onclick="unlock()" data-i18n="unlockBtn">Unlock</button></div>
+    <div id="unlockMsg"></div>
+    <p class="small" data-i18n="unlockNote">No account. Nothing you type leaves this browser.</p>
+  </div>
+
+  <!-- CREATE -->
+  <div class="card hidden" id="createCard">
+    <h2 data-i18n="createTitle">Make your calendar</h2>
+    <p data-i18n="createText">Write a short message behind each door. The calendar locks each door until its day in December, so the surprise lasts all month. Messages are pre-filled with short festive notes: keep them or write your own.</p>
+    <label for="calTitle" data-i18n="calTitleLabel">Calendar title</label>
+    <input type="text" id="calTitle" placeholder="Our Advent 2026">
+    <label for="toName" data-i18n="toLabel">For (recipient)</label>
+    <input type="text" id="toName" placeholder="Emma">
+    <label for="fromName" data-i18n="fromLabel">From (you)</label>
+    <input type="text" id="fromName" placeholder="Mum &amp; Dad">
+    <div class="btn-row">
+      <button class="btn-gold" onclick="fillDefaults()" data-i18n="defaultsBtn">Fill with festive notes</button>
+      <button class="btn-ghost" onclick="clearMessages()" data-i18n="clearBtn">Clear all messages</button>
+    </div>
+    <h3 data-i18n="doorsTitle">The 25 doors</h3>
+    <p class="small" data-i18n="doorsNote">Keep each message short (max 120 characters): the share link stays short and readable.</p>
+    <div id="editList"></div>
+    <div class="btn-row">
+      <button class="btn-red" onclick="saveAndPreview()" data-i18n="previewBtn">Save &amp; preview calendar</button>
+    </div>
+    <div id="createMsg"></div>
+  </div>
+
+  <!-- VIEW -->
+  <div class="card hidden" id="viewCard">
+    <h2 id="viewTitle"></h2>
+    <p id="viewFor" style="text-align:center; font-style:italic;"></p>
+    <p id="countdownLine" style="text-align:center;"></p>
+    <label class="toggle"><input type="checkbox" id="previewToggle" onchange="renderView()"> <span data-i18n="previewToggle">Creator preview: open any door (recipients see doors only from their day)</span></label>
+    <div class="grid" id="doorGrid"></div>
+    <div id="doorMsg" class="hidden"></div>
+    <div id="shareBox" class="hidden">
+      <h3 data-i18n="shareTitle">Share this calendar</h3>
+      <p class="small" data-i18n="shareText">Send this link to the recipient. They open it in a browser and tap one door a day. The calendar lives in the link itself: nothing is stored on a server.</p>
+      <div class="linkbox" id="shareLink"></div>
+      <div class="count" id="linkLen"></div>
+      <div class="btn-row">
+        <button class="btn-gold" onclick="copyShareLink()" data-i18n="copyLinkBtn">Copy share link</button>
+        <button class="btn-ghost" onclick="backToEdit()" data-i18n="editBtn">Edit messages</button>
+      </div>
+      <div id="shareMsg"></div>
+    </div>
+  </div>
+
+  <footer>
+    <span data-i18n="foot1">A BJ Beyond studio · bjbeyond.studio</span><br>
+    <span data-i18n="foot2">No account, no tracking. Everything stays in your browser.</span>
+  </footer>
+</div>
+
+<script>
+/* ============================================================
+   SELLER CONFIG — read this before hosting the file.
+   Activation codes: put here the code(s) you issue in the Etsy
+   PDF instructions. DEMO-2026 is a demo code so you can test
+   the app: replace it with your real code(s) before publishing.
+   The check is client-side, as with the other BJ Beyond
+   studios: it keeps honest buyers honest, it is not a server.
+   ============================================================ */
+const CONFIG = {
+  validCodes: ["AVVENTO2026"],
+  appUrl: "https://bjbeyond81.github.io/advent-calendar/" /* optional: full URL of this hosted file. Leave empty to use the current page URL. */
+};
+
+const DEFAULT_NOTES = {
+  en: ["A little light for a dark December day.","Hot chocolate tastes better today.","Look out of the window: winter is working.","A small kindness, given twice.","Today, call someone you miss.","The tree looks best with the lights on.","Cookies are a food group in December.","Sing one carol, out loud, just once.","Leave a note for someone you love.","Snow is just confetti from the sky.","Make room for one more at the table.","A walk in the cold air clears the head.","Wrap one gift early, feel smug.","Tell a story from last Christmas.","Light a candle and slow down.","The best gift is ten quiet minutes.","Dance in the kitchen, no audience.","Write down one wish for next year.","Share something sweet with a neighbour.","Look at old photos, laugh once.","Today is for blankets and books.","Send a message to an old friend.","Hang one more ornament, just because.","Almost there. Breathe in the pine.","Merry Christmas. Open this one slowly."],
+  it: ["Una piccola luce per un giorno buio di dicembre.","La cioccolata calda oggi è più buona.","Guarda fuori: l'inverno sta lavorando.","Una gentilezza piccola, data due volte.","Oggi chiama qualcuno che ti manca.","L'albero è più bello con le luci accese.","I biscotti a dicembre sono un gruppo alimentare.","Canta una canzone di Natale, ad alta voce, una volta.","Lascia un biglietto a chi ami.","La neve sono coriandoli dal cielo.","Fai posto a uno in più a tavola.","Una passeggiata al freddo schiarisce la testa.","Impacchetta un regalo in anticipo, con calma.","Racconta una storia dello scorso Natale.","Accendi una candela e rallenta.","Il regalo più bello sono dieci minuti di quiete.","Balla in cucina, senza pubblico.","Scrivi un desiderio per l'anno nuovo.","Condividi qualcosa di dolce con un vicino.","Guarda vecchie foto, ridi una volta.","Oggi è per coperte e libri.","Scrivi a un vecchio amico.","Appendi un'altra pallina, tanto per farlo.","Ci siamo quasi. Respira il pino.","Buon Natale. Apri questa piano piano."]
+};
+
+const I18N = {
+  en: {
+    title:"Advent Calendar Studio", subtitle:"Calendario dell'Avvento · 25 little doors, one message a day",
+    unlockTitle:"Unlock your studio", unlockText:"Enter the activation code from your Etsy purchase PDF to open the studio.",
+    codeLabel:"Activation code", unlockBtn:"Unlock", unlockNote:"No account. Nothing you type leaves this browser.",
+    wrongCode:"That code does not match. Check the PDF from your Etsy purchase.",
+    createTitle:"Make your calendar",
+    createText:"Write a short message behind each door. The calendar locks each door until its day in December, so the surprise lasts all month. Messages are pre-filled with short festive notes: keep them or write your own.",
+    calTitleLabel:"Calendar title", toLabel:"For (recipient)", fromLabel:"From (you)",
+    defaultsBtn:"Fill with festive notes", clearBtn:"Clear all messages",
+    doorsTitle:"The 25 doors", doorsNote:"Keep each message short (max 120 characters): the share link stays short and readable.",
+    previewBtn:"Save & preview calendar",
+    previewToggle:"Creator preview: open any door (recipients see doors only from their day)",
+    shareTitle:"Share this calendar", shareText:"Send this link to the recipient. They open it in a browser and tap one door a day. The calendar lives in the link itself: nothing is stored on a server.",
+    copyLinkBtn:"Copy share link", editBtn:"Edit messages",
+    foot1:"A BJ Beyond studio · bjbeyond.studio", foot2:"No account, no tracking. Everything stays in your browser.",
+    dayLabel:"December", lockedMsg:"This door opens on December ", lockedBefore:"The calendar opens on December 1.",
+    countdown:" days to December 1.", countdown1:" day to December 1.", allOpen:"Every door is open. Merry Christmas.",
+    copied:"Share link copied.", linkLong:"This link is long: if a chat app shortens it, copy the full link from here instead.",
+    linkLen:"Link length: ", saved:"Calendar saved on this device.", emptyMsg:"Write at least one message before previewing.",
+    fromLine:"From "
+  },
+  it: {
+    title:"Advent Calendar Studio", subtitle:"Calendario dell'Avvento · 25 caselline, un messaggio al giorno",
+    unlockTitle:"Sblocca lo studio", unlockText:"Inserisci il codice di attivazione del PDF ricevuto con l'acquisto su Etsy.",
+    codeLabel:"Codice di attivazione", unlockBtn:"Sblocca", unlockNote:"Nessun account. Niente di ciò che scrivi lascia questo browser.",
+    wrongCode:"Codice non valido. Controlla il PDF ricevuto con l'acquisto su Etsy.",
+    createTitle:"Crea il tuo calendario",
+    createText:"Scrivi un breve messaggio dietro ogni casella. Il calendario tiene chiusa ogni casella fino al suo giorno di dicembre, così la sorpresa dura tutto il mese. I messaggi sono già compilati con brevi note natalizie: tienili o scrivi i tuoi.",
+    calTitleLabel:"Titolo del calendario", toLabel:"Per (destinatario)", fromLabel:"Da (tu)",
+    defaultsBtn:"Riempi con note natalizie", clearBtn:"Cancella tutti i messaggi",
+    doorsTitle:"Le 25 caselle", doorsNote:"Tieni ogni messaggio breve (max 120 caratteri): il link resta corto e leggibile.",
+    previewBtn:"Salva e guarda il calendario",
+    previewToggle:"Anteprima creatore: apri qualsiasi casella (il destinatario vede le caselle solo dal loro giorno)",
+    shareTitle:"Condividi il calendario", shareText:"Invia questo link al destinatario. Lo apre nel browser e tocca una casella al giorno. Il calendario vive nel link stesso: niente è salvato su un server.",
+    copyLinkBtn:"Copia il link", editBtn:"Modifica i messaggi",
+    foot1:"Uno studio BJ Beyond · bjbeyond.studio", foot2:"Nessun account, nessun tracciamento. Tutto resta nel tuo browser.",
+    dayLabel:"dicembre", lockedMsg:"Questa casella si apre il ", lockedBefore:"Il calendario si apre il 1 dicembre.",
+    countdown:" giorni al 1 dicembre.", countdown1:" giorno al 1 dicembre.", allOpen:"Tutte le caselle sono aperte. Buon Natale.",
+    copied:"Link copiato.", linkLong:"Questo link è lungo: se una chat lo accorcia, copia qui il link intero.",
+    linkLen:"Lunghezza del link: ", saved:"Calendario salvato su questo dispositivo.", emptyMsg:"Scrivi almeno un messaggio prima di vedere l'anteprima.",
+    fromLine:"Da "
+  }
+};
+let lang = (navigator.language || "en").slice(0,2) === "it" ? "it" : "en";
+function t(k){ return I18N[lang][k]; }
+function setLang(l){ lang = l; document.documentElement.lang = l; applyI18n(); renderEditList(); if(current) renderView(); }
+function applyI18n(){
+  document.querySelectorAll("[data-i18n]").forEach(el=>{ const k=el.getAttribute("data-i18n"); if(I18N[lang][k]) el.textContent = I18N[lang][k]; });
+  document.getElementById("langEn").classList.toggle("on", lang==="en");
+  document.getElementById("langIt").classList.toggle("on", lang==="it");
+}
+function escapeHtml(s){ return String(s).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function encodeData(obj){
+  const s = btoa(unescape(encodeURIComponent(JSON.stringify(obj))));
+  return s.replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+}
+function decodeData(s){
+  s = s.replace(/-/g,"+").replace(/_/g,"/");
+  while(s.length % 4) s += "=";
+  return JSON.parse(decodeURIComponent(escape(atob(s))));
+}
+function baseUrl(){ if(CONFIG.appUrl) return CONFIG.appUrl; return location.href.split("#")[0].split("?")[0]; }
+
+/* Pure logic: is a door open on a given date? Doors belong to December of the same year. */
+function doorUnlocked(day, today){
+  const y = today.getFullYear();
+  const dec1 = new Date(y, 11, 1);
+  if(today < dec1) return false;
+  if(today.getMonth() !== 11) return true; /* January or later: everything open */
+  return today.getDate() >= day;
+}
+function daysToDec1(today){
+  const y = today.getFullYear();
+  const dec1 = new Date(y, 11, 1);
+  if(today >= dec1) return 0;
+  return Math.ceil((dec1 - today) / 86400000);
+}
+
+const store = {
+  load(){ try{ return JSON.parse(localStorage.getItem("advent-studio-v1")||"null"); }catch(e){ return null; } },
+  save(d){ try{ localStorage.setItem("advent-studio-v1", JSON.stringify(d)); }catch(e){} }
+};
+let current = null; /* {title, to, from, msgs:[25 strings]} */
+let openedDoor = 0;
+
+function renderEditList(){
+  const box = document.getElementById("editList");
+  if(!current) current = { title:"", to:"", from:"", msgs: Array(25).fill("") };
+  box.innerHTML = current.msgs.map((m,i)=>{
+    return '<div class="edit-row"><div class="n">'+(i+1)+'</div>'
+      +'<textarea maxlength="120" data-door="'+i+'" oninput="editMsg('+i+', this.value)">'+escapeHtml(m)+'</textarea></div>';
+  }).join("");
+}
+function editMsg(i, v){ current.msgs[i] = v; }
+function fillDefaults(){
+  current.msgs = DEFAULT_NOTES[lang].slice();
+  renderEditList();
+}
+function clearMessages(){ current.msgs = Array(25).fill(""); renderEditList(); }
+function readMeta(){
+  current.title = document.getElementById("calTitle").value.trim();
+  current.to = document.getElementById("toName").value.trim();
+  current.from = document.getElementById("fromName").value.trim();
+}
+function saveAndPreview(){
+  readMeta();
+  if(!current.msgs.some(m=>m.trim())){ showMsg("createMsg", t("emptyMsg"), "err"); return; }
+  store.save(current);
+  showMsg("createMsg", t("saved"), "ok");
+  document.getElementById("createCard").classList.add("hidden");
+  document.getElementById("viewCard").classList.remove("hidden");
+  document.getElementById("shareBox").classList.remove("hidden");
+  renderView();
+}
+function shareLink(){
+  return baseUrl() + "#c=" + encodeData(current);
+}
+function renderView(){
+  const today = new Date();
+  document.getElementById("viewTitle").textContent = current.title || "Advent Calendar";
+  document.getElementById("viewFor").textContent = (current.to ? "· " + current.to + " ·" : "") + (current.from ? " " + t("fromLine") + current.from : "");
+  const left = daysToDec1(today);
+  const cd = document.getElementById("countdownLine");
+  if(left > 0) cd.textContent = t("lockedBefore") + " " + left + (left===1 ? t("countdown1") : t("countdown"));
+  else if(today.getMonth()===11 && today.getDate()>=25) cd.textContent = t("allOpen");
+  else cd.textContent = "";
+  const preview = document.getElementById("previewToggle").checked;
+  const grid = document.getElementById("doorGrid");
+  grid.innerHTML = "";
+  for(let d=1; d<=25; d++){
+    const open = preview || doorUnlocked(d, today);
+    const b = document.createElement("button");
+    b.className = "door" + (open ? " open" : " locked") + ((today.getMonth()===11 && today.getDate()===d) ? " today" : "");
+    b.textContent = d;
+    b.onclick = ()=>openDoor(d, open);
+    grid.appendChild(b);
+  }
+  const link = shareLink();
+  document.getElementById("shareLink").textContent = link;
+  const lenEl = document.getElementById("linkLen");
+  lenEl.textContent = t("linkLen") + link.length + " · " + (link.length > 2000 ? t("linkLong") : "");
+  lenEl.classList.toggle("over", link.length > 2000);
+}
+function openDoor(day, allowed){
+  const box = document.getElementById("doorMsg");
+  if(!allowed){
+    box.classList.remove("hidden");
+    box.innerHTML = '<div class="num">'+t("dayLabel")+' '+day+'</div><div class="txt">'+t("lockedMsg")+day+' '+t("dayLabel")+'.</div>';
+    return;
+  }
+  openedDoor = day;
+  const msg = (current.msgs[day-1]||"").trim();
+  box.classList.remove("hidden");
+  box.innerHTML = '<div class="num">'+t("dayLabel")+' '+day+'</div><div class="txt">'+escapeHtml(msg)+'</div>';
+}
+function copyShareLink(){
+  const link = shareLink();
+  function done(){ showMsg("shareMsg", t("copied"), "ok"); }
+  if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(link).then(done, ()=>fallbackCopy(link, done)); }
+  else fallbackCopy(link, done);
+}
+function fallbackCopy(txt, done){
+  const ta=document.createElement("textarea"); ta.value=txt; document.body.appendChild(ta); ta.select();
+  try{ document.execCommand("copy"); }catch(e){}
+  document.body.removeChild(ta); done();
+}
+function backToEdit(){
+  document.getElementById("viewCard").classList.add("hidden");
+  document.getElementById("createCard").classList.remove("hidden");
+  renderEditList();
+}
+function showMsg(id, text, kind){
+  const el = document.getElementById(id);
+  el.innerHTML = text ? '<div class="msg '+kind+'">'+text+'</div>' : "";
+}
+function unlock(){
+  const code = document.getElementById("codeInput").value.trim().toUpperCase();
+  if(CONFIG.validCodes.includes(code)){
+    try{ sessionStorage.setItem("advent-unlocked","1"); }catch(e){}
+    openStudio();
+  } else showMsg("unlockMsg", t("wrongCode"), "err");
+}
+function openStudio(){
+  document.getElementById("unlockCard").classList.add("hidden");
+  document.getElementById("createCard").classList.remove("hidden");
+}
+function snow(){
+  const box = document.getElementById("snow");
+  for(let i=0;i<24;i++){
+    const s=document.createElement("span"); s.textContent="❄";
+    s.style.left=(Math.random()*100)+"%";
+    s.style.fontSize=(10+Math.random()*16)+"px";
+    s.style.animationDuration=(9+Math.random()*10)+"s";
+    s.style.animationDelay=(-Math.random()*14)+"s";
+    box.appendChild(s);
+  }
+}
+function init(){
+  applyI18n(); snow();
+  const saved = store.load();
+  if(saved){ current = saved;
+    document.getElementById("calTitle").value = current.title||"";
+    document.getElementById("toName").value = current.to||"";
+    document.getElementById("fromName").value = current.from||"";
+  } else {
+    current = { title:"", to:"", from:"", msgs: DEFAULT_NOTES[lang].slice() };
+  }
+  renderEditList();
+  /* Recipient mode: a share link opens the calendar directly, no code needed. */
+  if(location.hash && location.hash.indexOf("#c=")===0){
+    try{
+      const data = decodeData(location.hash.slice(3));
+      if(data && Array.isArray(data.msgs)){
+        current = data;
+        document.getElementById("unlockCard").classList.add("hidden");
+        document.getElementById("viewCard").classList.remove("hidden");
+        document.getElementById("shareBox").classList.add("hidden");
+        document.getElementById("previewToggle").closest(".toggle").style.display = "none";
+        renderView();
+        return;
+      }
+    }catch(e){}
+  }
+  let unlocked = false;
+  try{ unlocked = sessionStorage.getItem("advent-unlocked")==="1"; }catch(e){}
+  const params = new URLSearchParams(location.search);
+  const urlCode = (params.get("code")||"").trim().toUpperCase();
+  if(urlCode && CONFIG.validCodes.includes(urlCode)){ try{ sessionStorage.setItem("advent-unlocked","1"); }catch(e){} unlocked = true; }
+  if(unlocked) openStudio();
+}
+init();
+</script>
+</body>
+</html>

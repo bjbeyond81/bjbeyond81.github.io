@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christmas Gift List Studio — Lista Regali · BJ Beyond</title>
+<style>
+  :root{ --green:#14291f; --green2:#1d3a2a; --cream:#f7f1e3; --gold:#c9a227; --red:#a63a2e; --ink:#22301f; --muted:#6b6f66; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; font-family:Georgia,'Times New Roman',serif; background:linear-gradient(180deg,var(--green),var(--green2)); color:var(--ink); min-height:100vh; }
+  .snow{ position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:0; }
+  .snow span{ position:absolute; top:-8%; color:#fff; opacity:.7; animation:fall linear infinite; }
+  @keyframes fall{ to{ transform:translateY(110vh); } }
+  .wrap{ position:relative; z-index:1; max-width:760px; margin:0 auto; padding:24px 16px 64px; }
+  .card{ background:var(--cream); border-radius:16px; padding:24px; box-shadow:0 10px 30px rgba(0,0,0,.35); margin-bottom:16px; }
+  h1{ color:var(--cream); text-align:center; font-size:30px; margin:8px 0 4px; }
+  .sub{ color:#d8cfae; text-align:center; margin:0 0 20px; font-style:italic; }
+  h2{ margin:0 0 12px; color:var(--green); font-size:22px; }
+  p{ line-height:1.55; }
+  .small{ font-size:13px; color:var(--muted); }
+  label{ display:block; font-size:13px; font-weight:bold; margin:12px 0 4px; color:var(--green); }
+  input[type=text],input[type=number],select{ width:100%; padding:10px 12px; border:1px solid #cbbf9f; border-radius:8px; font-size:15px; font-family:inherit; background:#fff; }
+  button{ font-family:inherit; cursor:pointer; border:none; border-radius:999px; padding:11px 20px; font-size:15px; font-weight:bold; }
+  .btn-red{ background:var(--red); color:#fff; }
+  .btn-gold{ background:var(--gold); color:#231a00; }
+  .btn-ghost{ background:transparent; border:1px solid var(--green); color:var(--green); }
+  .btn-row{ display:flex; gap:10px; flex-wrap:wrap; margin-top:14px; }
+  .lang{ text-align:center; margin-bottom:14px; }
+  .lang button{ background:rgba(255,255,255,.12); color:#fff; padding:6px 14px; font-size:13px; }
+  .lang button.on{ background:var(--gold); color:#231a00; }
+  .hidden{ display:none !important; }
+  .msg{ border-radius:10px; padding:12px 14px; margin:10px 0; font-size:14px; line-height:1.5; }
+  .msg.ok{ background:#e6f0df; border:1px solid #9db98a; }
+  .msg.err{ background:#fbe9e5; border:1px solid #d69a8d; }
+  .msg.info{ background:#fdf6dd; border:1px solid #d9c37a; }
+  .totals{ display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:14px 0; }
+  @media(max-width:560px){ .totals{ grid-template-columns:repeat(2,1fr); } }
+  .tot{ background:#fff; border:1px solid #d8cba6; border-radius:12px; padding:12px 8px; text-align:center; }
+  .tot .v{ font-size:22px; font-weight:bold; color:var(--green); }
+  .tot .l{ font-size:12px; color:var(--muted); margin-top:2px; }
+  .tot.over .v{ color:var(--red); }
+  .bar{ height:10px; background:#e5dcc0; border-radius:99px; overflow:hidden; margin:6px 0 14px; }
+  .bar i{ display:block; height:100%; background:var(--gold); }
+  .bar.over i{ background:var(--red); }
+  .item{ background:#fff; border:1px solid #d8cba6; border-radius:12px; padding:12px 14px; margin:8px 0; }
+  .item .top{ display:flex; justify-content:space-between; gap:10px; align-items:flex-start; flex-wrap:wrap; }
+  .item .who{ font-weight:bold; color:var(--green); font-size:16px; }
+  .item .gift{ font-size:14px; margin-top:2px; }
+  .item .meta{ font-size:13px; color:var(--muted); margin-top:4px; }
+  .item .meta .over{ color:var(--red); font-weight:bold; }
+  .item .acts{ display:flex; gap:6px; margin-top:10px; flex-wrap:wrap; }
+  .item .acts button, .item .acts select{ padding:6px 12px; font-size:13px; width:auto; }
+  .pill{ display:inline-block; padding:3px 10px; border-radius:99px; font-size:12px; font-weight:bold; }
+  .pill.idea{ background:#fdf6dd; color:#7a5b00; }
+  .pill.bought{ background:#dde9f5; color:#274b73; }
+  .pill.wrapped{ background:#e6f0df; color:#3c5a24; }
+  .pill.given{ background:#e2d5f0; color:#5b3a7a; }
+  .filters{ display:flex; gap:6px; flex-wrap:wrap; margin:10px 0; }
+  .filters button{ padding:7px 14px; font-size:13px; background:#fff; border:1px solid #d8cba6; color:var(--ink); }
+  .filters button.on{ background:var(--green); color:#fff; }
+  .empty{ text-align:center; color:var(--muted); padding:18px 0; font-style:italic; }
+  footer{ text-align:center; color:#b9ad8a; font-size:12px; margin-top:24px; line-height:1.6; }
+  .linkbox{ width:100%; font-size:12px; word-break:break-all; background:#fff; border:1px solid #d8cba6; border-radius:8px; padding:10px; margin-top:8px; }
+  @media print{ body{ background:#fff; } .snow,.lang,.btn-row,footer,#formCard,#unlockCard,.filters{ display:none !important; } .card{ box-shadow:none; } .item .acts{ display:none !important; } }
+</style>
+</head>
+<body>
+<div class="snow" id="snow" aria-hidden="true"></div>
+<div class="wrap">
+  <div class="lang">
+    <button id="langEn" onclick="setLang('en')">English</button>
+    <button id="langIt" onclick="setLang('it')">Italiano</button>
+  </div>
+  <h1 data-i18n="title">Christmas Gift List Studio</h1>
+  <p class="sub" data-i18n="subtitle">Lista Regali · every gift, every budget, under control</p>
+
+  <!-- UNLOCK -->
+  <div class="card" id="unlockCard">
+    <h2 data-i18n="unlockTitle">Unlock your studio</h2>
+    <p data-i18n="unlockText">Enter the activation code from your Etsy purchase PDF to open the studio.</p>
+    <label for="codeInput" data-i18n="codeLabel">Activation code</label>
+    <input type="text" id="codeInput" placeholder="XXXX-XXXX" autocomplete="off">
+    <div class="btn-row"><button class="btn-red" onclick="unlock()" data-i18n="unlockBtn">Unlock</button></div>
+    <div id="unlockMsg"></div>
+    <p class="small" data-i18n="unlockNote">No account. Nothing you type leaves this browser.</p>
+  </div>
+
+  <!-- APP -->
+  <div class="hidden" id="appCard">
+    <div class="card">
+      <h2 data-i18n="budgetTitle">Your Christmas budget</h2>
+      <label for="totalBudget" data-i18n="totalBudgetLabel">Total budget for all gifts (your currency)</label>
+      <div style="display:flex; gap:8px">
+        <input type="number" id="totalBudget" min="0" step="1" placeholder="200" onchange="saveBudget()">
+        <button class="btn-gold" onclick="saveBudget()" data-i18n="saveBtn">Save</button>
+      </div>
+      <div class="totals">
+        <div class="tot"><div class="v" id="totPlanned">0</div><div class="l" data-i18n="planned">Planned</div></div>
+        <div class="tot"><div class="v" id="totSpent">0</div><div class="l" data-i18n="spent">Spent</div></div>
+        <div class="tot"><div class="v" id="totLeft">0</div><div class="l" data-i18n="left">Left</div></div>
+        <div class="tot"><div class="v" id="totCount">0</div><div class="l" data-i18n="gifts">Gifts</div></div>
+      </div>
+      <div class="bar" id="budgetBar"><i style="width:0%"></i></div>
+      <p class="small" id="budgetNote"></p>
+    </div>
+
+    <div class="card" id="formCard">
+      <h2 data-i18n="addTitle">Add a gift</h2>
+      <label for="giftWho" data-i18n="whoLabel">For whom</label>
+      <input type="text" id="giftWho" placeholder="Emma">
+      <label for="giftWhat" data-i18n="whatLabel">Gift idea</label>
+      <input type="text" id="giftWhat" placeholder="A wool scarf">
+      <div style="display:flex; gap:10px">
+        <div style="flex:1"><label for="giftBudget" data-i18n="perBudgetLabel">Budget for this gift</label><input type="number" id="giftBudget" min="0" step="1" placeholder="25"></div>
+        <div style="flex:1"><label for="giftCost" data-i18n="costLabel">Actually spent (optional)</label><input type="number" id="giftCost" min="0" step="1" placeholder=""></div>
+      </div>
+      <label for="giftWhere" data-i18n="whereLabel">Where to buy / note (optional)</label>
+      <input type="text" id="giftWhere" placeholder="Bookshop in town">
+      <label for="giftStatus" data-i18n="statusLabel">Status</label>
+      <select id="giftStatus">
+        <option value="idea" data-i18n="stIdea">Just an idea</option>
+        <option value="bought" data-i18n="stBought">Bought</option>
+        <option value="wrapped" data-i18n="stWrapped">Wrapped</option>
+        <option value="given" data-i18n="stGiven">Given</option>
+      </select>
+      <div class="btn-row"><button class="btn-red" onclick="addGift()" data-i18n="addBtn">Add gift</button></div>
+      <div id="formMsg"></div>
+    </div>
+
+    <div class="card">
+      <h2 data-i18n="listTitle">Your list</h2>
+      <div class="filters" id="filters">
+        <button data-f="all" class="on" onclick="setFilter('all', this)" data-i18n="fAll">All</button>
+        <button data-f="idea" onclick="setFilter('idea', this)" data-i18n="fIdea">Ideas</button>
+        <button data-f="bought" onclick="setFilter('bought', this)" data-i18n="fBought">Bought</button>
+        <button data-f="wrapped" onclick="setFilter('wrapped', this)" data-i18n="fWrapped">Wrapped</button>
+        <button data-f="given" onclick="setFilter('given', this)" data-i18n="fGiven">Given</button>
+      </div>
+      <div id="giftList"></div>
+      <div class="btn-row">
+        <button class="btn-gold" onclick="copyList()" data-i18n="copyBtn">Copy list as text</button>
+        <button class="btn-ghost" onclick="window.print()" data-i18n="printBtn">Print list</button>
+        <button class="btn-ghost" onclick="exportJson()" data-i18n="exportBtn">Download backup (.json)</button>
+      </div>
+      <div id="listMsg"></div>
+      <p class="small" data-i18n="savedNote">Your list is saved on this device only. The backup file lets you move it to another device.</p>
+    </div>
+  </div>
+
+  <footer>
+    <span data-i18n="foot1">A BJ Beyond studio · bjbeyond.studio</span><br>
+    <span data-i18n="foot2">No account, no tracking. Everything stays in your browser.</span>
+  </footer>
+</div>
+
+<script>
+/* ============================================================
+   SELLER CONFIG — read this before hosting the file.
+   Activation codes: put here the code(s) you issue in the Etsy
+   PDF instructions. DEMO-2026 is a demo code so you can test
+   the app: replace it with your real code(s) before publishing.
+   The check is client-side, as with the other BJ Beyond
+   studios: it keeps honest buyers honest, it is not a server.
+   ============================================================ */
+const CONFIG = {
+  validCodes: ["REGALI2026"],
+  appUrl: "https://bjbeyond81.github.io/gift-list/" /* optional: full URL of this hosted file. Leave empty to use the current page URL. */
+};
+
+const I18N = {
+  en: {
+    title:"Christmas Gift List Studio", subtitle:"Lista Regali · every gift, every budget, under control",
+    unlockTitle:"Unlock your studio", unlockText:"Enter the activation code from your Etsy purchase PDF to open the studio.",
+    codeLabel:"Activation code", unlockBtn:"Unlock", unlockNote:"No account. Nothing you type leaves this browser.",
+    wrongCode:"That code does not match. Check the PDF from your Etsy purchase.",
+    budgetTitle:"Your Christmas budget", totalBudgetLabel:"Total budget for all gifts (your currency)",
+    saveBtn:"Save", planned:"Planned", spent:"Spent", left:"Left", gifts:"Gifts",
+    addTitle:"Add a gift", whoLabel:"For whom", whatLabel:"Gift idea",
+    perBudgetLabel:"Budget for this gift", costLabel:"Actually spent (optional)",
+    whereLabel:"Where to buy / note (optional)", statusLabel:"Status",
+    stIdea:"Just an idea", stBought:"Bought", stWrapped:"Wrapped", stGiven:"Given",
+    addBtn:"Add gift", listTitle:"Your list",
+    fAll:"All", fIdea:"Ideas", fBought:"Bought", fWrapped:"Wrapped", fGiven:"Given",
+    copyBtn:"Copy list as text", printBtn:"Print list", exportBtn:"Download backup (.json)",
+    savedNote:"Your list is saved on this device only. The backup file lets you move it to another device.",
+    foot1:"A BJ Beyond studio · bjbeyond.studio", foot2:"No account, no tracking. Everything stays in your browser.",
+    needWho:"Write for whom the gift is.", needWhat:"Write the gift idea.",
+    added:"Gift added.", removed:"Gift removed.", copied:"List copied as text.",
+    overBudget:"Over budget for this gift.", overTotal:"You are over your total budget.",
+    onTrack:"You are within budget.", noBudget:"Set a total budget above to track spending.",
+    budgetFor:"Budget", spentLabel:"Spent", whereLabel2:"Buy at",
+    statusWord:"Status", empty:"No gifts yet. Add the first one above.",
+    emptyFilter:"Nothing with this status yet.",
+    nextIdea:"Next step: buy it", nextBought:"Next step: wrap it", nextWrapped:"Next step: give it", nextGiven:"Done — given.",
+    confirmRemove:"Remove this gift?",
+    listHeader:"CHRISTMAS GIFT LIST", totalLine:"Total budget", plannedLine:"Planned", spentLine:"Spent", leftLine:"Left"
+  },
+  it: {
+    title:"Christmas Gift List Studio", subtitle:"Lista Regali · ogni regalo, ogni budget, sotto controllo",
+    unlockTitle:"Sblocca lo studio", unlockText:"Inserisci il codice di attivazione del PDF ricevuto con l'acquisto su Etsy.",
+    codeLabel:"Codice di attivazione", unlockBtn:"Sblocca", unlockNote:"Nessun account. Niente di ciò che scrivi lascia questo browser.",
+    wrongCode:"Codice non valido. Controlla il PDF ricevuto con l'acquisto su Etsy.",
+    budgetTitle:"Il tuo budget di Natale", totalBudgetLabel:"Budget totale per tutti i regali (nella tua valuta)",
+    saveBtn:"Salva", planned:"Previsto", spent:"Speso", left:"Resta", gifts:"Regali",
+    addTitle:"Aggiungi un regalo", whoLabel:"Per chi", whatLabel:"Idea regalo",
+    perBudgetLabel:"Budget per questo regalo", costLabel:"Speso davvero (facoltativo)",
+    whereLabel:"Dove comprarlo / nota (facoltativo)", statusLabel:"Stato",
+    stIdea:"Solo un'idea", stBought:"Comprato", stWrapped:"Impacchettato", stGiven:"Consegnato",
+    addBtn:"Aggiungi regalo", listTitle:"La tua lista",
+    fAll:"Tutti", fIdea:"Idee", fBought:"Comprati", fWrapped:"Impacchettati", fGiven:"Consegnati",
+    copyBtn:"Copia la lista come testo", printBtn:"Stampa la lista", exportBtn:"Scarica backup (.json)",
+    savedNote:"La lista è salvata solo su questo dispositivo. Il backup ti permette di spostarla su un altro dispositivo.",
+    foot1:"Uno studio BJ Beyond · bjbeyond.studio", foot2:"Nessun account, nessun tracciamento. Tutto resta nel tuo browser.",
+    needWho:"Scrivi per chi è il regalo.", needWhat:"Scrivi l'idea regalo.",
+    added:"Regalo aggiunto.", removed:"Regalo rimosso.", copied:"Lista copiata come testo.",
+    overBudget:"Sopra il budget di questo regalo.", overTotal:"Sei sopra il budget totale.",
+    onTrack:"Sei dentro il budget.", noBudget:"Imposta un budget totale qui sopra per tenere traccia delle spese.",
+    budgetFor:"Budget", spentLabel:"Speso", whereLabel2:"Compra da",
+    statusWord:"Stato", empty:"Ancora nessun regalo. Aggiungi il primo qui sopra.",
+    emptyFilter:"Ancora niente con questo stato.",
+    nextIdea:"Prossimo passo: compralo", nextBought:"Prossimo passo: impacchettalo", nextWrapped:"Prossimo passo: consegnalo", nextGiven:"Fatto: consegnato.",
+    confirmRemove:"Rimuovere questo regalo?",
+    listHeader:"LISTA REGALI DI NATALE", totalLine:"Budget totale", plannedLine:"Previsto", spentLine:"Speso", leftLine:"Resta"
+  }
+};
+let lang = (navigator.language || "en").slice(0,2) === "it" ? "it" : "en";
+function t(k){ return I18N[lang][k]; }
+function setLang(l){ lang = l; document.documentElement.lang = l; applyI18n(); renderTotals(); renderList(); }
+function applyI18n(){
+  document.querySelectorAll("[data-i18n]").forEach(el=>{ const k=el.getAttribute("data-i18n"); if(I18N[lang][k]) el.textContent = I18N[lang][k]; });
+  document.getElementById("langEn").classList.toggle("on", lang==="en");
+  document.getElementById("langIt").classList.toggle("on", lang==="it");
+  const sel = document.getElementById("giftStatus");
+  sel.options[0].textContent = t("stIdea"); sel.options[1].textContent = t("stBought");
+  sel.options[2].textContent = t("stWrapped"); sel.options[3].textContent = t("stGiven");
+}
+function escapeHtml(s){ return String(s).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+
+/* Pure logic: totals from a gift list. */
+function computeTotals(items, totalBudget){
+  let planned = 0, spent = 0;
+  items.forEach(g=>{
+    planned += Number(g.budget)||0;
+    if(g.cost !== "" && g.cost !== null && g.cost !== undefined) spent += Number(g.cost)||0;
+    else if(g.status === "bought" || g.status === "wrapped" || g.status === "given") spent += Number(g.budget)||0;
+  });
+  const left = (Number(totalBudget)||0) - spent;
+  return { planned: planned, spent: spent, left: left, count: items.length,
+    over: (Number(totalBudget)||0) > 0 && spent > Number(totalBudget) };
+}
+function nextStep(status){
+  return { idea:"nextIdea", bought:"nextBought", wrapped:"nextWrapped", given:"nextGiven" }[status] || "nextIdea";
+}
+
+const store = {
+  load(){ try{ return JSON.parse(localStorage.getItem("gift-list-v1")||"null"); }catch(e){ return null; } },
+  save(d){ try{ localStorage.setItem("gift-list-v1", JSON.stringify(d)); }catch(e){} }
+};
+let state = { totalBudget:"", items:[] };
+let filter = "all";
+let nextId = 1;
+
+function saveState(){ store.save(state); }
+function saveBudget(){
+  state.totalBudget = document.getElementById("totalBudget").value;
+  saveState(); renderTotals();
+}
+function addGift(){
+  const who = document.getElementById("giftWho").value.trim();
+  const what = document.getElementById("giftWhat").value.trim();
+  if(!who){ showMsg("formMsg", t("needWho"), "err"); return; }
+  if(!what){ showMsg("formMsg", t("needWhat"), "err"); return; }
+  state.items.push({
+    id: nextId++, who: who, what: what,
+    budget: document.getElementById("giftBudget").value || "",
+    cost: document.getElementById("giftCost").value || "",
+    where: document.getElementById("giftWhere").value.trim(),
+    status: document.getElementById("giftStatus").value
+  });
+  ["giftWho","giftWhat","giftBudget","giftCost","giftWhere"].forEach(id=>document.getElementById(id).value="");
+  document.getElementById("giftStatus").value = "idea";
+  saveState(); renderTotals(); renderList();
+  showMsg("formMsg", t("added"), "ok");
+}
+function removeGift(id){
+  if(!confirm(t("confirmRemove"))) return;
+  state.items = state.items.filter(g=>g.id!==id);
+  saveState(); renderTotals(); renderList();
+  showMsg("listMsg", t("removed"), "ok");
+}
+function changeStatus(id, status){
+  const g = state.items.find(x=>x.id===id);
+  if(g){ g.status = status; saveState(); renderTotals(); renderList(); }
+}
+function advanceGift(id){
+  const order = ["idea","bought","wrapped","given"];
+  const g = state.items.find(x=>x.id===id);
+  if(!g) return;
+  const i = order.indexOf(g.status);
+  if(i < order.length-1){ g.status = order[i+1]; saveState(); renderTotals(); renderList(); }
+}
+function setFilter(f, btn){
+  filter = f;
+  document.querySelectorAll("#filters button").forEach(b=>b.classList.remove("on"));
+  if(btn) btn.classList.add("on");
+  renderList();
+}
+function renderTotals(){
+  const tot = computeTotals(state.items, state.totalBudget);
+  document.getElementById("totPlanned").textContent = tot.planned;
+  document.getElementById("totSpent").textContent = tot.spent;
+  document.getElementById("totLeft").textContent = tot.left;
+  document.getElementById("totCount").textContent = tot.count;
+  const bar = document.getElementById("budgetBar");
+  const pct = (Number(state.totalBudget)||0) > 0 ? Math.min(100, Math.round(tot.spent / Number(state.totalBudget) * 100)) : 0;
+  bar.querySelector("i").style.width = pct + "%";
+  bar.classList.toggle("over", tot.over);
+  document.getElementById("totLeft").parentElement.classList.toggle("over", tot.over);
+  const note = document.getElementById("budgetNote");
+  if(!(Number(state.totalBudget)||0)) note.textContent = t("noBudget");
+  else if(tot.over) note.textContent = t("overTotal");
+  else note.textContent = t("onTrack");
+}
+function renderList(){
+  const box = document.getElementById("giftList");
+  const items = state.items.filter(g=>filter==="all" || g.status===filter);
+  if(!state.items.length){ box.innerHTML = '<div class="empty">'+t("empty")+'</div>'; return; }
+  if(!items.length){ box.innerHTML = '<div class="empty">'+t("emptyFilter")+'</div>'; return; }
+  box.innerHTML = items.map(g=>{
+    const over = (g.cost !== "" && g.cost !== null) ? (Number(g.cost) > (Number(g.budget)||0) && (Number(g.budget)||0) > 0)
+      : false;
+    return '<div class="item"><div class="top"><div><div class="who">'+escapeHtml(g.who)
+      +' <span class="pill '+g.status+'">'+t("st"+g.status.charAt(0).toUpperCase()+g.status.slice(1))+'</span></div>'
+      +'<div class="gift">'+escapeHtml(g.what)+'</div>'
+      +'<div class="meta">'+t("budgetFor")+': '+(g.budget||"—")
+      +(g.cost!=="" ? ' · '+t("spentLabel")+': '+g.cost+(over?' <span class="over">'+t("overBudget")+'</span>':'') : '')
+      +(g.where ? ' · '+t("whereLabel2")+': '+escapeHtml(g.where) : '')
+      +'</div></div></div>'
+      +'<div class="acts">'
+      +'<button class="btn-gold" onclick="advanceGift('+g.id+')">'+t(nextStep(g.status))+'</button>'
+      +'<select onchange="changeStatus('+g.id+', this.value)">'
+      +["idea","bought","wrapped","given"].map(s=>'<option value="'+s+'"'+(g.status===s?' selected':'')+'>'+t("st"+s.charAt(0).toUpperCase()+s.slice(1))+'</option>').join("")
+      +'</select>'
+      +'<button class="btn-ghost" onclick="removeGift('+g.id+')">×</button>'
+      +'</div></div>';
+  }).join("");
+}
+function listAsText(){
+  const tot = computeTotals(state.items, state.totalBudget);
+  const lines = [t("listHeader"), "—".repeat(24)];
+  state.items.forEach(g=>{
+    lines.push("• " + g.who + " — " + g.what + " [" + t("st"+g.status.charAt(0).toUpperCase()+g.status.slice(1)) + "]"
+      + (g.budget ? " · " + t("budgetFor") + ": " + g.budget : "")
+      + (g.cost !== "" ? " · " + t("spentLabel") + ": " + g.cost : "")
+      + (g.where ? " · " + g.where : ""));
+  });
+  lines.push("—".repeat(24));
+  lines.push(t("totalLine")+": "+(state.totalBudget||"—")+" · "+t("plannedLine")+": "+tot.planned+" · "+t("spentLine")+": "+tot.spent+" · "+t("leftLine")+": "+tot.left);
+  return lines.join("\n");
+}
+function copyText(txt, msg){
+  function done(){ showMsg("listMsg", msg, "ok"); }
+  if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(done, ()=>fallbackCopy(txt, done)); }
+  else fallbackCopy(txt, done);
+}
+function fallbackCopy(txt, done){
+  const ta=document.createElement("textarea"); ta.value=txt; document.body.appendChild(ta); ta.select();
+  try{ document.execCommand("copy"); }catch(e){}
+  document.body.removeChild(ta); done();
+}
+function copyList(){ copyText(listAsText(), t("copied")); }
+function exportJson(){
+  const blob = new Blob([JSON.stringify(state, null, 2)], {type:"application/json"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "christmas-gift-list-backup.json";
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href), 1000);
+}
+function showMsg(id, text, kind){
+  const el = document.getElementById(id);
+  el.innerHTML = text ? '<div class="msg '+kind+'">'+text+'</div>' : "";
+}
+function unlock(){
+  const code = document.getElementById("codeInput").value.trim().toUpperCase();
+  if(CONFIG.validCodes.includes(code)){
+    try{ sessionStorage.setItem("gift-unlocked","1"); }catch(e){}
+    openStudio();
+  } else showMsg("unlockMsg", t("wrongCode"), "err");
+}
+function openStudio(){
+  document.getElementById("unlockCard").classList.add("hidden");
+  document.getElementById("appCard").classList.remove("hidden");
+}
+function snow(){
+  const box = document.getElementById("snow");
+  for(let i=0;i<24;i++){
+    const s=document.createElement("span"); s.textContent="❄";
+    s.style.left=(Math.random()*100)+"%";
+    s.style.fontSize=(10+Math.random()*16)+"px";
+    s.style.animationDuration=(9+Math.random()*10)+"s";
+    s.style.animationDelay=(-Math.random()*14)+"s";
+    box.appendChild(s);
+  }
+}
+function init(){
+  applyI18n(); snow();
+  const saved = store.load();
+  if(saved){
+    state = saved;
+    if(state.items.length) nextId = Math.max.apply(null, state.items.map(g=>g.id||0)) + 1;
+    document.getElementById("totalBudget").value = state.totalBudget||"";
+  }
+  renderTotals(); renderList();
+  let unlocked = false;
+  try{ unlocked = sessionStorage.getItem("gift-unlocked")==="1"; }catch(e){}
+  const params = new URLSearchParams(location.search);
+  const urlCode = (params.get("code")||"").trim().toUpperCase();
+  if(urlCode && CONFIG.validCodes.includes(urlCode)){ try{ sessionStorage.setItem("gift-unlocked","1"); }catch(e){} unlocked = true; }
+  if(unlocked) openStudio();
+}
+init();
+</script>
+</body>
+</html>

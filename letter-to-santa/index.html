@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Letter to Santa Studio — Lettera a Babbo Natale · BJ Beyond</title>
+<style>
+  :root{ --green:#14291f; --green2:#1d3a2a; --cream:#f7f1e3; --gold:#c9a227; --red:#a63a2e; --ink:#22301f; --muted:#6b6f66; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; font-family:Georgia,'Times New Roman',serif; background:linear-gradient(180deg,var(--green),var(--green2)); color:var(--ink); min-height:100vh; }
+  .snow{ position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:0; }
+  .snow span{ position:absolute; top:-8%; color:#fff; opacity:.7; animation:fall linear infinite; }
+  @keyframes fall{ to{ transform:translateY(110vh); } }
+  .wrap{ position:relative; z-index:1; max-width:720px; margin:0 auto; padding:24px 16px 64px; }
+  .card{ background:var(--cream); border-radius:16px; padding:24px; box-shadow:0 10px 30px rgba(0,0,0,.35); margin-bottom:16px; }
+  h1{ color:var(--cream); text-align:center; font-size:30px; margin:8px 0 4px; }
+  .sub{ color:#d8cfae; text-align:center; margin:0 0 20px; font-style:italic; }
+  h2{ margin:0 0 12px; color:var(--green); font-size:22px; }
+  h3{ margin:18px 0 8px; color:var(--green); font-size:17px; }
+  p{ line-height:1.55; }
+  .small{ font-size:13px; color:var(--muted); }
+  label{ display:block; font-size:13px; font-weight:bold; margin:12px 0 4px; color:var(--green); }
+  input[type=text],input[type=number],select,textarea{ width:100%; padding:10px 12px; border:1px solid #cbbf9f; border-radius:8px; font-size:15px; font-family:inherit; background:#fff; }
+  textarea{ min-height:64px; resize:vertical; }
+  button{ font-family:inherit; cursor:pointer; border:none; border-radius:999px; padding:11px 20px; font-size:15px; font-weight:bold; }
+  .btn-red{ background:var(--red); color:#fff; }
+  .btn-gold{ background:var(--gold); color:#231a00; }
+  .btn-ghost{ background:transparent; border:1px solid var(--green); color:var(--green); }
+  .btn-row{ display:flex; gap:10px; flex-wrap:wrap; margin-top:14px; }
+  .lang{ text-align:center; margin-bottom:14px; }
+  .lang button{ background:rgba(255,255,255,.12); color:#fff; padding:6px 14px; font-size:13px; }
+  .lang button.on{ background:var(--gold); color:#231a00; }
+  .hidden{ display:none !important; }
+  .msg{ border-radius:10px; padding:12px 14px; margin:10px 0; font-size:14px; line-height:1.5; }
+  .msg.ok{ background:#e6f0df; border:1px solid #9db98a; }
+  .msg.err{ background:#fbe9e5; border:1px solid #d69a8d; }
+  .msg.info{ background:#fdf6dd; border:1px solid #d9c37a; }
+  .wish-row{ display:flex; gap:8px; margin:8px 0; }
+  .wish-row select{ flex:1; }
+  .wish-row input{ flex:2; }
+  .letter{ background:#fffdf4; border:1px solid #d8cba6; border-radius:4px; padding:28px 26px; position:relative; box-shadow:inset 0 0 0 6px #fffdf4, inset 0 0 0 7px #c9a227; }
+  .letter .seal{ position:absolute; top:-18px; right:22px; width:56px; height:56px; border-radius:50%; background:var(--red); color:#fff; display:flex; align-items:center; justify-content:center; font-size:26px; box-shadow:0 3px 8px rgba(0,0,0,.3); }
+  .letter h3{ text-align:center; font-size:20px; margin:6px 0 14px; }
+  .letter p{ font-size:16px; line-height:1.7; }
+  .letter .sig{ text-align:right; font-style:italic; margin-top:18px; }
+  .reply{ background:#eef3e6; border:1px dashed var(--gold); border-radius:12px; padding:16px 18px; margin-top:14px; }
+  footer{ text-align:center; color:#b9ad8a; font-size:12px; margin-top:24px; line-height:1.6; }
+  .linkbox{ width:100%; font-size:12px; word-break:break-all; background:#fff; border:1px solid #d8cba6; border-radius:8px; padding:10px; margin-top:8px; }
+  @media print{ body{ background:#fff; } .snow,.lang,.btn-row,footer,#formCard,#unlockCard{ display:none !important; } .card{ box-shadow:none; } .wrap{ max-width:640px; } }
+</style>
+</head>
+<body>
+<div class="snow" id="snow" aria-hidden="true"></div>
+<div class="wrap">
+  <div class="lang">
+    <button id="langEn" onclick="setLang('en')">English</button>
+    <button id="langIt" onclick="setLang('it')">Italiano</button>
+  </div>
+  <h1 data-i18n="title">Letter to Santa Studio</h1>
+  <p class="sub" data-i18n="subtitle">Lettera a Babbo Natale · a real letter, written together</p>
+
+  <!-- UNLOCK -->
+  <div class="card" id="unlockCard">
+    <h2 data-i18n="unlockTitle">Unlock your studio</h2>
+    <p data-i18n="unlockText">Enter the activation code from your Etsy purchase PDF to open the studio.</p>
+    <label for="codeInput" data-i18n="codeLabel">Activation code</label>
+    <input type="text" id="codeInput" placeholder="XXXX-XXXX" autocomplete="off">
+    <div class="btn-row"><button class="btn-red" onclick="unlock()" data-i18n="unlockBtn">Unlock</button></div>
+    <div id="unlockMsg"></div>
+    <p class="small" data-i18n="unlockNote">No account. Nothing you type leaves this browser.</p>
+  </div>
+
+  <!-- FORM -->
+  <div class="card hidden" id="formCard">
+    <h2 data-i18n="formTitle">Write the letter</h2>
+    <p data-i18n="formText">Answer together with your child. The studio turns the answers into a letter you can print, share with grandparents, or read aloud on Christmas Eve.</p>
+    <label for="childName" data-i18n="nameLabel">Child's name</label>
+    <input type="text" id="childName" placeholder="Emma">
+    <div style="display:flex; gap:10px">
+      <div style="flex:1"><label for="childAge" data-i18n="ageLabel">Age (optional)</label><input type="number" id="childAge" min="1" max="14" placeholder="7"></div>
+      <div style="flex:2"><label for="childTown" data-i18n="townLabel">Town (optional)</label><input type="text" id="childTown" placeholder="Verona"></div>
+    </div>
+    <h3 data-i18n="wishesTitle">Three wishes</h3>
+    <p class="small" data-i18n="wishesText">Pick a kind of gift, then write the wish in your own words.</p>
+    <div id="wishRows"></div>
+    <label for="deed" data-i18n="deedLabel">One good deed this year</label>
+    <input type="text" id="deed" placeholder="I helped my little brother learn to ride a bike">
+    <label for="message" data-i18n="messageLabel">A message for Santa (optional)</label>
+    <textarea id="message" maxlength="300" placeholder="Thank you for the presents, and please say hello to the reindeer."></textarea>
+    <div class="btn-row">
+      <button class="btn-red" onclick="makeLetter()" data-i18n="makeBtn">Create the letter</button>
+      <button class="btn-ghost" onclick="resetForm()" data-i18n="resetBtn">Start over</button>
+    </div>
+    <div id="formMsg"></div>
+  </div>
+
+  <!-- LETTER -->
+  <div class="card hidden" id="letterCard">
+    <div class="letter">
+      <div class="seal">★</div>
+      <h3 id="letterHeading"></h3>
+      <div id="letterBody"></div>
+      <p class="sig" id="letterSig"></p>
+    </div>
+    <div class="reply" id="replyBox">
+      <b data-i18n="replyTitle">A reply from the North Pole</b>
+      <p id="replyText" style="margin:8px 0 0"></p>
+      <p class="small" data-i18n="replyNote">A playful template, not a real message from Santa. Show it after the letter is written.</p>
+    </div>
+    <div class="btn-row">
+      <button class="btn-red" onclick="window.print()" data-i18n="printBtn">Print the letter</button>
+      <button class="btn-gold" onclick="copyLetter()" data-i18n="copyBtn">Copy letter text</button>
+      <button class="btn-ghost" onclick="copyShareLink()" data-i18n="shareBtn">Copy share link</button>
+    </div>
+    <div id="letterMsg"></div>
+    <div class="linkbox hidden" id="shareLinkBox"></div>
+    <p class="small" data-i18n="shareNote">The share link carries the letter inside it, so grandparents can open it in a browser. Nothing is stored on a server.</p>
+    <div class="btn-row"><button class="btn-ghost" onclick="backToForm()" data-i18n="editBtn">Edit the letter</button></div>
+  </div>
+
+  <footer>
+    <span data-i18n="foot1">A BJ Beyond studio · bjbeyond.studio</span><br>
+    <span data-i18n="foot2">No account, no tracking. Everything stays in your browser.</span>
+  </footer>
+</div>
+
+<script>
+/* ============================================================
+   SELLER CONFIG — read this before hosting the file.
+   Activation codes: put here the code(s) you issue in the Etsy
+   PDF instructions. DEMO-2026 is a demo code so you can test
+   the app: replace it with your real code(s) before publishing.
+   The check is client-side, as with the other BJ Beyond
+   studios: it keeps honest buyers honest, it is not a server.
+   ============================================================ */
+const CONFIG = {
+  validCodes: ["LETTERA2026"],
+  appUrl: "https://bjbeyond81.github.io/letter-to-santa/" /* optional: full URL of this hosted file. Leave empty to use the current page URL. */
+};
+
+const WISH_KINDS = {
+  en: ["a toy","a book","a game","something for sport","something to make things with","a surprise"],
+  it: ["un giocattolo","un libro","un gioco","qualcosa per lo sport","qualcosa per creare","una sorpresa"]
+};
+
+const I18N = {
+  en: {
+    title:"Letter to Santa Studio", subtitle:"Lettera a Babbo Natale · a real letter, written together",
+    unlockTitle:"Unlock your studio", unlockText:"Enter the activation code from your Etsy purchase PDF to open the studio.",
+    codeLabel:"Activation code", unlockBtn:"Unlock", unlockNote:"No account. Nothing you type leaves this browser.",
+    wrongCode:"That code does not match. Check the PDF from your Etsy purchase.",
+    formTitle:"Write the letter", formText:"Answer together with your child. The studio turns the answers into a letter you can print, share with grandparents, or read aloud on Christmas Eve.",
+    nameLabel:"Child's name", ageLabel:"Age (optional)", townLabel:"Town (optional)",
+    wishesTitle:"Three wishes", wishesText:"Pick a kind of gift, then write the wish in your own words.",
+    deedLabel:"One good deed this year", messageLabel:"A message for Santa (optional)",
+    makeBtn:"Create the letter", resetBtn:"Start over",
+    replyTitle:"A reply from the North Pole", replyNote:"A playful template, not a real message from Santa. Show it after the letter is written.",
+    printBtn:"Print the letter", copyBtn:"Copy letter text", shareBtn:"Copy share link",
+    shareNote:"The share link carries the letter inside it, so grandparents can open it in a browser. Nothing is stored on a server.",
+    editBtn:"Edit the letter",
+    foot1:"A BJ Beyond studio · bjbeyond.studio", foot2:"No account, no tracking. Everything stays in your browser.",
+    needName:"Write the child's name first.", needWish:"Write at least one wish.",
+    heading:"Dear Santa,",
+    line1:"My name is ", line1b:" and I am ", line1c:" years old. I live in ",
+    line1noage:"Hello! My name is ",
+    line1notown:".",
+    wishesIntro:"This year, I would love:",
+    deedIntro:"This year I did something good: ",
+    msgIntro:"And I wanted to tell you: ",
+    closing:"Thank you for reading my letter. I will leave you milk and cookies, and a carrot for the reindeer. Merry Christmas!",
+    love:"With love,",
+    replyText:" was on my list this year, and the elves tell me the workshop is busy. Keep being kind, keep reading, and leave the cookies where I can find them. See you on Christmas Eve! — Santa",
+    copied:"Copied.", linkCopied:"Share link copied."
+  },
+  it: {
+    title:"Letter to Santa Studio", subtitle:"Lettera a Babbo Natale · una vera lettera, scritta insieme",
+    unlockTitle:"Sblocca lo studio", unlockText:"Inserisci il codice di attivazione del PDF ricevuto con l'acquisto su Etsy.",
+    codeLabel:"Codice di attivazione", unlockBtn:"Sblocca", unlockNote:"Nessun account. Niente di ciò che scrivi lascia questo browser.",
+    wrongCode:"Codice non valido. Controlla il PDF ricevuto con l'acquisto su Etsy.",
+    formTitle:"Scrivi la lettera", formText:"Rispondete insieme al vostro bambino. Lo studio trasforma le risposte in una lettera da stampare, condividere con i nonni o leggere la vigilia di Natale.",
+    nameLabel:"Nome del bambino", ageLabel:"Età (facoltativo)", townLabel:"Città (facoltativo)",
+    wishesTitle:"Tre desideri", wishesText:"Scegli il tipo di regalo, poi scrivi il desiderio con le tue parole.",
+    deedLabel:"Una buona azione di quest'anno", messageLabel:"Un messaggio per Babbo Natale (facoltativo)",
+    makeBtn:"Crea la lettera", resetBtn:"Ricomincia",
+    replyTitle:"Una risposta dal Polo Nord", replyNote:"Un modello giocoso, non un vero messaggio di Babbo Natale. Mostralo dopo aver scritto la lettera.",
+    printBtn:"Stampa la lettera", copyBtn:"Copia il testo", shareBtn:"Copia il link",
+    shareNote:"Il link contiene la lettera, così i nonni possono aprirla nel browser. Niente è salvato su un server.",
+    editBtn:"Modifica la lettera",
+    foot1:"Uno studio BJ Beyond · bjbeyond.studio", foot2:"Nessun account, nessun tracciamento. Tutto resta nel tuo browser.",
+    needName:"Scrivi prima il nome del bambino.", needWish:"Scrivi almeno un desiderio.",
+    heading:"Caro Babbo Natale,",
+    line1:"Mi chiamo ", line1b:" e ho ", line1c:" anni. Abito a ",
+    line1noage:"Ciao! Mi chiamo ",
+    line1notown:".",
+    wishesIntro:"Quest'anno mi piacerebbe ricevere:",
+    deedIntro:"Quest'anno ho fatto una cosa buona: ",
+    msgIntro:"E volevo dirti: ",
+    closing:"Grazie per aver letto la mia lettera. Ti lascerò latte e biscotti, e una carota per le renne. Buon Natale!",
+    love:"Con affetto,",
+    replyText:" era nella mia lista quest'anno, e gli elfi mi dicono che il laboratorio è al lavoro. Continua a essere gentile, continua a leggere, e lascia i biscotti dove li trovo. Ci vediamo la vigilia di Natale! — Babbo Natale",
+    copied:"Copiato.", linkCopied:"Link copiato."
+  }
+};
+let lang = (navigator.language || "en").slice(0,2) === "it" ? "it" : "en";
+function t(k){ return I18N[lang][k]; }
+function setLang(l){ lang = l; document.documentElement.lang = l; applyI18n(); renderWishRows(); if(letterData) renderLetter(); }
+function applyI18n(){
+  document.querySelectorAll("[data-i18n]").forEach(el=>{ const k=el.getAttribute("data-i18n"); if(I18N[lang][k]) el.textContent = I18N[lang][k]; });
+  document.getElementById("langEn").classList.toggle("on", lang==="en");
+  document.getElementById("langIt").classList.toggle("on", lang==="it");
+}
+function escapeHtml(s){ return String(s).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function encodeData(obj){
+  const s = btoa(unescape(encodeURIComponent(JSON.stringify(obj))));
+  return s.replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+}
+function decodeData(s){
+  s = s.replace(/-/g,"+").replace(/_/g,"/");
+  while(s.length % 4) s += "=";
+  return JSON.parse(decodeURIComponent(escape(atob(s))));
+}
+function baseUrl(){ if(CONFIG.appUrl) return CONFIG.appUrl; return location.href.split("#")[0].split("?")[0]; }
+
+let letterData = null;
+
+function renderWishRows(){
+  const box = document.getElementById("wishRows");
+  const kinds = WISH_KINDS[lang];
+  const vals = letterData ? letterData.wishes : [{k:0,w:""},{k:1,w:""},{k:2,w:""}];
+  box.innerHTML = vals.map((v,i)=>{
+    const opts = kinds.map((k,ki)=>'<option value="'+ki+'"'+(ki===v.k?' selected':'')+'>'+escapeHtml(k)+'</option>').join("");
+    return '<div class="wish-row"><select id="wishKind'+i+'">'+opts+'</select>'
+      +'<input type="text" id="wishText'+i+'" maxlength="80" placeholder="..." value="'+escapeHtml(v.w)+'"></div>';
+  }).join("");
+}
+
+/* Pure logic: build the letter text from the answers. */
+function buildLetterText(d, l){
+  const L = I18N[l];
+  const lines = [];
+  lines.push(L.heading);
+  lines.push("");
+  let intro;
+  if(d.age && d.town) intro = L.line1 + d.name + L.line1b + d.age + L.line1c + d.town + ".";
+  else if(d.age) intro = L.line1 + d.name + L.line1b + d.age + " " + (l==="it" ? "anni." : "years old.");
+  else if(d.town) intro = L.line1noage + d.name + (l==="it" ? ". Abito a " : ". I live in ") + d.town + ".";
+  else intro = L.line1noage + d.name + L.line1notown;
+  lines.push(intro);
+  lines.push("");
+  const wishes = d.wishes.filter(w=>w.w.trim());
+  if(wishes.length){
+    lines.push(L.wishesIntro);
+    wishes.forEach(w=>lines.push("• " + WISH_KINDS[l][w.k] + ": " + w.w.trim()));
+    lines.push("");
+  }
+  if(d.deed.trim()){ lines.push(L.deedIntro + d.deed.trim()); lines.push(""); }
+  if(d.message.trim()){ lines.push(L.msgIntro + d.message.trim()); lines.push(""); }
+  lines.push(L.closing);
+  lines.push("");
+  lines.push(L.love);
+  lines.push(d.name);
+  return lines.join("\n");
+}
+
+function readForm(){
+  return {
+    name: document.getElementById("childName").value.trim(),
+    age: document.getElementById("childAge").value.trim(),
+    town: document.getElementById("childTown").value.trim(),
+    wishes: [0,1,2].map(i=>({ k: Number(document.getElementById("wishKind"+i).value), w: document.getElementById("wishText"+i).value.trim() })),
+    deed: document.getElementById("deed").value.trim(),
+    message: document.getElementById("message").value.trim(),
+    lang: lang
+  };
+}
+function makeLetter(){
+  const d = readForm();
+  if(!d.name){ showMsg("formMsg", t("needName"), "err"); return; }
+  if(!d.wishes.some(w=>w.w)){ showMsg("formMsg", t("needWish"), "err"); return; }
+  letterData = d;
+  try{ localStorage.setItem("santa-letter-v1", JSON.stringify(d)); }catch(e){}
+  showMsg("formMsg","", "");
+  document.getElementById("formCard").classList.add("hidden");
+  document.getElementById("letterCard").classList.remove("hidden");
+  renderLetter();
+}
+function renderLetter(){
+  const d = letterData;
+  const text = buildLetterText(d, d.lang || lang);
+  const html = text.split("\n").map(line=>{
+    if(!line.trim()) return "<div style='height:10px'></div>";
+    return "<p>"+escapeHtml(line)+"</p>";
+  }).join("");
+  document.getElementById("letterHeading").textContent = t("heading");
+  document.getElementById("letterBody").innerHTML = html;
+  document.getElementById("letterSig").textContent = t("love") + " " + d.name;
+  document.getElementById("replyText").textContent = d.name + t("replyText");
+  const link = baseUrl() + "#l=" + encodeData(d);
+  const box = document.getElementById("shareLinkBox");
+  box.textContent = link; box.classList.remove("hidden");
+}
+function copyText(txt, msg){
+  function done(){ showMsg("letterMsg", msg, "ok"); }
+  if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(done, ()=>fallbackCopy(txt, done)); }
+  else fallbackCopy(txt, done);
+}
+function fallbackCopy(txt, done){
+  const ta=document.createElement("textarea"); ta.value=txt; document.body.appendChild(ta); ta.select();
+  try{ document.execCommand("copy"); }catch(e){}
+  document.body.removeChild(ta); done();
+}
+function copyLetter(){ copyText(buildLetterText(letterData, letterData.lang || lang), t("copied")); }
+function copyShareLink(){
+  const link = baseUrl() + "#l=" + encodeData(letterData);
+  copyText(link, t("linkCopied"));
+}
+function backToForm(){
+  document.getElementById("letterCard").classList.add("hidden");
+  document.getElementById("formCard").classList.remove("hidden");
+  renderWishRows();
+}
+function resetForm(){
+  letterData = null;
+  try{ localStorage.removeItem("santa-letter-v1"); }catch(e){}
+  ["childName","childAge","childTown","deed","message"].forEach(id=>document.getElementById(id).value="");
+  renderWishRows();
+}
+function showMsg(id, text, kind){
+  const el = document.getElementById(id);
+  el.innerHTML = text ? '<div class="msg '+kind+'">'+text+'</div>' : "";
+}
+function unlock(){
+  const code = document.getElementById("codeInput").value.trim().toUpperCase();
+  if(CONFIG.validCodes.includes(code)){
+    try{ sessionStorage.setItem("santa-unlocked","1"); }catch(e){}
+    openStudio();
+  } else showMsg("unlockMsg", t("wrongCode"), "err");
+}
+function openStudio(){
+  document.getElementById("unlockCard").classList.add("hidden");
+  document.getElementById("formCard").classList.remove("hidden");
+}
+function snow(){
+  const box = document.getElementById("snow");
+  for(let i=0;i<24;i++){
+    const s=document.createElement("span"); s.textContent="❄";
+    s.style.left=(Math.random()*100)+"%";
+    s.style.fontSize=(10+Math.random()*16)+"px";
+    s.style.animationDuration=(9+Math.random()*10)+"s";
+    s.style.animationDelay=(-Math.random()*14)+"s";
+    box.appendChild(s);
+  }
+}
+function init(){
+  applyI18n(); snow();
+  try{
+    const saved = JSON.parse(localStorage.getItem("santa-letter-v1")||"null");
+    if(saved){
+      letterData = saved;
+      document.getElementById("childName").value = saved.name||"";
+      document.getElementById("childAge").value = saved.age||"";
+      document.getElementById("childTown").value = saved.town||"";
+      document.getElementById("deed").value = saved.deed||"";
+      document.getElementById("message").value = saved.message||"";
+    }
+  }catch(e){}
+  renderWishRows();
+  /* Shared letter mode: a link opens the letter directly, no code needed. */
+  if(location.hash && location.hash.indexOf("#l=")===0){
+    try{
+      const data = decodeData(location.hash.slice(3));
+      if(data && data.name){
+        letterData = data;
+        if(data.lang) { lang = data.lang; applyI18n(); }
+        document.getElementById("unlockCard").classList.add("hidden");
+        document.getElementById("letterCard").classList.remove("hidden");
+        renderLetter();
+        return;
+      }
+    }catch(e){}
+  }
+  let unlocked = false;
+  try{ unlocked = sessionStorage.getItem("santa-unlocked")==="1"; }catch(e){}
+  const params = new URLSearchParams(location.search);
+  const urlCode = (params.get("code")||"").trim().toUpperCase();
+  if(urlCode && CONFIG.validCodes.includes(urlCode)){ try{ sessionStorage.setItem("santa-unlocked","1"); }catch(e){} unlocked = true; }
+  if(unlocked) openStudio();
+}
+init();
+</script>
+</body>
+</html>

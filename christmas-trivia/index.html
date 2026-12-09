@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christmas Trivia Challenge — Quiz di Natale · BJ Beyond</title>
+<style>
+  :root{ --green:#14291f; --green2:#1d3a2a; --cream:#f7f1e3; --gold:#c9a227; --red:#a63a2e; --ink:#22301f; --muted:#6b6f66; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; font-family:Georgia,'Times New Roman',serif; background:linear-gradient(180deg,var(--green),var(--green2)); color:var(--ink); min-height:100vh; }
+  .snow{ position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:0; }
+  .snow span{ position:absolute; top:-8%; color:#fff; opacity:.7; animation:fall linear infinite; }
+  @keyframes fall{ to{ transform:translateY(110vh); } }
+  .wrap{ position:relative; z-index:1; max-width:720px; margin:0 auto; padding:24px 16px 64px; }
+  .card{ background:var(--cream); border-radius:16px; padding:24px; box-shadow:0 10px 30px rgba(0,0,0,.35); margin-bottom:16px; }
+  h1{ color:var(--cream); text-align:center; font-size:30px; margin:8px 0 4px; letter-spacing:.5px; }
+  .sub{ color:#d8cfae; text-align:center; margin:0 0 20px; font-style:italic; }
+  h2{ margin:0 0 12px; color:var(--green); font-size:22px; }
+  h3{ margin:18px 0 8px; color:var(--green); font-size:17px; }
+  p{ line-height:1.55; }
+  .small{ font-size:13px; color:var(--muted); }
+  label{ display:block; font-size:13px; font-weight:bold; margin:12px 0 4px; color:var(--green); }
+  input[type=text],input[type=date],input[type=number],select,textarea{ width:100%; padding:10px 12px; border:1px solid #cbbf9f; border-radius:8px; font-size:15px; font-family:inherit; background:#fff; }
+  textarea{ min-height:64px; resize:vertical; }
+  button{ font-family:inherit; cursor:pointer; border:none; border-radius:999px; padding:11px 20px; font-size:15px; font-weight:bold; }
+  .btn-red{ background:var(--red); color:#fff; }
+  .btn-gold{ background:var(--gold); color:#231a00; }
+  .btn-ghost{ background:transparent; border:1px solid var(--green); color:var(--green); }
+  .btn-row{ display:flex; gap:10px; flex-wrap:wrap; margin-top:14px; }
+  .lang{ text-align:center; margin-bottom:14px; }
+  .lang button{ background:rgba(255,255,255,.12); color:#fff; padding:6px 14px; font-size:13px; }
+  .lang button.on{ background:var(--gold); color:#231a00; }
+  .hidden{ display:none !important; }
+  .msg{ border-radius:10px; padding:12px 14px; margin:10px 0; font-size:14px; line-height:1.5; }
+  .msg.ok{ background:#e6f0df; border:1px solid #9db98a; }
+  .msg.err{ background:#fbe9e5; border:1px solid #d69a8d; }
+  .msg.info{ background:#fdf6dd; border:1px solid #d9c37a; }
+  footer{ text-align:center; color:#b9ad8a; font-size:12px; margin-top:24px; line-height:1.6; }
+  .linkbox{ width:100%; font-size:12px; word-break:break-all; background:#fff; border:1px solid #d8cba6; border-radius:8px; padding:10px; margin-top:8px; }
+  .progress{ height:10px; background:#e3d9bd; border-radius:999px; overflow:hidden; margin:0 0 16px; }
+  .progress div{ height:100%; background:var(--gold); width:0%; transition:width .3s; }
+  .qcount{ font-size:13px; color:var(--muted); margin-bottom:6px; }
+  .question{ font-size:21px; line-height:1.45; color:var(--green); margin:0 0 16px; }
+  .opt{ display:block; width:100%; text-align:left; background:#fff; border:1px solid #d8cba6; color:var(--ink); border-radius:10px; padding:12px 14px; margin:8px 0; font-weight:normal; font-size:16px; }
+  .opt:hover:not(:disabled){ border-color:var(--gold); }
+  .opt:disabled{ cursor:default; opacity:.85; }
+  .opt.correct{ background:#dcead2; border-color:#7ba05b; font-weight:bold; }
+  .opt.wrong{ background:#f6d9d3; border-color:#c07868; }
+  .score-big{ text-align:center; padding:8px 0; }
+  .score-big .num{ font-size:56px; color:var(--red); font-weight:bold; line-height:1.1; }
+  .score-big .tier{ font-size:19px; color:var(--green); margin-top:8px; }
+  .score-big .who{ font-size:15px; color:var(--muted); }
+  @media print{ body{ background:#fff; } .snow,.lang,.btn-row,footer{ display:none !important; } .card{ box-shadow:none; } }
+</style>
+</head>
+<body>
+<div class="snow" id="snow" aria-hidden="true"></div>
+<div class="wrap">
+  <div class="lang">
+    <button id="langEn" onclick="setLang('en')">English</button>
+    <button id="langIt" onclick="setLang('it')">Italiano</button>
+  </div>
+  <h1 data-i18n="title">Christmas Trivia Challenge</h1>
+  <p class="sub" data-i18n="subtitle">Quiz di Natale · ten questions, one Christmas champion</p>
+
+  <!-- UNLOCK -->
+  <div class="card" id="unlockCard">
+    <h2 data-i18n="unlockTitle">Unlock your studio</h2>
+    <p data-i18n="unlockText">Enter the activation code from your Etsy purchase PDF to open the studio.</p>
+    <label for="codeInput" data-i18n="codeLabel">Activation code</label>
+    <input type="text" id="codeInput" placeholder="XXXX-XXXX" autocomplete="off">
+    <div class="btn-row"><button class="btn-red" onclick="unlock()" data-i18n="unlockBtn">Unlock</button></div>
+    <div id="unlockMsg"></div>
+    <p class="small" data-i18n="unlockNote">No account. Nothing you type leaves this browser.</p>
+  </div>
+
+  <!-- START -->
+  <div class="card hidden" id="startCard">
+    <h2 data-i18n="startTitle">Ready to play?</h2>
+    <p data-i18n="startText">Ten multiple-choice Christmas questions, one at a time. Answer and find out right away if you were right. At the end you get your score card and a link to challenge a friend.</p>
+    <label for="playerName" data-i18n="nameLabel">Your name (optional)</label>
+    <input type="text" id="playerName" placeholder="Your name">
+    <div class="btn-row"><button class="btn-red" onclick="startQuiz()" data-i18n="startBtn">Start the quiz</button></div>
+    <p class="small" data-i18n="startNote">Your name is only used on your score card and in the challenge link. It never leaves this browser except inside the link you choose to share.</p>
+  </div>
+
+  <!-- QUIZ -->
+  <div class="card hidden" id="quizCard">
+    <div class="progress"><div id="progressBar"></div></div>
+    <div class="qcount" id="qCount"></div>
+    <h2 class="question" id="qText"></h2>
+    <div id="options"></div>
+    <div id="feedbackMsg"></div>
+    <div class="btn-row"><button class="btn-gold hidden" id="nextBtn" onclick="nextQuestion()" data-i18n="nextBtn">Next question</button></div>
+  </div>
+
+  <!-- RESULT (your own score) -->
+  <div class="card hidden" id="resultCard">
+    <h2 data-i18n="resultsTitle">Your score</h2>
+    <div class="score-big">
+      <div class="who" id="resultWho"></div>
+      <div class="num" id="resultScore"></div>
+      <div class="tier" id="resultTier"></div>
+    </div>
+    <h3 data-i18n="shareTitle">Challenge a friend</h3>
+    <p data-i18n="shareText">Send this link to a friend: they will see your score card and can play the quiz themselves.</p>
+    <div class="linkbox" id="shareLink"></div>
+    <div class="btn-row">
+      <button class="btn-gold" onclick="copyShareLink()" data-i18n="copyLink">Copy link</button>
+      <button class="btn-ghost" onclick="playAgain()" data-i18n="playAgainBtn">Play again</button>
+    </div>
+    <div id="copyMsg"></div>
+    <p class="small" data-i18n="savedNote">Your score is saved on this device only. If you clear this browser, it is gone.</p>
+  </div>
+
+  <!-- SHARED RESULT (opened from a challenge link, no code needed) -->
+  <div class="card hidden" id="sharedCard">
+    <h2 data-i18n="sharedTitle">A Christmas challenge</h2>
+    <div class="score-big">
+      <div class="who" id="sharedWho"></div>
+      <div class="num" id="sharedScore"></div>
+      <div class="tier" id="sharedTier"></div>
+    </div>
+    <p data-i18n="sharedInvite">Think you can do better? Play the Christmas Trivia Challenge and beat this score.</p>
+    <div class="btn-row" style="justify-content:center"><button class="btn-red" onclick="playFromShared()" data-i18n="playBtn">Play the quiz</button></div>
+    <p class="small" data-i18n="sharedNote">Playing needs your own copy of the studio: the link and activation code from your Etsy purchase.</p>
+  </div>
+
+  <footer>
+    <span data-i18n="foot1">A BJ Beyond studio · bjbeyond.studio</span><br>
+    <span data-i18n="foot2">No account, no tracking. Everything stays in your browser.</span>
+  </footer>
+</div>
+
+<script>
+/* ============================================================
+   SELLER CONFIG — read this before hosting the file.
+   Activation codes: put here the code(s) you issue in the Etsy
+   PDF instructions. Buyers receive ONE code in their PDF; the
+   link in the PDF can also carry it as ?code=XXXX-XXXX.
+   DEMO-2026 is a demo code so you can test the app: replace
+   it with your real code(s) before publishing the listing.
+   The check is client-side, as with the other BJ Beyond
+   studios: it keeps honest buyers honest, it is not a server.
+   ============================================================ */
+const CONFIG = {
+  validCodes: ["TRIVIA2026"],
+  appUrl: "https://bjbeyond81.github.io/christmas-trivia/" /* optional: full URL of this hosted file, used to build share links. Leave empty to use the current page URL. */
+};
+
+/* Pure data: the 10 questions, EN and IT. Each entry: {q, options[4], correct (0-based index)}. */
+const QUESTIONS = {
+  en: [
+    { q: "In 'A Christmas Carol', how many spirits visit Ebenezer Scrooge?", options: ["Two", "Three", "Four", "Seven"], correct: 1 },
+    { q: "Which reindeer has the red nose?", options: ["Dasher", "Comet", "Rudolph", "Blitzen"], correct: 2 },
+    { q: "Which country started the tradition of the Christmas tree?", options: ["France", "Germany", "England", "Norway"], correct: 1 },
+    { q: "What plant do people kiss under at Christmas?", options: ["Holly", "Ivy", "Mistletoe", "Poinsettia"], correct: 2 },
+    { q: "How many days of Christmas are there in the song 'The Twelve Days of Christmas'?", options: ["Ten", "Eleven", "Twelve", "Thirteen"], correct: 2 },
+    { q: "What is the name of the snowman in the famous song?", options: ["Frosty", "Olaf", "Snowy", "Jack"], correct: 0 },
+    { q: "Which creamy drink is a Christmas classic?", options: ["Eggnog", "Lemonade", "Hot cocoa", "Apple cider"], correct: 0 },
+    { q: "In 'Home Alone', what is the boy's first name?", options: ["Kevin", "Sam", "Alex", "Tom"], correct: 0 },
+    { q: "Which saint inspired Santa Claus?", options: ["Saint Patrick", "Saint Nicholas", "Saint Francis", "Saint Peter"], correct: 1 },
+    { q: "On which date is Christmas Eve?", options: ["23 December", "24 December", "25 December", "26 December"], correct: 1 }
+  ],
+  it: [
+    { q: "Nel 'Canto di Natale', quanti spiriti visitano Ebenezer Scrooge?", options: ["Due", "Tre", "Quattro", "Sette"], correct: 1 },
+    { q: "Quale renna ha il naso rosso?", options: ["Dasher", "Comet", "Rudolph", "Blitzen"], correct: 2 },
+    { q: "Quale paese ha dato origine alla tradizione dell'albero di Natale?", options: ["Francia", "Germania", "Inghilterra", "Norvegia"], correct: 1 },
+    { q: "Sotto quale pianta ci si bacia a Natale?", options: ["Agrifoglio", "Edera", "Vischio", "Stella di Natale"], correct: 2 },
+    { q: "Quanti giorni di Natale ci sono nella canzone 'The Twelve Days of Christmas'?", options: ["Dieci", "Undici", "Dodici", "Tredici"], correct: 2 },
+    { q: "Come si chiama il pupazzo di neve della famosa canzone?", options: ["Frosty", "Olaf", "Snowy", "Jack"], correct: 0 },
+    { q: "Quale bevanda cremosa è un classico di Natale?", options: ["Eggnog", "Limonata", "Cioccolata calda", "Sidro di mele"], correct: 0 },
+    { q: "In 'Mamma, ho perso l'aereo', come si chiama il bambino?", options: ["Kevin", "Sam", "Alex", "Tom"], correct: 0 },
+    { q: "Quale santo ha ispirato Babbo Natale?", options: ["San Patrizio", "San Nicola", "San Francesco", "San Pietro"], correct: 1 },
+    { q: "In che data è la Vigilia di Natale?", options: ["23 dicembre", "24 dicembre", "25 dicembre", "26 dicembre"], correct: 1 }
+  ]
+};
+
+/* Pure logic: count correct answers. answers = array of chosen option indices (0-based). */
+function scoreQuiz(answers, langOverride){
+  const qs = QUESTIONS[langOverride || lang];
+  let score = 0;
+  (answers || []).forEach((a, i)=>{
+    if(i < qs.length && a === qs[i].correct) score++;
+  });
+  return score;
+}
+function tierKey(score){
+  if(score === 10) return "tierPerfect";
+  if(score >= 8) return "tierExpert";
+  if(score >= 5) return "tierGood";
+  if(score >= 3) return "tierWarmup";
+  return "tierCoal";
+}
+
+const I18N = {
+  en: {
+    title:"Christmas Trivia Challenge", subtitle:"Quiz di Natale · ten questions, one Christmas champion",
+    unlockTitle:"Unlock your studio", unlockText:"Enter the activation code from your Etsy purchase PDF to open the studio.",
+    codeLabel:"Activation code", unlockBtn:"Unlock",
+    unlockNote:"No account. Nothing you type leaves this browser.",
+    wrongCode:"That code does not match. Check the PDF from your Etsy purchase.",
+    startTitle:"Ready to play?",
+    startText:"Ten multiple-choice Christmas questions, one at a time. Answer and find out right away if you were right. At the end you get your score card and a link to challenge a friend.",
+    nameLabel:"Your name (optional)", startBtn:"Start the quiz",
+    startNote:"Your name is only used on your score card and in the challenge link. It never leaves this browser except inside the link you choose to share.",
+    nextBtn:"Next question", seeResultsBtn:"See my score",
+    qLabel:"Question", ofLabel:"of",
+    correctMsg:"Correct! Well done.",
+    wrongMsg:"Not quite. The correct answer was: ",
+    resultsTitle:"Your score",
+    tierPerfect:"Perfect! A true Christmas master!",
+    tierExpert:"Excellent! A Christmas expert!",
+    tierGood:"Good going! You know your Christmas.",
+    tierWarmup:"A good warm-up. The tree still needs decorating.",
+    tierCoal:"Coal in your stocking this year. Time for a rematch!",
+    shareTitle:"Challenge a friend",
+    shareText:"Send this link to a friend: they will see your score card and can play the quiz themselves.",
+    copyLink:"Copy link", copied:"Copied.",
+    playAgainBtn:"Play again",
+    savedNote:"Your score is saved on this device only. If you clear this browser, it is gone.",
+    sharedTitle:"A Christmas challenge",
+    sharedInvite:"Think you can do better? Play the Christmas Trivia Challenge and beat this score.",
+    playBtn:"Play the quiz",
+    sharedNote:"Playing needs your own copy of the studio: the link and activation code from your Etsy purchase.",
+    scoreOf:"out of 10",
+    foot1:"A BJ Beyond studio · bjbeyond.studio", foot2:"No account, no tracking. Everything stays in your browser."
+  },
+  it: {
+    title:"Christmas Trivia Challenge", subtitle:"Quiz di Natale · dieci domande, un solo campione di Natale",
+    unlockTitle:"Sblocca lo studio", unlockText:"Inserisci il codice di attivazione del PDF ricevuto con l'acquisto su Etsy.",
+    codeLabel:"Codice di attivazione", unlockBtn:"Sblocca",
+    unlockNote:"Nessun account. Niente di ciò che scrivi lascia questo browser.",
+    wrongCode:"Codice non valido. Controlla il PDF ricevuto con l'acquisto su Etsy.",
+    startTitle:"Pronto a giocare?",
+    startText:"Dieci domande di Natale a risposta multipla, una alla volta. Rispondi e scopri subito se hai indovinato. Alla fine ricevi la tua scheda punteggio e un link per sfidare un amico.",
+    nameLabel:"Il tuo nome (facoltativo)", startBtn:"Inizia il quiz",
+    startNote:"Il tuo nome serve solo per la scheda punteggio e per il link della sfida. Non lascia mai questo browser, se non dentro il link che scegli di condividere.",
+    nextBtn:"Prossima domanda", seeResultsBtn:"Vedi il mio punteggio",
+    qLabel:"Domanda", ofLabel:"di",
+    correctMsg:"Giusto! Ben fatto.",
+    wrongMsg:"Non proprio. La risposta corretta era: ",
+    resultsTitle:"Il tuo punteggio",
+    tierPerfect:"Perfetto! Un vero maestro del Natale!",
+    tierExpert:"Ottimo! Un esperto di Natale!",
+    tierGood:"Ben fatto! Conosci il tuo Natale.",
+    tierWarmup:"Un buon riscaldamento. L'albero è ancora da decorare.",
+    tierCoal:"Carbone nella calza quest'anno. È ora di una rivincita!",
+    shareTitle:"Sfida un amico",
+    shareText:"Invia questo link a un amico: vedrà la tua scheda punteggio e potrà giocare anche lui.",
+    copyLink:"Copia link", copied:"Copiato.",
+    playAgainBtn:"Gioca di nuovo",
+    savedNote:"Il tuo punteggio è salvato solo su questo dispositivo. Se cancelli il browser, sparisce.",
+    sharedTitle:"Una sfida di Natale",
+    sharedInvite:"Pensi di fare meglio? Gioca alla Christmas Trivia Challenge e batti questo punteggio.",
+    playBtn:"Gioca al quiz",
+    sharedNote:"Per giocare serve la tua copia dello studio: link e codice di attivazione ricevuti con l'acquisto su Etsy.",
+    scoreOf:"su 10",
+    foot1:"Uno studio BJ Beyond · bjbeyond.studio", foot2:"Nessun account, nessun tracciamento. Tutto resta nel tuo browser."
+  }
+};
+let lang = (navigator.language || "en").slice(0,2) === "it" ? "it" : "en";
+function t(k){ return I18N[lang][k]; }
+function setLang(l){
+  lang = l; document.documentElement.lang = l; applyI18n();
+  if(state.idx >= 0 && !state.done && document.getElementById("quizCard") && !document.getElementById("quizCard").classList.contains("hidden")) renderQuestion();
+  if(state.done) showResult(state.score);
+}
+function applyI18n(){
+  document.querySelectorAll("[data-i18n]").forEach(el=>{ const k=el.getAttribute("data-i18n"); if(I18N[lang][k]) el.textContent = I18N[lang][k]; });
+  document.getElementById("langEn").classList.toggle("on", lang==="en");
+  document.getElementById("langIt").classList.toggle("on", lang==="it");
+}
+
+function encodeData(obj){
+  const s = btoa(unescape(encodeURIComponent(JSON.stringify(obj))));
+  return s.replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+}
+function decodeData(s){
+  s = s.replace(/-/g,"+").replace(/_/g,"/");
+  while(s.length % 4) s += "=";
+  return JSON.parse(decodeURIComponent(escape(atob(s))));
+}
+function baseUrl(){
+  if(CONFIG.appUrl) return CONFIG.appUrl;
+  return location.href.split("#")[0].split("?")[0];
+}
+
+const store = {
+  load(){ try{ return JSON.parse(localStorage.getItem("trivia-studio-v1")||"null"); }catch(e){ return null; } },
+  save(d){ try{ localStorage.setItem("trivia-studio-v1", JSON.stringify(d)); }catch(e){} },
+  clear(){ try{ localStorage.removeItem("trivia-studio-v1"); }catch(e){} }
+};
+let state = { name:"", idx:0, answers:[], answered:false, score:0, done:false };
+
+function showMsg(id, text, kind){
+  const el = document.getElementById(id);
+  el.innerHTML = text ? '<div class="msg '+kind+'">'+text+'</div>' : "";
+}
+function escapeHtml(s){ return String(s).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+
+function startQuiz(){
+  state.name = document.getElementById("playerName").value.trim();
+  state.idx = 0; state.answers = []; state.answered = false; state.score = 0; state.done = false;
+  document.getElementById("startCard").classList.add("hidden");
+  document.getElementById("resultCard").classList.add("hidden");
+  document.getElementById("quizCard").classList.remove("hidden");
+  renderQuestion();
+}
+function renderQuestion(){
+  const qs = QUESTIONS[lang];
+  const q = qs[state.idx];
+  document.getElementById("progressBar").style.width = (state.idx / qs.length * 100) + "%";
+  document.getElementById("qCount").textContent = t("qLabel") + " " + (state.idx + 1) + " " + t("ofLabel") + " " + qs.length;
+  document.getElementById("qText").textContent = q.q;
+  document.getElementById("options").innerHTML = q.options.map((o,i)=>'<button class="opt" id="opt'+i+'" onclick="choose('+i+')">'+escapeHtml(o)+'</button>').join("");
+  showMsg("feedbackMsg","", "");
+  document.getElementById("nextBtn").classList.add("hidden");
+  document.getElementById("nextBtn").textContent = state.idx === qs.length - 1 ? t("seeResultsBtn") : t("nextBtn");
+  state.answered = false;
+}
+function choose(i){
+  if(state.answered) return;
+  state.answered = true;
+  const qs = QUESTIONS[lang];
+  const q = qs[state.idx];
+  state.answers[state.idx] = i;
+  for(let j=0;j<4;j++){
+    const btn = document.getElementById("opt"+j);
+    btn.disabled = true;
+    if(j === q.correct) btn.classList.add("correct");
+    else if(j === i) btn.classList.add("wrong");
+  }
+  if(i === q.correct) showMsg("feedbackMsg", t("correctMsg"), "ok");
+  else showMsg("feedbackMsg", t("wrongMsg") + escapeHtml(q.options[q.correct]), "err");
+  document.getElementById("nextBtn").classList.remove("hidden");
+}
+function nextQuestion(){
+  const qs = QUESTIONS[lang];
+  if(state.idx < qs.length - 1){ state.idx++; renderQuestion(); }
+  else finishQuiz();
+}
+function finishQuiz(){
+  state.score = scoreQuiz(state.answers);
+  state.done = true;
+  store.save({ name: state.name, score: state.score });
+  document.getElementById("quizCard").classList.add("hidden");
+  showResult(state.score);
+}
+function shareLink(){
+  const data = { n: state.name || "", s: state.score };
+  return baseUrl() + "#s=" + encodeData(data);
+}
+function showResult(score){
+  document.getElementById("resultCard").classList.remove("hidden");
+  document.getElementById("resultWho").textContent = state.name || "";
+  document.getElementById("resultScore").textContent = score + " " + t("scoreOf");
+  document.getElementById("resultTier").textContent = t(tierKey(score));
+  document.getElementById("shareLink").textContent = shareLink();
+  document.getElementById("progressBar").style.width = "100%";
+}
+function showShared(data){
+  document.getElementById("unlockCard").classList.add("hidden");
+  document.getElementById("startCard").classList.add("hidden");
+  document.getElementById("quizCard").classList.add("hidden");
+  document.getElementById("resultCard").classList.add("hidden");
+  document.getElementById("sharedCard").classList.remove("hidden");
+  document.getElementById("sharedWho").textContent = data.n || "";
+  document.getElementById("sharedScore").textContent = data.s + " " + t("scoreOf");
+  document.getElementById("sharedTier").textContent = t(tierKey(data.s));
+  window.scrollTo(0,0);
+}
+function playFromShared(){
+  document.getElementById("sharedCard").classList.add("hidden");
+  document.getElementById("unlockCard").classList.remove("hidden");
+}
+function playAgain(){
+  state = { name:"", idx:0, answers:[], answered:false, score:0, done:false };
+  store.clear();
+  document.getElementById("playerName").value = "";
+  document.getElementById("resultCard").classList.add("hidden");
+  document.getElementById("startCard").classList.remove("hidden");
+}
+function copyText(txt, msgId, msg){
+  function done(){ if(msgId) showMsg(msgId, msg, "ok"); }
+  if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(done, ()=>fallbackCopy(txt, done)); }
+  else fallbackCopy(txt, done);
+}
+function fallbackCopy(txt, done){
+  const ta=document.createElement("textarea"); ta.value=txt; document.body.appendChild(ta); ta.select();
+  try{ document.execCommand("copy"); }catch(e){}
+  document.body.removeChild(ta); done();
+}
+function copyShareLink(){ copyText(shareLink(), "copyMsg", t("copied")); }
+function unlock(){
+  const code = document.getElementById("codeInput").value.trim().toUpperCase();
+  if(CONFIG.validCodes.includes(code)){
+    try{ sessionStorage.setItem("trivia-unlocked","1"); }catch(e){}
+    openStudio();
+  } else {
+    showMsg("unlockMsg", t("wrongCode"), "err");
+  }
+}
+function openStudio(){
+  document.getElementById("unlockCard").classList.add("hidden");
+  document.getElementById("startCard").classList.remove("hidden");
+}
+function snow(){
+  const box = document.getElementById("snow");
+  for(let i=0;i<24;i++){
+    const s=document.createElement("span"); s.textContent="❄";
+    s.style.left=(Math.random()*100)+"%";
+    s.style.fontSize=(10+Math.random()*16)+"px";
+    s.style.animationDuration=(9+Math.random()*10)+"s";
+    s.style.animationDelay=(-Math.random()*14)+"s";
+    box.appendChild(s);
+  }
+}
+function init(){
+  applyI18n(); snow();
+  /* Shared result mode: a challenge link opens the score card directly, no code needed. */
+  if(location.hash && location.hash.indexOf("#s=")===0){
+    try{
+      const data = decodeData(location.hash.slice(3));
+      if(data && typeof data.s === "number"){ showShared(data); return; }
+    }catch(e){}
+  }
+  let unlocked = false;
+  try{ unlocked = sessionStorage.getItem("trivia-unlocked")==="1"; }catch(e){}
+  const params = new URLSearchParams(location.search);
+  const urlCode = (params.get("code")||"").trim().toUpperCase();
+  if(urlCode && CONFIG.validCodes.includes(urlCode)){ try{ sessionStorage.setItem("trivia-unlocked","1"); }catch(e){} unlocked = true; }
+  if(unlocked) openStudio();
+}
+init();
+</script>
+</body>
+</html>
