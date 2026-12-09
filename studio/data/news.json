@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-08T16:41:59Z",
+  "updated": "2026-12-09T00:04:45Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "Anyone with a YouTube account can now enroll in its deepfake detection feature",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/",
+      "date": "2026-12-09",
+      "topic": "AI detection"
+    },
+    {
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "date": "2026-12-08",
+      "topic": "AI"
+    },
     {
       "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
       "source": "WIRED",
@@ -10,86 +38,107 @@
       "topic": "AI"
     },
     {
-      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "date": "2026-12-08",
+      "topic": "AI"
+    },
+    {
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
       "date": "2026-12-08",
       "topic": "AI"
     },
     {
-      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "date": "2026-12-08",
+      "topic": "AI"
+    },
+    {
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "date": "2026-12-08",
+      "topic": "AI"
+    },
+    {
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "date": "2026-12-08",
+      "topic": "AI"
+    },
+    {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
       "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
       "date": "2026-12-08",
       "topic": "AI"
     },
     {
-      "title": "The Verge’s 2026 in review",
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
       "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
       "date": "2026-12-08",
       "topic": "AI"
     },
     {
-      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
       "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
       "date": "2026-12-08",
       "topic": "AI"
     },
     {
-      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "date": "2026-12-08",
+      "topic": "AI"
+    },
+    {
+      "title": "Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users",
       "date": "2026-12-08",
       "topic": "AI"
     },
     {
-      "title": "AI companies are fueling fears of catastrophe. The US government is finally responding",
+      "title": "Anthropic bans using Claude chatbot to crack encryption systems",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/global/2026/dec/08/ai-companies-catastrophe-fears-government-response",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
       "date": "2026-12-08",
       "topic": "AI"
     },
     {
-      "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
       "date": "2026-12-08",
       "topic": "AI"
     },
     {
-      "title": "‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material",
+      "title": "The art of being wrong but not forgotten",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/08/the-art-of-being-wrong-but-not-forgotten",
       "date": "2026-12-08",
       "topic": "AI"
     },
     {
-      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
       "date": "2026-12-08",
       "topic": "AI"
     },
     {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "date": "2026-12-08",
-      "topic": "AI"
-    },
-    {
-      "title": "Nvidia keeps finding out about chip diversion from journalists",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-      "date": "2026-12-08",
-      "topic": "AI"
-    },
-    {
-      "title": "Roblox brings its AI game creation tool Build to the US",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
       "date": "2026-12-08",
       "topic": "AI"
     },
@@ -122,59 +171,10 @@
       "topic": "AI"
     },
     {
-      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-      "date": "2026-12-07",
-      "topic": "AI"
-    },
-    {
-      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-      "date": "2026-12-07",
-      "topic": "AI"
-    },
-    {
-      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-      "date": "2026-12-07",
-      "topic": "AI"
-    },
-    {
-      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "date": "2026-12-07",
-      "topic": "AI"
-    },
-    {
       "title": "Tidal Is Building a Safe Haven From AI Music Slop",
       "source": "WIRED",
       "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
       "date": "2026-12-06",
-      "topic": "AI"
-    },
-    {
-      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-      "date": "2026-12-05",
-      "topic": "AI"
-    },
-    {
-      "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "date": "2026-12-04",
-      "topic": "AI"
-    },
-    {
-      "title": "AI Kids Toys Are Close to Extinction This Christmas",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-      "date": "2026-12-04",
       "topic": "AI"
     },
     {
