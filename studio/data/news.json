@@ -1,67 +1,144 @@
 {
-  "updated": "2026-12-10T04:08:17Z",
+  "updated": "2026-12-10T20:52:15Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
     {
-      "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
+    {
+      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
+    {
+      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
+    {
+      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
+    {
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
+    {
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
+    {
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
+    {
+      "title": "Cryptography for normies",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
+    {
+      "title": "Meet the man who designed Anthropic’s wild corporate structure",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
+    {
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
+    {
+      "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+      "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
       "date": "2026-12-10",
       "topic": "AI"
     },
     {
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
+    {
+      "title": "The future of weed killing features AI, lasers and maybe a huge reduction in pesticides",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/ai-lasers-robots-weed-killing-pesticides",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
+    {
+      "title": "The hotel that wasn’t there: how a terrifying travel nightmare could ruin your holiday",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/travel/2026/dec/10/hoax-hotel-travel-scam-holiday-travel-scam",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
+    {
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
       "date": "2026-12-10",
       "topic": "AI"
     },
     {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
       "date": "2026-12-10",
       "topic": "AI"
     },
     {
-      "title": "Anyone with a YouTube account can now enroll in its deepfake detection feature",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
+    {
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
+    {
+      "title": "AI Feature Films Test the Limits of Model Consistency",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/ai-movie-seedance-sora-films",
       "date": "2026-12-09",
-      "topic": "AI detection"
+      "topic": "AI"
     },
     {
       "title": "New Data Center Demos an Energy-Saving Mode",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
       "date": "2026-12-09",
       "topic": "AI"
     },
@@ -87,69 +164,6 @@
       "topic": "AI"
     },
     {
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "The transition to post-quantum cryptography is urgent but confusing",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "Google is rolling out its Gemini AI agent for work",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "Amazon trials step-climbing robot delivery dog in Texas",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "source": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
@@ -160,20 +174,6 @@
       "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
       "source": "Ars Technica",
       "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-      "date": "2026-12-08",
-      "topic": "AI"
-    },
-    {
-      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "date": "2026-12-08",
-      "topic": "AI"
-    },
-    {
-      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
       "date": "2026-12-08",
       "topic": "AI"
     },
