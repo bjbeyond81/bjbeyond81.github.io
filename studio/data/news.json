@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-09T18:56:37Z",
+  "updated": "2026-12-10T04:08:17Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
+    {
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
+    {
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
     {
       "title": "Anyone with a YouTube account can now enroll in its deepfake detection feature",
       "source": "Engadget",
@@ -17,16 +38,30 @@
       "topic": "AI"
     },
     {
-      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
       "source": "WIRED",
-      "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+      "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
       "date": "2026-12-09",
       "topic": "AI"
     },
     {
-      "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
+      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
       "source": "WIRED",
-      "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+      "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
       "date": "2026-12-09",
       "topic": "AI"
     },
@@ -41,6 +76,20 @@
       "title": "Fraud prevention as a catalyst for growth",
       "source": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "date": "2026-12-09",
+      "topic": "AI"
+    },
+    {
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
       "date": "2026-12-09",
       "topic": "AI"
     },
@@ -66,13 +115,6 @@
       "topic": "AI"
     },
     {
-      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
       "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
@@ -80,66 +122,31 @@
       "topic": "AI"
     },
     {
-      "title": "At least 11 arrested at anti-datacenter protest outside New York AI summit",
+      "title": "Amazon trials step-climbing robot delivery dog in Texas",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
       "date": "2026-12-09",
       "topic": "AI"
     },
     {
-      "title": "Nicola Jennings on artificial intelligence – cartoon",
+      "title": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/09/nicola-jennings-artificial-intelligence-cartoon",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
       "date": "2026-12-09",
       "topic": "AI"
     },
     {
-      "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
       "date": "2026-12-09",
       "topic": "AI"
     },
     {
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
       "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-      "date": "2026-12-08",
-      "topic": "AI"
-    },
-    {
-      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-      "date": "2026-12-08",
       "topic": "AI"
     },
     {
@@ -167,13 +174,6 @@
       "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
       "source": "Ars Technica",
       "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-      "date": "2026-12-08",
-      "topic": "AI"
-    },
-    {
-      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
       "date": "2026-12-08",
       "topic": "AI"
     },
