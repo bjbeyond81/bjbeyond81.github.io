@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-10T20:52:15Z",
+  "updated": "2026-12-11T06:35:37Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+      "date": "2026-12-11",
+      "topic": "AI"
+    },
+    {
+      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+      "date": "2026-12-11",
+      "topic": "AI"
+    },
+    {
+      "title": "It’s hackageddon! Have a merry hackmas everyone (unless the supermarkets run out of food) | First Dog on the Moon",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/11/its-hackageddon-have-a-merry-hackmas-everyone-unless-the-supermarkets-run-out-of-food",
+      "date": "2026-12-11",
+      "topic": "AI"
+    },
+    {
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "date": "2026-12-11",
+      "topic": "AI"
+    },
     {
       "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
       "source": "WIRED",
@@ -13,20 +41,6 @@
       "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
       "source": "WIRED",
       "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-      "date": "2026-12-10",
-      "topic": "AI"
-    },
-    {
-      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
-      "date": "2026-12-10",
-      "topic": "AI"
-    },
-    {
-      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
       "date": "2026-12-10",
       "topic": "AI"
     },
@@ -45,6 +59,20 @@
       "topic": "AI"
     },
     {
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
+    {
       "title": "Google’s new Gemini transcription models are built right into the app",
       "source": "The Verge",
       "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
@@ -55,20 +83,6 @@
       "title": "Cryptography for normies",
       "source": "The Verge",
       "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "date": "2026-12-10",
-      "topic": "AI"
-    },
-    {
-      "title": "Meet the man who designed Anthropic’s wild corporate structure",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-      "date": "2026-12-10",
-      "topic": "AI"
-    },
-    {
-      "title": "I wore Google’s trendy new AI glasses for a week",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
       "date": "2026-12-10",
       "topic": "AI"
     },
@@ -94,9 +108,16 @@
       "topic": "AI"
     },
     {
-      "title": "The hotel that wasn’t there: how a terrifying travel nightmare could ruin your holiday",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/travel/2026/dec/10/hoax-hotel-travel-scam-holiday-travel-scam",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "date": "2026-12-10",
+      "topic": "AI"
+    },
+    {
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
       "date": "2026-12-10",
       "topic": "AI"
     },
@@ -104,27 +125,6 @@
       "title": "Gemini in Chrome can now automatically apply saved AI skills",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "date": "2026-12-10",
-      "topic": "AI"
-    },
-    {
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "date": "2026-12-10",
-      "topic": "AI"
-    },
-    {
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "date": "2026-12-10",
-      "topic": "AI"
-    },
-    {
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
       "date": "2026-12-10",
       "topic": "AI"
     },
