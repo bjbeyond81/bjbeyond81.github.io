@@ -1,11 +1,88 @@
 {
-  "updated": "2026-12-12T06:32:34Z",
+  "updated": "2026-12-12T20:43:15Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
     {
-      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+      "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+      "date": "2026-12-12",
+      "topic": "AI"
+    },
+    {
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "date": "2026-12-12",
+      "topic": "AI"
+    },
+    {
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "date": "2026-12-12",
+      "topic": "AI"
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "date": "2026-12-12",
+      "topic": "AI"
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "date": "2026-12-12",
+      "topic": "AI"
+    },
+    {
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "date": "2026-12-12",
+      "topic": "AI"
+    },
+    {
+      "title": "The AI ‘race’ is pushing Australia into dangerous territory. We must slow down before it’s too late | Peter Lewis",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/13/australia-ai-race-dangerous-slow-down",
+      "date": "2026-12-12",
+      "topic": "AI"
+    },
+    {
+      "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
+      "date": "2026-12-12",
+      "topic": "AI"
+    },
+    {
+      "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+      "date": "2026-12-12",
+      "topic": "AI"
+    },
+    {
+      "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+      "date": "2026-12-12",
+      "topic": "AI"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "date": "2026-12-12",
+      "topic": "AI"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
       "date": "2026-12-12",
       "topic": "AI"
     },
@@ -52,80 +129,10 @@
       "topic": "AI"
     },
     {
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "date": "2026-12-11",
-      "topic": "AI"
-    },
-    {
-      "title": "The minimalist phones are starting to figure it out",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-      "date": "2026-12-11",
-      "topic": "AI"
-    },
-    {
-      "title": "Meta’s Muse Charm is a little too cute",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-      "date": "2026-12-11",
-      "topic": "AI"
-    },
-    {
-      "title": "AI risks need checking before tech is deployed, not after | Letters",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-risks-need-checking-before-tech-is-deployed-not-after",
-      "date": "2026-12-11",
-      "topic": "AI"
-    },
-    {
-      "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
-      "date": "2026-12-11",
-      "topic": "AI"
-    },
-    {
-      "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
-      "date": "2026-12-11",
-      "topic": "AI"
-    },
-    {
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "date": "2026-12-11",
-      "topic": "AI"
-    },
-    {
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "date": "2026-12-11",
-      "topic": "AI"
-    },
-    {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "date": "2026-12-11",
-      "topic": "AI"
-    },
-    {
-      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "date": "2026-12-10",
-      "topic": "AI"
-    },
-    {
-      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-      "date": "2026-12-10",
       "topic": "AI"
     },
     {
@@ -167,13 +174,6 @@
       "title": "Fraud prevention as a catalyst for growth",
       "source": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
       "date": "2026-12-09",
       "topic": "AI"
     },
