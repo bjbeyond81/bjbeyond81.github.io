@@ -1,11 +1,67 @@
 {
-  "updated": "2026-12-13T05:12:54Z",
+  "updated": "2026-12-13T19:54:32Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
     {
-      "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
+      "title": "Claude Has an Opinion: AI-Generated Writing is Infiltrating the Op-Ed",
+      "source": "GPTZero",
+      "url": "https://gptzero.me/news/ai-generated-writing-is-infiltrating-the-op-ed/",
+      "date": "2026-12-13",
+      "topic": "AI detection"
+    },
+    {
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "date": "2026-12-13",
+      "topic": "AI"
+    },
+    {
+      "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+      "url": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
+      "date": "2026-12-13",
+      "topic": "AI"
+    },
+    {
+      "title": "Jason White on the irresistible lure of AI – cartoon",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/13/jason-white-irresistible-lure-ai-cartoon",
+      "date": "2026-12-13",
+      "topic": "AI"
+    },
+    {
+      "title": "How to mitigate the impact of datacentres | Letters",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/13/how-to-mitigate-the-impact-of-datacentres",
+      "date": "2026-12-13",
+      "topic": "AI"
+    },
+    {
+      "title": "‘It’s jingoistic butt rock’: why has this AI slop Viking video won over the internet?",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
+      "date": "2026-12-13",
+      "topic": "AI"
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "date": "2026-12-13",
+      "topic": "AI"
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "date": "2026-12-13",
+      "topic": "AI"
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
       "date": "2026-12-13",
       "topic": "AI"
     },
@@ -52,51 +108,9 @@
       "topic": "AI"
     },
     {
-      "title": "The AI ‘race’ is pushing Australia into dangerous territory. We must slow down before it’s too late | Peter Lewis",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/13/australia-ai-race-dangerous-slow-down",
-      "date": "2026-12-12",
-      "topic": "AI"
-    },
-    {
-      "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
-      "date": "2026-12-12",
-      "topic": "AI"
-    },
-    {
-      "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
-      "date": "2026-12-12",
-      "topic": "AI"
-    },
-    {
       "title": "Google may have paused its work with data labeling startup Mercor",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "date": "2026-12-12",
-      "topic": "AI"
-    },
-    {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "date": "2026-12-12",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "date": "2026-12-12",
-      "topic": "AI"
-    },
-    {
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
       "date": "2026-12-12",
       "topic": "AI"
     },
@@ -118,13 +132,6 @@
       "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
       "source": "WIRED",
       "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-      "date": "2026-12-11",
-      "topic": "AI"
-    },
-    {
-      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
       "date": "2026-12-11",
       "topic": "AI"
     },
@@ -203,13 +210,6 @@
       "source": "GPTZero",
       "url": "https://gptzero.me/news/esl-and-ai-detection/",
       "date": "2026-11-17",
-      "topic": "AI detection"
-    },
-    {
-      "title": "GPTZero vs Pangram: AI Detector Accuracy Comparison",
-      "source": "GPTZero",
-      "url": "https://gptzero.me/news/gptzero-vs-pangram/",
-      "date": "2026-11-10",
       "topic": "AI detection"
     }
   ]
