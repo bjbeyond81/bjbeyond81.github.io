@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-12T20:43:15Z",
+  "updated": "2026-12-13T05:12:54Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+      "date": "2026-12-13",
+      "topic": "AI"
+    },
     {
       "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
       "source": "IEEE Spectrum",
@@ -66,9 +73,9 @@
       "topic": "AI"
     },
     {
-      "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "date": "2026-12-12",
       "topic": "AI"
     },
@@ -125,13 +132,6 @@
       "title": "Why dim software factories are the way forward",
       "source": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "date": "2026-12-11",
-      "topic": "AI"
-    },
-    {
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "date": "2026-12-11",
       "topic": "AI"
     },
