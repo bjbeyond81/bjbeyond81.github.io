@@ -1,11 +1,123 @@
 {
-  "updated": "2026-12-14T04:23:25Z",
+  "updated": "2026-12-14T22:35:02Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
     {
-      "title": "Frontier AI companies are running a mafia-style protection racket - we need urgent government action now | Alan Finkel",
+      "title": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
+      "date": "2026-12-14",
+      "topic": "AI"
+    },
+    {
+      "title": "AI Agents Are Handling People’s Money—What if They Make Mistakes?",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/agentic-ai-in-banking-finance",
+      "date": "2026-12-14",
+      "topic": "AI"
+    },
+    {
+      "title": "Google Takes on Meta’s Muse With Gemini Agent",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "date": "2026-12-14",
+      "topic": "AI"
+    },
+    {
+      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+      "date": "2026-12-14",
+      "topic": "AI"
+    },
+    {
+      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+      "date": "2026-12-14",
+      "topic": "AI"
+    },
+    {
+      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+      "date": "2026-12-14",
+      "topic": "AI"
+    },
+    {
+      "title": "The AI clone economy",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "date": "2026-12-14",
+      "topic": "AI"
+    },
+    {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "date": "2026-12-14",
+      "topic": "AI"
+    },
+    {
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "date": "2026-12-14",
+      "topic": "AI"
+    },
+    {
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "date": "2026-12-14",
+      "topic": "AI"
+    },
+    {
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "date": "2026-12-14",
+      "topic": "AI"
+    },
+    {
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "date": "2026-12-14",
+      "topic": "AI"
+    },
+    {
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "date": "2026-12-14",
+      "topic": "AI"
+    },
+    {
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "date": "2026-12-14",
+      "topic": "AI"
+    },
+    {
+      "title": "Burnham will take us from neoliberalism to total dystopia if he ignores AI’s conquest of the world of work | Gaby Hinsliff",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/14/ai-companies-running-mafia-style-protection-racket-we-need-urgent-government-action-now-australia-cyberattacks",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/14/ai-jobs-unemployment-labour-andy-burnham-tech-tax",
+      "date": "2026-12-14",
+      "topic": "AI"
+    },
+    {
+      "title": "‘Agency’ named as Merriam-Webster’s word of the year amid unease over AI",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/merriam-webster-dictionary-word-of-the-year",
+      "date": "2026-12-14",
+      "topic": "AI"
+    },
+    {
+      "title": "‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes",
       "date": "2026-12-14",
       "topic": "AI"
     },
@@ -17,60 +129,39 @@
       "topic": "AI"
     },
     {
+      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "date": "2026-12-14",
+      "topic": "AI"
+    },
+    {
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "date": "2026-12-14",
+      "topic": "AI"
+    },
+    {
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "date": "2026-12-14",
+      "topic": "AI"
+    },
+    {
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "date": "2026-12-14",
+      "topic": "AI"
+    },
+    {
       "title": "Claude Has an Opinion: AI-Generated Writing is Infiltrating the Op-Ed",
       "source": "GPTZero",
       "url": "https://gptzero.me/news/ai-generated-writing-is-infiltrating-the-op-ed/",
       "date": "2026-12-13",
       "topic": "AI detection"
-    },
-    {
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "date": "2026-12-13",
-      "topic": "AI"
-    },
-    {
-      "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
-      "date": "2026-12-13",
-      "topic": "AI"
-    },
-    {
-      "title": "Jason White on the irresistible lure of AI – cartoon",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/13/jason-white-irresistible-lure-ai-cartoon",
-      "date": "2026-12-13",
-      "topic": "AI"
-    },
-    {
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "date": "2026-12-13",
-      "topic": "AI"
-    },
-    {
-      "title": "Claude users’ biggest request is AI safety",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "date": "2026-12-13",
-      "topic": "AI"
-    },
-    {
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "date": "2026-12-13",
-      "topic": "AI"
-    },
-    {
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "date": "2026-12-13",
-      "topic": "AI"
     },
     {
       "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
@@ -80,58 +171,9 @@
       "topic": "AI"
     },
     {
-      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "date": "2026-12-12",
-      "topic": "AI"
-    },
-    {
-      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-      "date": "2026-12-12",
-      "topic": "AI"
-    },
-    {
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "date": "2026-12-12",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "date": "2026-12-12",
-      "topic": "AI"
-    },
-    {
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "date": "2026-12-12",
-      "topic": "AI"
-    },
-    {
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "date": "2026-12-11",
-      "topic": "AI detection"
-    },
-    {
       "title": "Humans Have Rights. Machines Do Not",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/human-vs-machine-rights",
-      "date": "2026-12-11",
-      "topic": "AI"
-    },
-    {
-      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
       "date": "2026-12-11",
       "topic": "AI"
     },
@@ -140,48 +182,6 @@
       "source": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
       "date": "2026-12-11",
-      "topic": "AI"
-    },
-    {
-      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "date": "2026-12-10",
-      "topic": "AI"
-    },
-    {
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "date": "2026-12-10",
-      "topic": "AI"
-    },
-    {
-      "title": "AI Feature Films Test the Limits of Model Consistency",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/ai-movie-seedance-sora-films",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "New Data Center Demos an Energy-Saving Mode",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "date": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "Fraud prevention as a catalyst for growth",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "date": "2026-12-09",
       "topic": "AI"
     },
     {
