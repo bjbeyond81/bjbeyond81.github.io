@@ -1,7 +1,56 @@
 {
-  "updated": "2026-12-14T22:35:02Z",
+  "updated": "2026-12-15T10:48:08Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+      "date": "2026-12-15",
+      "topic": "AI"
+    },
+    {
+      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "date": "2026-12-15",
+      "topic": "AI"
+    },
+    {
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "date": "2026-12-15",
+      "topic": "AI"
+    },
+    {
+      "title": "Even AI agents get distracted by video games, study finds",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+      "date": "2026-12-15",
+      "topic": "AI"
+    },
+    {
+      "title": "Burnham plans to embed AI across UK public services and economy",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+      "date": "2026-12-15",
+      "topic": "AI"
+    },
+    {
+      "title": "Slime mould: what can a brainless blob reveal about intelligence? – podcast",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/science/audio/2026/dec/15/slime-mould-what-can-a-brainless-blob-reveal-about-intelligence-podcast",
+      "date": "2026-12-15",
+      "topic": "AI"
+    },
+    {
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "date": "2026-12-15",
+      "topic": "AI"
+    },
     {
       "title": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
       "source": "IEEE Spectrum",
@@ -34,13 +83,6 @@
       "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
       "source": "WIRED",
       "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
       "date": "2026-12-14",
       "topic": "AI"
     },
@@ -108,28 +150,7 @@
       "topic": "AI"
     },
     {
-      "title": "‘Agency’ named as Merriam-Webster’s word of the year amid unease over AI",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/14/merriam-webster-dictionary-word-of-the-year",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
       "date": "2026-12-14",
@@ -150,13 +171,6 @@
       "topic": "AI"
     },
     {
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
       "title": "Claude Has an Opinion: AI-Generated Writing is Infiltrating the Op-Ed",
       "source": "GPTZero",
       "url": "https://gptzero.me/news/ai-generated-writing-is-infiltrating-the-op-ed/",
@@ -168,20 +182,6 @@
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
       "date": "2026-12-12",
-      "topic": "AI"
-    },
-    {
-      "title": "Humans Have Rights. Machines Do Not",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
-      "date": "2026-12-11",
-      "topic": "AI"
-    },
-    {
-      "title": "Why dim software factories are the way forward",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "date": "2026-12-11",
       "topic": "AI"
     },
     {
