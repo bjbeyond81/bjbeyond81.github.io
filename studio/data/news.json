@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-15T10:48:08Z",
+  "updated": "2026-12-16T01:08:26Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/tiny-ai-models-china-startup",
+      "date": "2026-12-15",
+      "topic": "AI"
+    },
     {
       "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
       "source": "IEEE Spectrum",
@@ -24,30 +45,86 @@
       "topic": "AI"
     },
     {
-      "title": "Even AI agents get distracted by video games, study finds",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
       "date": "2026-12-15",
       "topic": "AI"
     },
     {
-      "title": "Burnham plans to embed AI across UK public services and economy",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
       "date": "2026-12-15",
       "topic": "AI"
     },
     {
-      "title": "Slime mould: what can a brainless blob reveal about intelligence? – podcast",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/science/audio/2026/dec/15/slime-mould-what-can-a-brainless-blob-reveal-about-intelligence-podcast",
+      "title": "Gemini’s computer use is now free on Mac",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
       "date": "2026-12-15",
       "topic": "AI"
     },
     {
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "date": "2026-12-15",
+      "topic": "AI"
+    },
+    {
+      "title": "Muse AI now has a Windows app",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "date": "2026-12-15",
+      "topic": "AI"
+    },
+    {
+      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "date": "2026-12-15",
+      "topic": "AI"
+    },
+    {
+      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+      "date": "2026-12-15",
+      "topic": "AI"
+    },
+    {
+      "title": "Ella Baron on Trump and Xi’s meeting at the G20 summit – cartoon",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/15/ella-baron-donald-trump-xi-jinping-meeting-g20-cartoon",
+      "date": "2026-12-15",
+      "topic": "AI"
+    },
+    {
+      "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – as it happened",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+      "date": "2026-12-15",
+      "topic": "AI"
+    },
+    {
+      "title": "Worried about AI? Don’t be! Dario Amodei is taking advice from his pet horse | Arwa Mahdawi",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/15/worried-about-ai-dont-be-dario-amodei-is-taking-advice-from-his-pet-horse",
+      "date": "2026-12-15",
+      "topic": "AI"
+    },
+    {
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "date": "2026-12-15",
+      "topic": "AI"
+    },
+    {
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
       "date": "2026-12-15",
       "topic": "AI"
     },
@@ -87,7 +164,7 @@
       "topic": "AI"
     },
     {
-      "title": "The AI clone economy",
+      "title": "We might be easier to clone than we think",
       "source": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
       "date": "2026-12-14",
@@ -101,88 +178,11 @@
       "topic": "AI"
     },
     {
-      "title": "The free Gemini Agent begins rolling out in Gemini app today",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "Apple is delaying Siri Recap and Live Rewind",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "Burnham will take us from neoliberalism to total dystopia if he ignores AI’s conquest of the world of work | Gaby Hinsliff",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/14/ai-jobs-unemployment-labour-andy-burnham-tech-tax",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
       "title": "Claude Has an Opinion: AI-Generated Writing is Infiltrating the Op-Ed",
       "source": "GPTZero",
       "url": "https://gptzero.me/news/ai-generated-writing-is-infiltrating-the-op-ed/",
       "date": "2026-12-13",
       "topic": "AI detection"
-    },
-    {
-      "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
-      "date": "2026-12-12",
-      "topic": "AI"
     },
     {
       "title": "Elsevier journal previously targeted by paper mills has retracted 136 papers this year",
