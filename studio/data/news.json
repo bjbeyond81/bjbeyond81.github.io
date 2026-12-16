@@ -1,7 +1,42 @@
 {
-  "updated": "2026-12-16T01:08:26Z",
+  "updated": "2026-12-16T06:32:40Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "Did ChatGPT help plan a school shooting? – podcast",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/16/did-chatgpt-help-plan-a-school-shooting-podcast",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
     {
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
       "source": "TechCrunch",
@@ -87,44 +122,9 @@
       "topic": "AI"
     },
     {
-      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-      "date": "2026-12-15",
-      "topic": "AI"
-    },
-    {
-      "title": "Ella Baron on Trump and Xi’s meeting at the G20 summit – cartoon",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/15/ella-baron-donald-trump-xi-jinping-meeting-g20-cartoon",
-      "date": "2026-12-15",
-      "topic": "AI"
-    },
-    {
-      "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – as it happened",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-      "date": "2026-12-15",
-      "topic": "AI"
-    },
-    {
-      "title": "Worried about AI? Don’t be! Dario Amodei is taking advice from his pet horse | Arwa Mahdawi",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/15/worried-about-ai-dont-be-dario-amodei-is-taking-advice-from-his-pet-horse",
-      "date": "2026-12-15",
-      "topic": "AI"
-    },
-    {
       "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "date": "2026-12-15",
-      "topic": "AI"
-    },
-    {
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
       "date": "2026-12-15",
       "topic": "AI"
     },

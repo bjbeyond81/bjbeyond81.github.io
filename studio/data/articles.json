@@ -1,7 +1,32 @@
 {
-  "updated": "2026-12-16T01:08:26Z",
-  "count": 35,
+  "updated": "2026-12-16T06:32:40Z",
+  "count": 36,
   "articles": [
+    {
+      "id": "italy-to-nigeria-by-phone-how-two-writers-built-one-hackernoon-story",
+      "title": "Italy to Nigeria by Phone: How Two Writers Built One HackerNoon Story",
+      "date": "2026-12-16",
+      "dek": "I write from Verona, Quantum Fusion writes from Nigeria. We plan stories by phone, split the work by strength, and publish under both names. Here's how.",
+      "minutes": 5,
+      "tags": [
+        "writing",
+        "collaboration",
+        "hackernoon",
+        "content writing"
+      ],
+      "image": "https://hackernoon.imgix.net/images/OqQ0LsWyAsP42Wq8BZLqLJR7Uo72-ln02a9i.jpeg",
+      "lang": "en",
+      "links": [
+        {
+          "platform": "HackerNoon",
+          "url": "https://hackernoon.com/italy-to-nigeria-by-phone-how-two-writers-built-one-hackernoon-story",
+          "date": "2026-12-16"
+        }
+      ],
+      "platforms": [
+        "HackerNoon"
+      ]
+    },
     {
       "id": "when-boardy-treated-my-trust-as-permission-to-send-an-email",
       "title": "When Boardy Treated My Trust as Permission to Send an Email",
@@ -541,11 +566,15 @@
       "id": "i-asked-claude-opus-5-to-beat-pangrams-ai-detector-it-failed-with-a-perfect-score",
       "title": "I Asked Claude Opus 5 to Beat Pangram's AI Detector. It Failed with A Perfect Score",
       "date": "2026-09-21",
-      "dek": "BJ Beyond asked Claude Opus 5 at max effort to write an essay that beats Pangram’s AI detector. Claude refused twice; Pangram scored it 100% AI-generated.",
+      "dek": "A disclosed Claude-versus-Pangram experiment explores what an AI detection result can establish and what it cannot explain about authorship.",
       "minutes": 7,
       "tags": [
-        "ai detection"
+        "ai detection",
+        "claude opus 5",
+        "ai text detection",
+        "claudefishing"
       ],
+      "image": "https://hackernoon.imgix.net/images/OqQ0LsWyAsP42Wq8BZLqLJR7Uo72-ix83b2d.png",
       "lang": "en",
       "links": [
         {
@@ -576,11 +605,15 @@
       "id": "the-2003-virtual-world-that-let-people-build-their-own-reality-before-the-metaverse-had-a-name",
       "title": "The 2003 Virtual World That Let People Build Their Own Reality Before the Metaverse Had a Name",
       "date": "2026-09-17",
-      "dek": "Prims, Linden Dollars, and a user-built economy: how an early virtual world invented the creator economy we live in now.",
+      "dek": "Second Life anticipated today’s creator economy, including its central tension: users can own their creations while platforms control access and income.",
       "minutes": 4,
       "tags": [
-        "creator economy"
+        "creator economy",
+        "second life",
+        "virtual worlds",
+        "metaverse"
       ],
+      "image": "https://hackernoon.imgix.net/images/OqQ0LsWyAsP42Wq8BZLqLJR7Uo72-x183ef8.png",
       "lang": "en",
       "links": [
         {
