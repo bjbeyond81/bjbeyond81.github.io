@@ -1,32 +1,123 @@
 {
-  "updated": "2026-12-16T06:32:40Z",
+  "updated": "2026-12-16T15:57:41Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
     {
-      "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+      "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
       "date": "2026-12-16",
       "topic": "AI"
     },
     {
-      "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
       "date": "2026-12-16",
       "topic": "AI"
     },
     {
-      "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
       "date": "2026-12-16",
       "topic": "AI"
     },
     {
-      "title": "Did ChatGPT help plan a school shooting? – podcast",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "Making data security an advantage in the AI era",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/16/did-chatgpt-help-plan-a-school-shooting-podcast",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "What can slime mould teach us about intelligence? - video",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/science/video/2026/dec/16/what-can-slime-mould-teach-us-about-intelligence-video",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
       "date": "2026-12-16",
       "topic": "AI"
     },
@@ -34,20 +125,6 @@
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "date": "2026-12-16",
-      "topic": "AI"
-    },
-    {
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "date": "2026-12-16",
-      "topic": "AI"
-    },
-    {
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
       "date": "2026-12-16",
       "topic": "AI"
     },
@@ -94,86 +171,9 @@
       "topic": "AI"
     },
     {
-      "title": "Gemini’s computer use is now free on Mac",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "date": "2026-12-15",
-      "topic": "AI"
-    },
-    {
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "date": "2026-12-15",
-      "topic": "AI"
-    },
-    {
-      "title": "Muse AI now has a Windows app",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "date": "2026-12-15",
-      "topic": "AI"
-    },
-    {
-      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-      "date": "2026-12-15",
-      "topic": "AI"
-    },
-    {
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "date": "2026-12-15",
-      "topic": "AI"
-    },
-    {
       "title": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "AI Agents Are Handling People’s Money—What if They Make Mistakes?",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/agentic-ai-in-banking-finance",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "Google Takes on Meta’s Muse With Gemini Agent",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "We might be easier to clone than we think",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "date": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
       "date": "2026-12-14",
       "topic": "AI"
     },
