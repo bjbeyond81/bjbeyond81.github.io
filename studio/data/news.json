@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-16T15:57:41Z",
+  "updated": "2026-12-16T21:42:12Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "The Solution to AI Slop Code May Be Formal Verification",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/formal-verification-code",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
     {
       "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
       "source": "WIRED",
@@ -38,9 +52,44 @@
       "topic": "AI"
     },
     {
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
       "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
       "source": "Ars Technica",
       "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "date": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
       "date": "2026-12-16",
       "topic": "AI"
     },
@@ -52,79 +101,58 @@
       "topic": "AI"
     },
     {
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "date": "2026-12-16",
-      "topic": "AI"
-    },
-    {
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "date": "2026-12-16",
-      "topic": "AI"
-    },
-    {
-      "title": "AI shopping is glitchy, messy, and maybe great for business",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-      "date": "2026-12-16",
-      "topic": "AI"
-    },
-    {
-      "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+      "title": "Meta planned to scan and destroy books to train AI systems, documents show",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
       "date": "2026-12-16",
       "topic": "AI"
     },
     {
-      "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+      "title": "The Guardian view on Trump’s G20: a pseudo-event instead of the solutions we need | Editorial",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need",
       "date": "2026-12-16",
       "topic": "AI"
     },
     {
-      "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+      "title": "Far-flung myths of sharia law in London | Brief letters",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/16/far-flung-myths-of-sharia-law-in-london",
       "date": "2026-12-16",
       "topic": "AI"
     },
     {
-      "title": "What can slime mould teach us about intelligence? - video",
+      "title": "They were laid off in the AI boom. But they’re still betting on tech",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/science/video/2026/dec/16/what-can-slime-mould-teach-us-about-intelligence-video",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
       "date": "2026-12-16",
       "topic": "AI"
     },
     {
-      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "date": "2026-12-16",
       "topic": "AI"
     },
     {
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
       "date": "2026-12-16",
       "topic": "AI"
     },
     {
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "title": "Muse arrives on Meta AI glasses in the US",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
       "date": "2026-12-16",
       "topic": "AI"
     },
     {
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
       "date": "2026-12-16",
       "topic": "AI"
     },
@@ -147,34 +175,6 @@
       "source": "WIRED",
       "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
       "date": "2026-12-15",
-      "topic": "AI"
-    },
-    {
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "date": "2026-12-15",
-      "topic": "AI"
-    },
-    {
-      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-      "date": "2026-12-15",
-      "topic": "AI"
-    },
-    {
-      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "date": "2026-12-15",
-      "topic": "AI"
-    },
-    {
-      "title": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
-      "date": "2026-12-14",
       "topic": "AI"
     },
     {
