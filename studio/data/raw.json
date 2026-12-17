@@ -2,6 +2,21 @@
  "hackernoon": [
   {
    "platform": "HackerNoon",
+   "url": "https://hackernoon.com/how-to-predict-supplier-delays-before-they-disrupt-production",
+   "title": "How to Predict Supplier Delays Before They Disrupt Production",
+   "tags": [
+    "data analytics",
+    "data engineering",
+    "predictive analytics",
+    "supply chain analytics"
+   ],
+   "minutes": 4,
+   "date": "2026-12-17",
+   "dek": "Connect ERP and production data to predict supplier delays, identify the jobs at risk, and help buyers prioritize which purchase orders to chase.",
+   "image": "https://hackernoon.imgix.net/images/OqQ0LsWyAsP42Wq8BZLqLJR7Uo72-a682b5v.png"
+  },
+  {
+   "platform": "HackerNoon",
    "url": "https://hackernoon.com/italy-to-nigeria-by-phone-how-two-writers-built-one-hackernoon-story",
    "title": "Italy to Nigeria by Phone: How Two Writers Built One HackerNoon Story",
    "tags": [
