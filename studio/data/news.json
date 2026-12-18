@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-18T11:16:56Z",
+  "updated": "2026-12-18T18:06:19Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "date": "2026-12-18",
+      "topic": "AI"
+    },
+    {
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "date": "2026-12-18",
+      "topic": "AI"
+    },
     {
       "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
       "source": "WIRED",
@@ -17,28 +31,70 @@
       "topic": "AI"
     },
     {
-      "title": "UK immigration used child refugees’ images without consent to test AI age verification",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
       "date": "2026-12-18",
       "topic": "AI"
     },
     {
-      "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
       "date": "2026-12-18",
       "topic": "AI"
     },
     {
-      "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – as it happened",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
       "date": "2026-12-18",
       "topic": "AI"
     },
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "date": "2026-12-18",
+      "topic": "AI"
+    },
+    {
+      "title": "Christmas: never as starry as advertised | Brief letters",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/18/christmas-never-as-starry-as-advertised",
+      "date": "2026-12-18",
+      "topic": "AI"
+    },
+    {
+      "title": "Anthropic paid UK staff £1.2m on average last year",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+      "date": "2026-12-18",
+      "topic": "AI"
+    },
+    {
+      "title": "AI pillow talk: goodnight data, goodnight supply chains | Jess Harwood",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/19/ai-pillow-talk-goodnight-data-goodnight-supply-chains",
+      "date": "2026-12-18",
+      "topic": "AI"
+    },
+    {
+      "title": "Doctors fear AI could hurt patients, but they’re still training it",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+      "date": "2026-12-18",
+      "topic": "AI"
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "date": "2026-12-18",
+      "topic": "AI"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "date": "2026-12-18",
@@ -59,30 +115,9 @@
       "topic": "AI detection"
     },
     {
-      "title": "“Human-led” will have to mean something",
-      "source": "Nieman Lab",
-      "url": "https://www.niemanlab.org/2026/12/human-led-will-have-to-mean-something/",
-      "date": "2026-12-17",
-      "topic": "AI detection"
-    },
-    {
       "title": "Could Hardwired Hardware Pause Frontier AI Development?",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
-      "date": "2026-12-17",
-      "topic": "AI"
-    },
-    {
-      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-      "date": "2026-12-17",
-      "topic": "AI"
-    },
-    {
-      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
       "date": "2026-12-17",
       "topic": "AI"
     },
@@ -97,20 +132,6 @@
       "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
       "source": "Ars Technica",
       "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "date": "2026-12-17",
-      "topic": "AI"
-    },
-    {
-      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "date": "2026-12-17",
-      "topic": "AI"
-    },
-    {
-      "title": "Open models had a moment this year: Here's what you need to know about them.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
       "date": "2026-12-17",
       "topic": "AI"
     },
@@ -136,30 +157,9 @@
       "topic": "AI"
     },
     {
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "date": "2026-12-17",
-      "topic": "AI"
-    },
-    {
-      "title": "The Guardian view on Andy Burnham’s Britain: a radical challenge to 40 years of neoliberalism | Editorial",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-andy-burnhams-britain-a-radical-challenge-to-40-years-of-neoliberalism",
-      "date": "2026-12-17",
-      "topic": "AI"
-    },
-    {
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "date": "2026-12-17",
-      "topic": "AI"
-    },
-    {
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
       "date": "2026-12-17",
       "topic": "AI"
     },
