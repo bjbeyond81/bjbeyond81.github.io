@@ -1,7 +1,77 @@
 {
-  "updated": "2026-12-19T10:45:25Z",
+  "updated": "2026-12-19T17:37:00Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/california-deepfake-law",
+      "date": "2026-12-19",
+      "topic": "AI detection"
+    },
+    {
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "date": "2026-12-19",
+      "topic": "AI"
+    },
+    {
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "date": "2026-12-19",
+      "topic": "AI"
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "date": "2026-12-19",
+      "topic": "AI"
+    },
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "date": "2026-12-19",
+      "topic": "AI"
+    },
+    {
+      "title": "Our favorite Installer things of 2026",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "date": "2026-12-19",
+      "topic": "AI"
+    },
+    {
+      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "date": "2026-12-19",
+      "topic": "AI"
+    },
+    {
+      "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+      "date": "2026-12-19",
+      "topic": "AI"
+    },
+    {
+      "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+      "date": "2026-12-19",
+      "topic": "AI"
+    },
+    {
+      "title": "‘It’s me but not me’: can AI give good beauty advice?",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+      "date": "2026-12-19",
+      "topic": "AI"
+    },
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "source": "TechCrunch",
@@ -27,20 +97,6 @@
       "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
       "source": "WIRED",
       "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-      "date": "2026-12-18",
-      "topic": "AI"
-    },
-    {
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-      "date": "2026-12-18",
-      "topic": "AI"
-    },
-    {
-      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
       "date": "2026-12-18",
       "topic": "AI"
     },
@@ -76,48 +132,6 @@
       "title": "ChatGPT’s Skydive voice control is now on Windows",
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "date": "2026-12-18",
-      "topic": "AI"
-    },
-    {
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "date": "2026-12-18",
-      "topic": "AI"
-    },
-    {
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "date": "2026-12-18",
-      "topic": "AI"
-    },
-    {
-      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-      "date": "2026-12-18",
-      "topic": "AI"
-    },
-    {
-      "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
-      "date": "2026-12-18",
-      "topic": "AI"
-    },
-    {
-      "title": "Christmas: never as starry as advertised | Brief letters",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/18/christmas-never-as-starry-as-advertised",
-      "date": "2026-12-18",
-      "topic": "AI"
-    },
-    {
-      "title": "Anthropic paid UK staff £1.2m on average last year",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
       "date": "2026-12-18",
       "topic": "AI"
     },
@@ -164,13 +178,6 @@
       "topic": "AI"
     },
     {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "date": "2026-12-17",
-      "topic": "AI"
-    },
-    {
       "title": "The Solution to AI Slop Code May Be Formal Verification",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/formal-verification-code",
@@ -181,13 +188,6 @@
       "title": "Bots have taken over the internet. The data confirms it",
       "source": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "date": "2026-12-16",
-      "topic": "AI"
-    },
-    {
-      "title": "Modernizing enterprise infrastructure for AI",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
       "date": "2026-12-16",
       "topic": "AI"
     },
