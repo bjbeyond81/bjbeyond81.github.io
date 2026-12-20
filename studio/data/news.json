@@ -1,11 +1,32 @@
 {
-  "updated": "2026-12-20T10:48:37Z",
+  "updated": "2026-12-20T17:44:15Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
     {
       "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
       "source": "WIRED",
       "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "date": "2026-12-20",
+      "topic": "AI"
+    },
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "date": "2026-12-20",
+      "topic": "AI"
+    },
+    {
+      "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+      "date": "2026-12-20",
+      "topic": "AI"
+    },
+    {
+      "title": "The people versus the tech bros: reporting on a year of shifting power",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/membership/2026/dec/20/the-people-versus-the-tech-bros-reporting-on-a-year-of-shifting-power",
       "date": "2026-12-20",
       "topic": "AI"
     },
@@ -24,9 +45,16 @@
       "topic": "AI"
     },
     {
-      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "date": "2026-12-20",
+      "topic": "AI"
+    },
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
       "date": "2026-12-20",
       "topic": "AI"
     },
@@ -73,13 +101,6 @@
       "topic": "AI"
     },
     {
-      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
-      "date": "2026-12-19",
-      "topic": "AI"
-    },
-    {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
@@ -90,13 +111,6 @@
       "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "date": "2026-12-19",
-      "topic": "AI"
-    },
-    {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "date": "2026-12-19",
       "topic": "AI"
     },
@@ -139,20 +153,6 @@
       "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
       "source": "Ars Technica",
       "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "date": "2026-12-18",
-      "topic": "AI"
-    },
-    {
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "date": "2026-12-18",
-      "topic": "AI"
-    },
-    {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "date": "2026-12-18",
       "topic": "AI"
     },
