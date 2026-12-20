@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-19T17:37:00Z",
+  "updated": "2026-12-20T10:48:37Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "date": "2026-12-20",
+      "topic": "AI"
+    },
+    {
+      "title": "Slide two hands across the face: how experts create AI-related signs for BSL",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl",
+      "date": "2026-12-20",
+      "topic": "AI"
+    },
+    {
+      "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
+      "date": "2026-12-20",
+      "topic": "AI"
+    },
+    {
+      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+      "date": "2026-12-20",
+      "topic": "AI"
+    },
     {
       "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
       "source": "IEEE Spectrum",
@@ -52,23 +80,16 @@
       "topic": "AI"
     },
     {
-      "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "date": "2026-12-19",
       "topic": "AI"
     },
     {
-      "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
-      "date": "2026-12-19",
-      "topic": "AI"
-    },
-    {
-      "title": "‘It’s me but not me’: can AI give good beauty advice?",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
       "date": "2026-12-19",
       "topic": "AI"
     },
@@ -90,13 +111,6 @@
       "title": "A Kill Switch for AI Chips Is a Security Nightmare",
       "source": "WIRED",
       "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "date": "2026-12-18",
-      "topic": "AI"
-    },
-    {
-      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
       "date": "2026-12-18",
       "topic": "AI"
     },
@@ -139,20 +153,6 @@
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "date": "2026-12-18",
-      "topic": "AI"
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "date": "2026-12-18",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "date": "2026-12-18",
       "topic": "AI"
     },
