@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T12:57:05Z",
+  "updated": "2026-12-21T21:39:53Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
     {
@@ -31,6 +31,27 @@
       "topic": "AI"
     },
     {
+      "title": "Why biologists sense an AI reckoning ahead",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "date": "2026-12-21",
+      "topic": "AI"
+    },
+    {
+      "title": "When AI can outthink us, what still makes humans special?",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "date": "2026-12-21",
+      "topic": "AI"
+    },
+    {
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "date": "2026-12-21",
+      "topic": "AI"
+    },
+    {
       "title": "“The answer is no”: What comes next after Americans voted against data centers?",
       "source": "Ars Technica",
       "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
@@ -38,9 +59,44 @@
       "topic": "AI"
     },
     {
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "date": "2026-12-21",
+      "topic": "AI"
+    },
+    {
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "date": "2026-12-21",
+      "topic": "AI"
+    },
+    {
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "date": "2026-12-21",
+      "topic": "AI"
+    },
+    {
       "title": "When we look at AI all we see is ourselves",
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "date": "2026-12-21",
+      "topic": "AI"
+    },
+    {
+      "title": "The Guardian view on AI’s hidden thoughts: machines know more about us than we know about them | Editorial",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
+      "date": "2026-12-21",
+      "topic": "AI"
+    },
+    {
+      "title": "What is Yotpo? The third-party company in so many cyber-attack email notices",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping",
       "date": "2026-12-21",
       "topic": "AI"
     },
@@ -59,66 +115,31 @@
       "topic": "AI"
     },
     {
-      "title": "US Senate passes export-control bill amid Nvidia concerns",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
       "date": "2026-12-21",
       "topic": "AI"
     },
     {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
       "date": "2026-12-21",
       "topic": "AI"
     },
     {
-      "title": "Why iOS is hiding an invisible watermark in your AI-edited photos",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
-      "date": "2026-12-20",
-      "topic": "AI detection"
-    },
-    {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "date": "2026-12-20",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "date": "2026-12-20",
-      "topic": "AI"
-    },
-    {
-      "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
-      "date": "2026-12-20",
-      "topic": "AI"
-    },
-    {
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "date": "2026-12-20",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "date": "2026-12-21",
       "topic": "AI"
     },
     {
-      "title": "US Senate passes new chip export controls",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "date": "2026-12-20",
-      "topic": "AI"
-    },
-    {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "date": "2026-12-20",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "date": "2026-12-21",
       "topic": "AI"
     },
     {
@@ -127,13 +148,6 @@
       "url": "https://spectrum.ieee.org/california-deepfake-law",
       "date": "2026-12-19",
       "topic": "AI detection"
-    },
-    {
-      "title": "The year AI got better, and the backlash got worse",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "date": "2026-12-19",
-      "topic": "AI"
     },
     {
       "title": "How Do Universities Check Papers for AI Use and Plagiarism?",
@@ -146,20 +160,6 @@
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
       "source": "Ars Technica",
       "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "date": "2026-12-18",
-      "topic": "AI"
-    },
-    {
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "date": "2026-12-18",
-      "topic": "AI"
-    },
-    {
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
       "date": "2026-12-18",
       "topic": "AI"
     },
