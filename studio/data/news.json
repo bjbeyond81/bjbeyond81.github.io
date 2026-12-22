@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-22T12:40:25Z",
+  "updated": "2026-12-22T19:54:37Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "AI’s Next New Thing Could Be an Old Idea",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/recurrent-neural-network",
+      "date": "2026-12-22",
+      "topic": "AI"
+    },
+    {
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "date": "2026-12-22",
+      "topic": "AI"
+    },
     {
       "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
       "source": "WIRED",
@@ -13,6 +27,27 @@
       "title": "AI in science: 5 existential questions, answered",
       "source": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "date": "2026-12-22",
+      "topic": "AI"
+    },
+    {
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "date": "2026-12-22",
+      "topic": "AI"
+    },
+    {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "date": "2026-12-22",
+      "topic": "AI"
+    },
+    {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
       "date": "2026-12-22",
       "topic": "AI"
     },
@@ -31,23 +66,51 @@
       "topic": "AI"
     },
     {
-      "title": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – live",
+      "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House – live",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
       "date": "2026-12-22",
       "topic": "AI"
     },
     {
-      "title": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
+      "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
       "date": "2026-12-22",
       "topic": "AI"
     },
     {
-      "title": "How I’m gently resisting AI this holiday season | Margaret Sullivan",
+      "title": "Machines aren’t out of control right now, humans are",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/17/artificial-intelligence-tech-executives",
+      "date": "2026-12-22",
+      "topic": "AI"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "date": "2026-12-22",
+      "topic": "AI"
+    },
+    {
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "date": "2026-12-22",
+      "topic": "AI"
+    },
+    {
+      "title": "Are we in the middle of the next crypto war?",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "date": "2026-12-22",
+      "topic": "AI"
+    },
+    {
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
       "date": "2026-12-22",
       "topic": "AI"
     },
@@ -62,13 +125,6 @@
       "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
       "source": "WIRED",
       "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-      "date": "2026-12-21",
-      "topic": "AI"
-    },
-    {
-      "title": "Why People Hate Data Centers This Time Around",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
       "date": "2026-12-21",
       "topic": "AI"
     },
@@ -101,58 +157,9 @@
       "topic": "AI"
     },
     {
-      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "date": "2026-12-21",
-      "topic": "AI"
-    },
-    {
       "title": "Nvidia scandal propels Congress to crack down on chip exports",
       "source": "The Verge",
       "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "date": "2026-12-21",
-      "topic": "AI"
-    },
-    {
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "date": "2026-12-21",
-      "topic": "AI"
-    },
-    {
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "date": "2026-12-21",
-      "topic": "AI"
-    },
-    {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "date": "2026-12-21",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "date": "2026-12-21",
-      "topic": "AI"
-    },
-    {
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "date": "2026-12-21",
-      "topic": "AI"
-    },
-    {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
       "date": "2026-12-21",
       "topic": "AI"
     },
@@ -181,13 +188,6 @@
       "title": "Could Hardwired Hardware Pause Frontier AI Development?",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
-      "date": "2026-12-17",
-      "topic": "AI"
-    },
-    {
-      "title": "These 10 charts show what changed in AI in 2026",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
       "date": "2026-12-17",
       "topic": "AI"
     },
