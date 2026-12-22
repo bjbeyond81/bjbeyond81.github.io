@@ -1,7 +1,63 @@
 {
-  "updated": "2026-12-21T21:39:53Z",
+  "updated": "2026-12-22T12:40:25Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "date": "2026-12-22",
+      "topic": "AI"
+    },
+    {
+      "title": "AI in science: 5 existential questions, answered",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "date": "2026-12-22",
+      "topic": "AI"
+    },
+    {
+      "title": "Meta Muses can now talk to each other",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "date": "2026-12-22",
+      "topic": "AI"
+    },
+    {
+      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "date": "2026-12-22",
+      "topic": "AI"
+    },
+    {
+      "title": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – live",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "date": "2026-12-22",
+      "topic": "AI"
+    },
+    {
+      "title": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+      "date": "2026-12-22",
+      "topic": "AI"
+    },
+    {
+      "title": "How I’m gently resisting AI this holiday season | Margaret Sullivan",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology",
+      "date": "2026-12-22",
+      "topic": "AI"
+    },
+    {
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "date": "2026-12-21",
+      "topic": "AI"
+    },
     {
       "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
       "source": "WIRED",
@@ -17,23 +73,16 @@
       "topic": "AI"
     },
     {
-      "title": "2026 Was the Year of ‘Too Big to Fire’",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-      "date": "2026-12-21",
-      "topic": "AI"
-    },
-    {
-      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-      "date": "2026-12-21",
-      "topic": "AI"
-    },
-    {
       "title": "Why biologists sense an AI reckoning ahead",
       "source": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "date": "2026-12-21",
+      "topic": "AI"
+    },
+    {
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
       "date": "2026-12-21",
       "topic": "AI"
     },
@@ -59,6 +108,13 @@
       "topic": "AI"
     },
     {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "date": "2026-12-21",
+      "topic": "AI"
+    },
+    {
       "title": "Anthropic debuts new models with controversial restrictions on AI research",
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
@@ -73,44 +129,9 @@
       "topic": "AI"
     },
     {
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "date": "2026-12-21",
-      "topic": "AI"
-    },
-    {
-      "title": "When we look at AI all we see is ourselves",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "date": "2026-12-21",
-      "topic": "AI"
-    },
-    {
-      "title": "The Guardian view on AI’s hidden thoughts: machines know more about us than we know about them | Editorial",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
-      "date": "2026-12-21",
-      "topic": "AI"
-    },
-    {
-      "title": "What is Yotpo? The third-party company in so many cyber-attack email notices",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping",
-      "date": "2026-12-21",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
-      "date": "2026-12-21",
-      "topic": "AI"
-    },
-    {
-      "title": "Bank cyber-attacks: how to pick a second account so you can get cash",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/money/2026/dec/21/bank-cyber-attacks-what-can-you-do-to-make-sure-you-can-access-cash",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "date": "2026-12-21",
       "topic": "AI"
     },
@@ -136,13 +157,6 @@
       "topic": "AI"
     },
     {
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "date": "2026-12-21",
-      "topic": "AI"
-    },
-    {
       "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/california-deepfake-law",
@@ -155,13 +169,6 @@
       "url": "https://gptzero.me/news/how-universities-check-for-ai-plagiarism/",
       "date": "2026-12-18",
       "topic": "AI detection"
-    },
-    {
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "date": "2026-12-18",
-      "topic": "AI"
     },
     {
       "title": "Fact-checkers get the AI programmer treatment",
@@ -182,13 +189,6 @@
       "source": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
       "date": "2026-12-17",
-      "topic": "AI"
-    },
-    {
-      "title": "The Solution to AI Slop Code May Be Formal Verification",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/formal-verification-code",
-      "date": "2026-12-16",
       "topic": "AI"
     },
     {
