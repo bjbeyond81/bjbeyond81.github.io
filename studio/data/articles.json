@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-23T12:17:44Z",
-  "count": 37,
+  "updated": "2026-12-23T19:35:24Z",
+  "count": 38,
   "articles": [
+    {
+      "id": "sycophancy-ai-critica-testo",
+      "title": "Sycophancy e scrittura: l’AI sa criticare il tuo testo?",
+      "date": "2026-12-23",
+      "dek": "Come riconoscere la compiacenza dell’AI quando chiedi a ChatGPT una critica. Prova lo stesso racconto in tre chat e confronta le obiezioni.",
+      "lang": "it",
+      "links": [
+        {
+          "platform": "bjbeyond.it",
+          "url": "https://bjbeyond.it/it/guide/sycophancy-ai-critica-testo/",
+          "date": "2026-12-23"
+        }
+      ],
+      "platforms": [
+        "bjbeyond.it"
+      ]
+    },
     {
       "id": "how-to-predict-supplier-delays-before-they-disrupt-production",
       "title": "How to Predict Supplier Delays Before They Disrupt Production",
