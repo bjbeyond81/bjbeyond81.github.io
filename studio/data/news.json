@@ -1,7 +1,63 @@
 {
-  "updated": "2026-12-23T19:35:24Z",
+  "updated": "2026-12-24T12:25:46Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "date": "2026-12-24",
+      "topic": "AI"
+    },
+    {
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "date": "2026-12-24",
+      "topic": "AI"
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "date": "2026-12-24",
+      "topic": "AI"
+    },
+    {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "date": "2026-12-24",
+      "topic": "AI"
+    },
+    {
+      "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+      "date": "2026-12-24",
+      "topic": "AI"
+    },
+    {
+      "title": "Could placing datacenters to sea avoid the environmental harms they pose on land?",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+      "date": "2026-12-24",
+      "topic": "AI"
+    },
+    {
+      "title": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/news/video/2026/dec/24/2026-from-inside-the-newsroom-with-editor-in-chief-katharine-viner",
+      "date": "2026-12-24",
+      "topic": "AI"
+    },
+    {
+      "title": "How the Guardian reported 2026 – podcast",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/24/how-the-guardian-reported-2026-podcast",
+      "date": "2026-12-24",
+      "topic": "AI"
+    },
     {
       "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
       "source": "IEEE Spectrum",
@@ -80,37 +136,9 @@
       "topic": "AI"
     },
     {
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "date": "2026-12-23",
-      "topic": "AI"
-    },
-    {
-      "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-      "date": "2026-12-23",
-      "topic": "AI"
-    },
-    {
-      "title": "Ben Jennings on AI-enabled hacks at Christmas – cartoon",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/ben-jennings-ai-hacks-christmas-cartoon",
-      "date": "2026-12-23",
-      "topic": "AI"
-    },
-    {
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "date": "2026-12-23",
-      "topic": "AI"
-    },
-    {
-      "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "date": "2026-12-23",
       "topic": "AI"
     },
@@ -118,6 +146,13 @@
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "date": "2026-12-23",
+      "topic": "AI"
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
       "date": "2026-12-23",
       "topic": "AI"
     },
@@ -139,41 +174,6 @@
       "title": "AI’s Next New Thing Could Be an Old Idea",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/recurrent-neural-network",
-      "date": "2026-12-22",
-      "topic": "AI"
-    },
-    {
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "date": "2026-12-22",
-      "topic": "AI"
-    },
-    {
-      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-      "date": "2026-12-22",
-      "topic": "AI"
-    },
-    {
-      "title": "AI in science: 5 existential questions, answered",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "date": "2026-12-22",
-      "topic": "AI"
-    },
-    {
-      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "date": "2026-12-22",
-      "topic": "AI"
-    },
-    {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
       "date": "2026-12-22",
       "topic": "AI"
     },
