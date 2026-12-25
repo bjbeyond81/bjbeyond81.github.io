@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-24T19:30:33Z",
+  "updated": "2026-12-25T12:11:11Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+      "date": "2026-12-25",
+      "topic": "AI"
+    },
+    {
+      "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+      "date": "2026-12-25",
+      "topic": "AI"
+    },
+    {
+      "title": "Experience: I turned myself into a human chatbot",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
+      "date": "2026-12-25",
+      "topic": "AI"
+    },
+    {
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "date": "2026-12-25",
+      "topic": "AI"
+    },
     {
       "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
       "source": "WIRED",
@@ -52,30 +80,9 @@
       "topic": "AI"
     },
     {
-      "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-      "date": "2026-12-24",
-      "topic": "AI"
-    },
-    {
-      "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
-      "date": "2026-12-24",
-      "topic": "AI"
-    },
-    {
-      "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-      "date": "2026-12-24",
-      "topic": "AI"
-    },
-    {
-      "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "date": "2026-12-24",
       "topic": "AI"
     },
@@ -153,13 +160,6 @@
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "date": "2026-12-23",
-      "topic": "AI"
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "date": "2026-12-23",
       "topic": "AI"
     },
