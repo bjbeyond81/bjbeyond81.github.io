@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-25T19:18:22Z",
-  "count": 38,
+  "updated": "2026-12-26T11:39:48Z",
+  "count": 39,
   "articles": [
+    {
+      "id": "sicofanzia",
+      "title": "Sicofanzia, e il metodo che la verifica",
+      "date": "2026-12-25",
+      "dek": "La sicofanzia dell’AI è un assistente che ti dà ragione anche quando sbagli. Phoenix Soulfire è il metodo a cinque prove. Non è il romanzo The Phoenix Experiment.",
+      "lang": "it",
+      "links": [
+        {
+          "platform": "bjbeyond.it",
+          "url": "https://bjbeyond.it/it/sicofanzia/",
+          "date": "2026-12-25"
+        }
+      ],
+      "platforms": [
+        "bjbeyond.it"
+      ]
+    },
     {
       "id": "sycophancy-ai-critica-testo",
       "title": "Sycophancy e scrittura: l’AI sa criticare il tuo testo?",
