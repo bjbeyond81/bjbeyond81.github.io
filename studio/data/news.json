@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-27T11:46:39Z",
+  "updated": "2026-12-27T18:28:53Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "AI-generated words and images require human oversight | Letters",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/27/ai-generated-images-and-words-still-require-human-oversight",
+      "date": "2026-12-27",
+      "topic": "AI detection"
+    },
     {
       "title": "Vibe Printing Is the Future of Manufacturing",
       "source": "WIRED",
@@ -13,6 +20,27 @@
       "title": "It’s Official. I’m a Widget Guy Now",
       "source": "WIRED",
       "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "date": "2026-12-27",
+      "topic": "AI"
+    },
+    {
+      "title": "Britain’s safeguards against AI attacks are too weak | Letters",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
+      "date": "2026-12-27",
+      "topic": "AI"
+    },
+    {
+      "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+      "date": "2026-12-27",
+      "topic": "AI"
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
       "date": "2026-12-27",
       "topic": "AI"
     },
@@ -38,30 +66,9 @@
       "topic": "AI"
     },
     {
-      "title": "If AI is so good, why is no one using it? | Eduardo Porter",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-      "date": "2026-12-26",
-      "topic": "AI"
-    },
-    {
       "title": "The year the big tech backlash got real",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
-      "date": "2026-12-26",
-      "topic": "AI"
-    },
-    {
-      "title": "Cash for cachet: tech bros are buying their way into fashion and film",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
-      "date": "2026-12-26",
-      "topic": "AI"
-    },
-    {
-      "title": "Year in Patriarchy: Outrageous lobster salads, elusive Epstein files, and widespread misogynymaxxing | Arwa Mahdawi",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/26/2026-year-in-patriarchy",
       "date": "2026-12-26",
       "topic": "AI"
     },
@@ -118,13 +125,6 @@
       "title": "The night sky is not your server farm",
       "source": "The Verge",
       "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "date": "2026-12-24",
-      "topic": "AI"
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "date": "2026-12-24",
       "topic": "AI"
     },
