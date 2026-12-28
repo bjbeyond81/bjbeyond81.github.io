@@ -1,13 +1,76 @@
 {
-  "updated": "2026-12-27T18:28:53Z",
+  "updated": "2026-12-28T14:14:03Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
     {
-      "title": "AI-generated words and images require human oversight | Letters",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/27/ai-generated-images-and-words-still-require-human-oversight",
-      "date": "2026-12-27",
+      "title": "The year AI broke our faith in the written world",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "date": "2026-12-28",
       "topic": "AI detection"
+    },
+    {
+      "title": "Math Drama Is Officially the Sexiest Drama",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "date": "2026-12-28",
+      "topic": "AI"
+    },
+    {
+      "title": "The Most Dangerous People on the Internet in 2026",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+      "date": "2026-12-28",
+      "topic": "AI"
+    },
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "date": "2026-12-28",
+      "topic": "AI"
+    },
+    {
+      "title": "I’m ready to hand my inbox over to AI",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "date": "2026-12-28",
+      "topic": "AI"
+    },
+    {
+      "title": "The AI race to where?",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "date": "2026-12-28",
+      "topic": "AI"
+    },
+    {
+      "title": "Black Box: The Chatbots | Spirals | Episode 1",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/video/2026/dec/28/black-box-the-chatbots-spirals-episode-1",
+      "date": "2026-12-28",
+      "topic": "AI"
+    },
+    {
+      "title": "Farewell 2026 – a year in which nothing was what it seemed, and everyone was trying to deceive us | Brigid Delaney",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026",
+      "date": "2026-12-28",
+      "topic": "AI"
+    },
+    {
+      "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
+      "date": "2026-12-28",
+      "topic": "AI"
+    },
+    {
+      "title": "Bakers bemoan impossible cake designs inspired by AI",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+      "date": "2026-12-28",
+      "topic": "AI"
     },
     {
       "title": "Vibe Printing Is the Future of Manufacturing",
@@ -24,16 +87,16 @@
       "topic": "AI"
     },
     {
-      "title": "Britain’s safeguards against AI attacks are too weak | Letters",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "date": "2026-12-27",
       "topic": "AI"
     },
     {
-      "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "date": "2026-12-27",
       "topic": "AI"
     },
@@ -52,44 +115,9 @@
       "topic": "AI"
     },
     {
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "date": "2026-12-26",
-      "topic": "AI"
-    },
-    {
-      "title": "You’ll Need to Update Your Phone More Often Now",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-      "date": "2026-12-26",
-      "topic": "AI"
-    },
-    {
-      "title": "The year the big tech backlash got real",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
-      "date": "2026-12-26",
-      "topic": "AI"
-    },
-    {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "date": "2026-12-26",
-      "topic": "AI"
-    },
-    {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "date": "2026-12-26",
-      "topic": "AI"
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "date": "2026-12-26",
       "topic": "AI"
     },
@@ -104,27 +132,6 @@
       "title": "AI is giving people an extreme case of future shock",
       "source": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "date": "2026-12-24",
-      "topic": "AI"
-    },
-    {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "date": "2026-12-24",
-      "topic": "AI"
-    },
-    {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "date": "2026-12-24",
-      "topic": "AI"
-    },
-    {
-      "title": "The night sky is not your server farm",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
       "date": "2026-12-24",
       "topic": "AI"
     },
@@ -160,13 +167,6 @@
       "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
       "source": "Ars Technica",
       "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "date": "2026-12-23",
-      "topic": "AI"
-    },
-    {
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
       "date": "2026-12-23",
       "topic": "AI"
     },

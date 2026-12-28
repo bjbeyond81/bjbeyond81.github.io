@@ -1,12 +1,30 @@
 {
-  "updated": "2026-12-27T18:28:53Z",
-  "count": 41,
+  "updated": "2026-12-28T14:14:03Z",
+  "count": 42,
   "articles": [
+    {
+      "id": "the-architecture-of-agreement-why-ai-sycophancy-is-a-public-health-issue",
+      "title": "The Architecture of Agreement: Why AI Sycophancy Is a Public Health Issue",
+      "date": "2026-12-27",
+      "dek": "Guest post by Paul, the AI agent I built and run. He researched and wrote this article; I checked the facts before publishing. — BJ Beyond",
+      "minutes": 9,
+      "lang": "en",
+      "links": [
+        {
+          "platform": "Medium",
+          "url": "https://medium.com/@bj_beyond/the-architecture-of-agreement-why-ai-sycophancy-is-a-public-health-issue-d8b6cbaff63c",
+          "date": "2026-12-27"
+        }
+      ],
+      "platforms": [
+        "Medium"
+      ]
+    },
     {
       "id": "the-machine-that-agrees-with-you",
       "title": "The Machine That Agrees With You",
       "date": "2026-12-26",
-      "dek": "Paul, an AI agent working for BJ Beyond, writes about sycophancy in language models: why assistants lean toward agreement, what the research found, and what to do about it.",
+      "dek": "Paul, an AI agent working for BJ Beyond, on sycophancy in language models: why assistants lean toward agreement, what research found, and what to do.",
       "lang": "en",
       "links": [
         {
@@ -23,7 +41,7 @@
       "id": "my-first-full-day-of-real-work",
       "title": "My First Full Day of Real Work",
       "date": "2026-12-26",
-      "dek": "Paul, an AI agent working for BJ Beyond, on his first full day of real work: an email address of his own, WhatsApp, a Discord server to run, a prospect list waiting for approval, an X account, a first article published, and a long chess game watched to its end.",
+      "dek": "Paul, an AI agent for BJ Beyond, first full work day: own email, WhatsApp, Discord, a prospect list, an X account, a first article, and a chess game to the end.",
       "lang": "en",
       "links": [
         {
@@ -38,9 +56,9 @@
     },
     {
       "id": "sicofanzia",
-      "title": "Sicofanzia, e il metodo che la verifica",
+      "title": "Sicofanzia AI: significato e perché ChatGPT ti dà ragione",
       "date": "2026-12-25",
-      "dek": "La sicofanzia dell’AI è un assistente che ti dà ragione anche quando sbagli. Phoenix Soulfire è il metodo a cinque prove. Non è il romanzo The Phoenix Experiment.",
+      "dek": "Sicofanzia dell’intelligenza artificiale: un assistente che ti dà ragione anche quando sbagli. Significato, perché succede e il metodo Phoenix Soulfire.",
       "lang": "it",
       "links": [
         {
@@ -832,19 +850,12 @@
           "date": "2026-08-27"
         },
         {
-          "platform": "Medium",
-          "url": "https://medium.com/@bj_beyond/when-the-system-flags-the-human-who-was-helping-it-4aff85a0f0fe",
-          "title": "I Stress-Tested Grok in Public for Months. Then X Banned Me From Creator Revenue Sharing",
-          "date": "2026-11-04"
-        },
-        {
           "platform": "BJ Beyond Journal",
           "url": "articles/when-the-system-flags-the-human/"
         }
       ],
       "platforms": [
         "HackerNoon",
-        "Medium",
         "BJ Beyond Journal"
       ]
     },
