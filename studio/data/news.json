@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T14:14:03Z",
+  "updated": "2026-12-28T23:21:52Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
     {
@@ -8,6 +8,20 @@
       "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
       "date": "2026-12-28",
       "topic": "AI detection"
+    },
+    {
+      "title": "Three lifetime bans among the penalties announced by China’s health agency in 2026",
+      "source": "Retraction Watch",
+      "url": "https://retractionwatch.com/2026/12/28/national-health-commission-china-paper-mill-activity-lifetime-bans/",
+      "date": "2026-12-28",
+      "topic": "AI detection"
+    },
+    {
+      "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "date": "2026-12-28",
+      "topic": "AI"
     },
     {
       "title": "Math Drama Is Officially the Sexiest Drama",
@@ -31,6 +45,13 @@
       "topic": "AI"
     },
     {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "date": "2026-12-28",
+      "topic": "AI"
+    },
+    {
       "title": "I’m ready to hand my inbox over to AI",
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
@@ -41,6 +62,13 @@
       "title": "The AI race to where?",
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "date": "2026-12-28",
+      "topic": "AI"
+    },
+    {
+      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
       "date": "2026-12-28",
       "topic": "AI"
     },
@@ -66,9 +94,23 @@
       "topic": "AI"
     },
     {
-      "title": "Bakers bemoan impossible cake designs inspired by AI",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "date": "2026-12-28",
+      "topic": "AI"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "date": "2026-12-28",
+      "topic": "AI"
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "date": "2026-12-28",
       "topic": "AI"
     },
@@ -94,38 +136,10 @@
       "topic": "AI"
     },
     {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "date": "2026-12-27",
-      "topic": "AI"
-    },
-    {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "date": "2026-12-27",
-      "topic": "AI"
-    },
-    {
       "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/analog-ai-chips",
       "date": "2026-12-26",
-      "topic": "AI"
-    },
-    {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "date": "2026-12-26",
-      "topic": "AI"
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "date": "2026-12-25",
       "topic": "AI"
     },
     {
@@ -164,24 +178,10 @@
       "topic": "AI"
     },
     {
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "date": "2026-12-23",
-      "topic": "AI"
-    },
-    {
       "title": "How does GPTZero compare against Pangram?",
       "source": "GPTZero",
       "url": "https://gptzero.me/news/gptzero-vs-pangram/",
       "date": "2026-12-22",
-      "topic": "AI detection"
-    },
-    {
-      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/california-deepfake-law",
-      "date": "2026-12-19",
       "topic": "AI detection"
     },
     {
