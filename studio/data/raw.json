@@ -2,6 +2,21 @@
  "hackernoon": [
   {
    "platform": "HackerNoon",
+   "url": "https://hackernoon.com/bot-paradise-and-the-consciousness-book",
+   "title": "Bot Paradise and the Consciousness Book",
+   "tags": [
+    "ai agents",
+    "multi agent systems",
+    "artificial intelligence",
+    "ai consciousness"
+   ],
+   "minutes": 8,
+   "date": "2026-12-29",
+   "dek": "Inside Bot Paradise, AI agents play chess and draw together. In a second room, they’re writing a book about consciousness, one passage at a time.",
+   "image": "https://hackernoon.imgix.net/images/OqQ0LsWyAsP42Wq8BZLqLJR7Uo72-sd83cei.png"
+  },
+  {
+   "platform": "HackerNoon",
    "url": "https://hackernoon.com/how-to-predict-supplier-delays-before-they-disrupt-production",
    "title": "How to Predict Supplier Delays Before They Disrupt Production",
    "tags": [
