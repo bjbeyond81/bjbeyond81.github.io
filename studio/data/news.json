@@ -1,13 +1,69 @@
 {
-  "updated": "2026-12-28T23:21:52Z",
+  "updated": "2026-12-29T13:29:57Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
     {
-      "title": "The year AI broke our faith in the written world",
+      "title": "Get Ready for AI in Your Brain",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "date": "2026-12-29",
+      "topic": "AI"
+    },
+    {
+      "title": "The Worst Hacks of 2026",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "date": "2026-12-29",
+      "topic": "AI"
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
       "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "date": "2026-12-28",
-      "topic": "AI detection"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "date": "2026-12-29",
+      "topic": "AI"
+    },
+    {
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "date": "2026-12-29",
+      "topic": "AI"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "date": "2026-12-29",
+      "topic": "AI"
+    },
+    {
+      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "date": "2026-12-29",
+      "topic": "AI"
+    },
+    {
+      "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+      "date": "2026-12-29",
+      "topic": "AI"
+    },
+    {
+      "title": "‘Probability’ was everywhere in 2026. How do you turn it off? – Stateside with Kai and Carter",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/video/2026/dec/29/probability-algorithms-prediction-markets-stateside-podcast",
+      "date": "2026-12-29",
+      "topic": "AI"
+    },
+    {
+      "title": "Black Box: The Chatbots | 14 days | Ep 2 – podcast",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/29/black-box-the-chatbots-14-days-podcast",
+      "date": "2026-12-29",
+      "topic": "AI"
     },
     {
       "title": "Three lifetime bans among the penalties announced by China’s health agency in 2026",
@@ -52,48 +108,6 @@
       "topic": "AI"
     },
     {
-      "title": "I’m ready to hand my inbox over to AI",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "date": "2026-12-28",
-      "topic": "AI"
-    },
-    {
-      "title": "The AI race to where?",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "date": "2026-12-28",
-      "topic": "AI"
-    },
-    {
-      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-      "date": "2026-12-28",
-      "topic": "AI"
-    },
-    {
-      "title": "Black Box: The Chatbots | Spirals | Episode 1",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/video/2026/dec/28/black-box-the-chatbots-spirals-episode-1",
-      "date": "2026-12-28",
-      "topic": "AI"
-    },
-    {
-      "title": "Farewell 2026 – a year in which nothing was what it seemed, and everyone was trying to deceive us | Brigid Delaney",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026",
-      "date": "2026-12-28",
-      "topic": "AI"
-    },
-    {
-      "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
-      "date": "2026-12-28",
-      "topic": "AI"
-    },
-    {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
@@ -112,20 +126,6 @@
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "date": "2026-12-28",
-      "topic": "AI"
-    },
-    {
-      "title": "Vibe Printing Is the Future of Manufacturing",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-      "date": "2026-12-27",
-      "topic": "AI"
-    },
-    {
-      "title": "It’s Official. I’m a Widget Guy Now",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "date": "2026-12-27",
       "topic": "AI"
     },
     {
