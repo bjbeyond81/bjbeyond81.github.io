@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-30T12:49:07Z",
+  "updated": "2026-12-30T20:14:01Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "Top Tech 2027",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+      "date": "2026-12-30",
+      "topic": "AI"
+    },
     {
       "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
       "source": "IEEE Spectrum",
@@ -13,6 +20,20 @@
       "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
       "source": "WIRED",
       "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "date": "2026-12-30",
+      "topic": "AI"
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "date": "2026-12-30",
+      "topic": "AI"
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
       "date": "2026-12-30",
       "topic": "AI"
     },
@@ -31,30 +52,37 @@
       "topic": "AI"
     },
     {
-      "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
       "date": "2026-12-30",
       "topic": "AI"
     },
     {
-      "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
+      "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
       "date": "2026-12-30",
       "topic": "AI"
     },
     {
-      "title": "AI agents could be tasked with running disinformation drives, experts warn",
+      "title": "Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/30/british-public-predictions-2026-bleakly-predictable",
       "date": "2026-12-30",
       "topic": "AI"
     },
     {
-      "title": "How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories",
+      "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+      "date": "2026-12-30",
+      "topic": "AI"
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
       "date": "2026-12-30",
       "topic": "AI"
     },
@@ -87,30 +115,9 @@
       "topic": "AI"
     },
     {
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "date": "2026-12-29",
-      "topic": "AI"
-    },
-    {
-      "title": "PlayStation has been training AI on your personal data for months",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "date": "2026-12-29",
-      "topic": "AI"
-    },
-    {
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "date": "2026-12-29",
-      "topic": "AI"
-    },
-    {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "date": "2026-12-29",
       "topic": "AI"
     },
@@ -154,13 +161,6 @@
       "source": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "date": "2026-12-24",
-      "topic": "AI"
-    },
-    {
-      "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
-      "date": "2026-12-23",
       "topic": "AI"
     },
     {
