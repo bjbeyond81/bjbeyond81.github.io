@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-31T13:04:25Z",
+  "updated": "2026-12-31T20:31:36Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "Here’s to a Year of Innovating Interestingly",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/weird-times-in-tech",
+      "date": "2026-12-31",
+      "topic": "AI"
+    },
     {
       "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
       "source": "WIRED",
@@ -24,6 +31,20 @@
       "topic": "AI"
     },
     {
+      "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
+      "date": "2026-12-31",
+      "topic": "AI"
+    },
+    {
+      "title": "Black Box: The Chatbots | Life Raft | Episode 4",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/video/2026/dec/31/black-box-the-chatbots-life-raft-episode-4",
+      "date": "2026-12-31",
+      "topic": "AI"
+    },
+    {
       "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
@@ -38,16 +59,16 @@
       "topic": "AI"
     },
     {
-      "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
+      "title": "AI is coming up with math that even experts find strange",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "date": "2026-12-31",
       "topic": "AI"
     },
     {
-      "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
       "date": "2026-12-31",
       "topic": "AI"
     },
@@ -108,23 +129,9 @@
       "topic": "AI"
     },
     {
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "date": "2026-12-30",
-      "topic": "AI"
-    },
-    {
       "title": "Get Ready for AI in Your Brain",
       "source": "WIRED",
       "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-      "date": "2026-12-29",
-      "topic": "AI"
-    },
-    {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "date": "2026-12-29",
       "topic": "AI"
     },
@@ -147,13 +154,6 @@
       "source": "Ars Technica",
       "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
       "date": "2026-12-28",
-      "topic": "AI"
-    },
-    {
-      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-      "source": "IEEE Spectrum",
-      "url": "https://spectrum.ieee.org/analog-ai-chips",
-      "date": "2026-12-26",
       "topic": "AI"
     },
     {
