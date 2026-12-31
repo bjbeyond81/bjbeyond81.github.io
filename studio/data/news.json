@@ -1,7 +1,56 @@
 {
-  "updated": "2026-12-30T20:14:01Z",
+  "updated": "2026-12-31T13:04:25Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+      "date": "2026-12-31",
+      "topic": "AI"
+    },
+    {
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "date": "2026-12-31",
+      "topic": "AI"
+    },
+    {
+      "title": "2026’s biggest power play",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "date": "2026-12-31",
+      "topic": "AI"
+    },
+    {
+      "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+      "date": "2026-12-31",
+      "topic": "AI"
+    },
+    {
+      "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "date": "2026-12-31",
+      "topic": "AI"
+    },
+    {
+      "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
+      "date": "2026-12-31",
+      "topic": "AI"
+    },
+    {
+      "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+      "date": "2026-12-31",
+      "topic": "AI"
+    },
     {
       "title": "Top Tech 2027",
       "source": "IEEE Spectrum",
@@ -45,41 +94,6 @@
       "topic": "AI"
     },
     {
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "date": "2026-12-30",
-      "topic": "AI"
-    },
-    {
-      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
-      "date": "2026-12-30",
-      "topic": "AI"
-    },
-    {
-      "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
-      "date": "2026-12-30",
-      "topic": "AI"
-    },
-    {
-      "title": "Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/30/british-public-predictions-2026-bleakly-predictable",
-      "date": "2026-12-30",
-      "topic": "AI"
-    },
-    {
-      "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
-      "date": "2026-12-30",
-      "topic": "AI"
-    },
-    {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
@@ -108,13 +122,6 @@
       "topic": "AI"
     },
     {
-      "title": "The Worst Hacks of 2026",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-      "date": "2026-12-29",
-      "topic": "AI"
-    },
-    {
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
@@ -132,13 +139,6 @@
       "title": "Brain-Like Computing Is Coming to Consumers in 2027",
       "source": "IEEE Spectrum",
       "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
-      "date": "2026-12-28",
-      "topic": "AI"
-    },
-    {
-      "title": "Math Drama Is Officially the Sexiest Drama",
-      "source": "WIRED",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
       "date": "2026-12-28",
       "topic": "AI"
     },

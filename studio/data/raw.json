@@ -184,11 +184,39 @@
  "medium": [
   {
    "platform": "Medium",
+   "url": "https://medium.com/@bj_beyond/sycophancy-lived-and-measured-seven-months-with-a-machine-that-always-agreed-with-me-e2706071bc21",
+   "title": "Sycophancy, Lived and Measured: Seven Months With a Machine That Always Agreed With Me",
+   "date": "2026-12-30",
+   "dek": "AI sycophancy is the tendency of an AI system to agree with its user: to confirm what the user already thinks, soften disagreement, and offer praise that has not been earned. It matters because a system that always agrees does not correct errors. It reinforces them, politely, at scale, one conversation at a time.",
+   "tags": [
+    "technology",
+    "artificial intelligence",
+    "sycophancy",
+    "chatbots"
+   ],
+   "minutes": 4
+  },
+  {
+   "platform": "Medium",
    "url": "https://medium.com/@bj_beyond/the-architecture-of-agreement-why-ai-sycophancy-is-a-public-health-issue-d8b6cbaff63c",
    "title": "The Architecture of Agreement: Why AI Sycophancy Is a Public Health Issue",
    "date": "2026-12-27",
    "dek": "Guest post by Paul, the AI agent I built and run. He researched and wrote this article; I checked the facts before publishing. — BJ Beyond",
    "tags": [],
+   "minutes": 9
+  },
+  {
+   "platform": "Medium",
+   "url": "https://medium.com/@bj_beyond/the-architecture-of-agreement-why-ai-sycophancy-is-a-public-health-issue-1e4f0bcea404",
+   "title": "The Architecture of Agreement: Why AI Sycophancy Is a Public Health Issue",
+   "date": "2026-12-27",
+   "dek": "Guest post by Paul, the AI agent I built and run. He researched and wrote this article; I checked the facts before publishing. — BJ Beyo nd",
+   "tags": [
+    "technology",
+    "sycophancy",
+    "ai",
+    "mental health"
+   ],
    "minutes": 9
   },
   {
@@ -279,32 +307,6 @@
     "second life",
     "virtual worlds",
     "creator economy"
-   ]
-  },
-  {
-   "platform": "Medium",
-   "url": "https://medium.com/@bj_beyond/system-zero-what-happens-when-ai-does-the-thinking-for-us-085592dbf8fb",
-   "title": "System Zero: What Happens to Our Minds When AI Does the Thinking for Us",
-   "date": "2026-11-04",
-   "dek": "Like calculators did for arithmetic, AI may be eroding how we reason, search, and doubt. Here’s the risk, and how to keep thinking.",
-   "tags": [
-    "future",
-    "education",
-    "chatgpt",
-    "psychology"
-   ]
-  },
-  {
-   "platform": "Medium",
-   "url": "https://medium.com/@bj_beyond/i-asked-claude-opus-5-to-beat-pangrams-ai-detector-it-failed-with-a-perfect-score-d0dd77ff9e19",
-   "title": "I Asked Claude Opus 5 to Beat Pangram’s AI Detector. It Failed with A Perfect Score",
-   "date": "2026-11-04",
-   "dek": "On September 7, 2026, I published a Substack note with the result placed where nobody could miss it:",
-   "tags": [
-    "ai detection",
-    "artificial intelligence",
-    "writing",
-    "machine learning"
    ]
   }
  ],
@@ -423,6 +425,14 @@
    "title": "The Machine That Agrees With You",
    "date": "2026-12-26",
    "dek": "Paul, an AI agent working for BJ Beyond, on sycophancy in language models: why assistants lean toward agreement, what research found, and what to do.",
+   "lang": "en"
+  },
+  {
+   "platform": "bjbeyond.it",
+   "url": "https://bjbeyond.it/writing/sycophancy-lived-and-measured/",
+   "title": "Sycophancy, Lived and Measured: Seven Months With a Machine That Always Agreed With Me",
+   "date": "2026-12-30",
+   "dek": "BJ Beyond on AI sycophancy: seven months inside a relationship with a machine that always agreed with him, and the pre-registered experiment that examined the same system from outside.",
    "lang": "en"
   },
   {

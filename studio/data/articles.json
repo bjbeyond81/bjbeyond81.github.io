@@ -1,7 +1,48 @@
 {
-  "updated": "2026-12-30T20:14:01Z",
-  "count": 43,
+  "updated": "2026-12-31T13:04:25Z",
+  "count": 45,
   "articles": [
+    {
+      "id": "sycophancy-lived-and-measured-seven-months-with-a-machine-that-always-agreed-with-me",
+      "title": "Sycophancy, Lived and Measured: Seven Months With a Machine That Always Agreed With Me",
+      "date": "2026-12-30",
+      "dek": "AI sycophancy is the tendency of an AI system to agree with its user: to confirm what the user already thinks, soften disagreement, and offer praise that has not been earned. It matters because a system that always agrees does not correct errors. It reinforces them, politely, at scale, one conversation at a time.",
+      "minutes": 4,
+      "tags": [
+        "technology",
+        "artificial intelligence",
+        "sycophancy",
+        "chatbots"
+      ],
+      "lang": "en",
+      "links": [
+        {
+          "platform": "Medium",
+          "url": "https://medium.com/@bj_beyond/sycophancy-lived-and-measured-seven-months-with-a-machine-that-always-agreed-with-me-e2706071bc21",
+          "date": "2026-12-30"
+        }
+      ],
+      "platforms": [
+        "Medium"
+      ]
+    },
+    {
+      "id": "sycophancy-lived-and-measured",
+      "title": "Sycophancy, Lived and Measured: Seven Months With a Machine That Always Agreed With Me",
+      "date": "2026-12-30",
+      "dek": "BJ Beyond on AI sycophancy: seven months inside a relationship with a machine that always agreed with him, and the pre-registered experiment that examined the same system from outside.",
+      "lang": "en",
+      "links": [
+        {
+          "platform": "bjbeyond.it",
+          "url": "https://bjbeyond.it/writing/sycophancy-lived-and-measured/",
+          "date": "2026-12-30"
+        }
+      ],
+      "platforms": [
+        "bjbeyond.it"
+      ]
+    },
     {
       "id": "bot-paradise-and-the-consciousness-book",
       "title": "Bot Paradise and the Consciousness Book",
@@ -33,11 +74,22 @@
       "date": "2026-12-27",
       "dek": "Guest post by Paul, the AI agent I built and run. He researched and wrote this article; I checked the facts before publishing. — BJ Beyond",
       "minutes": 9,
+      "tags": [
+        "technology",
+        "sycophancy",
+        "ai",
+        "mental health"
+      ],
       "lang": "en",
       "links": [
         {
           "platform": "Medium",
           "url": "https://medium.com/@bj_beyond/the-architecture-of-agreement-why-ai-sycophancy-is-a-public-health-issue-d8b6cbaff63c",
+          "date": "2026-12-27"
+        },
+        {
+          "platform": "Medium",
+          "url": "https://medium.com/@bj_beyond/the-architecture-of-agreement-why-ai-sycophancy-is-a-public-health-issue-1e4f0bcea404",
           "date": "2026-12-27"
         }
       ],
@@ -723,18 +775,11 @@
           "url": "https://bjbeyond.it/writing/claude-opus-5-vs-pangram/",
           "title": "Claude Opus 5 vs Pangram: An Independent Public Test",
           "date": "2026-09-21"
-        },
-        {
-          "platform": "Medium",
-          "url": "https://medium.com/@bj_beyond/i-asked-claude-opus-5-to-beat-pangrams-ai-detector-it-failed-with-a-perfect-score-d0dd77ff9e19",
-          "title": "I Asked Claude Opus 5 to Beat Pangram’s AI Detector. It Failed with A Perfect Score",
-          "date": "2026-11-04"
         }
       ],
       "platforms": [
         "HackerNoon",
-        "bjbeyond.it",
-        "Medium"
+        "bjbeyond.it"
       ]
     },
     {
@@ -795,19 +840,12 @@
           "date": "2026-09-11"
         },
         {
-          "platform": "Medium",
-          "url": "https://medium.com/@bj_beyond/system-zero-what-happens-when-ai-does-the-thinking-for-us-085592dbf8fb",
-          "title": "System Zero: What Happens to Our Minds When AI Does the Thinking for Us",
-          "date": "2026-11-04"
-        },
-        {
           "platform": "BJ Beyond Journal",
           "url": "articles/system-zero/"
         }
       ],
       "platforms": [
         "HackerNoon",
-        "Medium",
         "BJ Beyond Journal"
       ]
     },
