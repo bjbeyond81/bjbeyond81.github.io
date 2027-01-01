@@ -184,6 +184,15 @@
  "medium": [
   {
    "platform": "Medium",
+   "url": "https://medium.com/@bj_beyond/i-am-the-phoenix-hackernoon-69995176930f",
+   "title": "I Am the Phoenix | HackerNoon",
+   "date": "2027-01-01",
+   "dek": "Originally published on HackerNoon.",
+   "tags": [],
+   "minutes": 4
+  },
+  {
+   "platform": "Medium",
    "url": "https://medium.com/@bj_beyond/pressing-enter-doesnt-make-you-a-creator-hackernoon-dbfd3b25fcbe",
    "title": "Pressing Enter Doesn’t Make You a Creator | HackerNoon",
    "date": "2026-12-31",
@@ -285,20 +294,6 @@
     "ai"
    ],
    "minutes": 2
-  },
-  {
-   "platform": "Medium",
-   "url": "https://medium.com/@bj_beyond/i-typed-my-name-to-grok-it-sent-me-a-phoenix-i-never-asked-for-2c6bf5c1e7e3",
-   "title": "I Typed My Name to Grok. It Sent Me a Phoenix I Never Asked For.",
-   "date": "2026-11-10",
-   "dek": "Cover background: the image Grok attached to its reply to “@grok bj beyond”, posted by @grok on 7 November 2026 ( source ). Text overlay mine.",
-   "tags": [
-    "technology",
-    "experiment",
-    "artificial intelligence",
-    "ai"
-   ],
-   "minutes": 10
   }
  ],
  "substack": [

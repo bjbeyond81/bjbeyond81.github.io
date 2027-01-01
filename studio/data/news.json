@@ -1,11 +1,18 @@
 {
-  "updated": "2027-01-01T13:38:12Z",
+  "updated": "2027-01-01T20:51:25Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
     {
       "title": "Physical AI’s big year came with warning signs of a possible slowdown",
       "source": "Ars Technica",
       "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "date": "2027-01-01",
+      "topic": "AI"
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
       "date": "2027-01-01",
       "topic": "AI"
     },
@@ -17,30 +24,37 @@
       "topic": "AI"
     },
     {
-      "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+      "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
       "date": "2027-01-01",
       "topic": "AI"
     },
     {
-      "title": "US school group that educates children using AI prepares to open London branch",
+      "title": "CT scans on asymptomatic patients are not the best use of resources | Letter",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+      "url": "https://www.theguardian.com/science/2027/jan/01/ct-scans-on-asymptomatic-patients-are-not-the-best-use-of-resources",
       "date": "2027-01-01",
       "topic": "AI"
     },
     {
-      "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
+      "title": "Inside the lobbying war over the US AI laws",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
       "date": "2027-01-01",
       "topic": "AI"
     },
     {
-      "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+      "title": "Martin Rowson on new year 2027 – cartoon",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+      "url": "https://www.theguardian.com/commentisfree/picture/2027/jan/01/martin-rowson-on-new-year-2027-geopolitical-shocks-domestic-crises-cartoon",
+      "date": "2027-01-01",
+      "topic": "AI"
+    },
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
       "date": "2027-01-01",
       "topic": "AI"
     },
@@ -115,23 +129,9 @@
       "topic": "AI"
     },
     {
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "date": "2026-12-30",
-      "topic": "AI"
-    },
-    {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "date": "2026-12-30",
-      "topic": "AI"
-    },
-    {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "date": "2026-12-30",
       "topic": "AI"
     },

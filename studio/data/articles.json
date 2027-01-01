@@ -1,7 +1,25 @@
 {
-  "updated": "2027-01-01T13:38:12Z",
-  "count": 47,
+  "updated": "2027-01-01T20:51:25Z",
+  "count": 48,
   "articles": [
+    {
+      "id": "i-am-the-phoenix-hackernoon",
+      "title": "I Am the Phoenix | HackerNoon",
+      "date": "2027-01-01",
+      "dek": "Originally published on HackerNoon.",
+      "minutes": 4,
+      "lang": "en",
+      "links": [
+        {
+          "platform": "Medium",
+          "url": "https://medium.com/@bj_beyond/i-am-the-phoenix-hackernoon-69995176930f",
+          "date": "2027-01-01"
+        }
+      ],
+      "platforms": [
+        "Medium"
+      ]
+    },
     {
       "id": "pressing-enter-doesnt-make-you-a-creator-hackernoon",
       "title": "Pressing Enter Doesn’t Make You a Creator | HackerNoon",
@@ -583,16 +601,10 @@
           "platform": "HackerNoon",
           "url": "https://hackernoon.com/i-typed-my-name-to-grok-it-sent-me-a-phoenix-i-never-asked-for",
           "date": "2026-11-10"
-        },
-        {
-          "platform": "Medium",
-          "url": "https://medium.com/@bj_beyond/i-typed-my-name-to-grok-it-sent-me-a-phoenix-i-never-asked-for-2c6bf5c1e7e3",
-          "date": "2026-11-10"
         }
       ],
       "platforms": [
-        "HackerNoon",
-        "Medium"
+        "HackerNoon"
       ],
       "note": "Published November 10, 2026 on HackerNoon · Featured as a HackerNoon top story on November 10, 2026",
       "note_links": [
