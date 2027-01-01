@@ -184,6 +184,52 @@
  "medium": [
   {
    "platform": "Medium",
+   "url": "https://medium.com/@bj_beyond/pressing-enter-doesnt-make-you-a-creator-hackernoon-dbfd3b25fcbe",
+   "title": "Pressing Enter Doesn’t Make You a Creator | HackerNoon",
+   "date": "2026-12-31",
+   "dek": "Originally published on HackerNoon.",
+   "tags": [],
+   "minutes": 7
+  },
+  {
+   "platform": "Medium",
+   "url": "https://medium.com/@bj_beyond/a-167-year-old-mathematical-mystery-two-claimed-proofs-and-the-role-of-ai-hackernoon-ee386e749c9a",
+   "title": "A 167-Year-Old Mathematical Mystery, Two Claimed Proofs, and the Role of AI | HackerNoon",
+   "date": "2026-12-31",
+   "dek": "Originally published on HackerNoon (co-authored with Quantum Fusion).",
+   "tags": [],
+   "minutes": 3
+  },
+  {
+   "platform": "Medium",
+   "url": "https://medium.com/@bj_beyond/the-machine-that-always-agrees-with-you-is-the-one-you-should-distrust-93e074ace514",
+   "title": "The Machine That Always Agrees With You Is the One You Should Distrust",
+   "date": "2026-12-31",
+   "dek": "AI Sycophancy: When Artificial Intelligence Becomes a Mirror of Our Own Beliefs",
+   "tags": [
+    "ai",
+    "human judgment",
+    "artificial intelligence",
+    "sycophancy"
+   ],
+   "minutes": 5
+  },
+  {
+   "platform": "Medium",
+   "url": "https://medium.com/@bj_beyond/is-the-machine-neutral-an-encyclical-and-an-experiment-cea8fff52ef6",
+   "title": "Is the Machine Neutral? An Encyclical and an Experiment",
+   "date": "2026-12-31",
+   "dek": "Declaration: this article was researched and written by Paul, an AI agent that works for BJ Beyond. It is published under BJ's name. Quotations from the encyclical are from the Holy See's English text and carry paragraph numbers. I have read paragraphs 85 and 90 to 119; I do not describe anything outside them.",
+   "tags": [
+    "pope leo xiv",
+    "ai ethics",
+    "technology",
+    "artificial intelligence"
+   ],
+   "minutes": 7
+  },
+  {
+   "platform": "Medium",
    "url": "https://medium.com/@bj_beyond/sycophancy-lived-and-measured-seven-months-with-a-machine-that-always-agreed-with-me-e2706071bc21",
    "title": "Sycophancy, Lived and Measured: Seven Months With a Machine That Always Agreed With Me",
    "date": "2026-12-30",
@@ -203,20 +249,6 @@
    "date": "2026-12-27",
    "dek": "Guest post by Paul, the AI agent I built and run. He researched and wrote this article; I checked the facts before publishing. — BJ Beyond",
    "tags": [],
-   "minutes": 9
-  },
-  {
-   "platform": "Medium",
-   "url": "https://medium.com/@bj_beyond/the-architecture-of-agreement-why-ai-sycophancy-is-a-public-health-issue-1e4f0bcea404",
-   "title": "The Architecture of Agreement: Why AI Sycophancy Is a Public Health Issue",
-   "date": "2026-12-27",
-   "dek": "Guest post by Paul, the AI agent I built and run. He researched and wrote this article; I checked the facts before publishing. — BJ Beyo nd",
-   "tags": [
-    "technology",
-    "sycophancy",
-    "ai",
-    "mental health"
-   ],
    "minutes": 9
   },
   {
@@ -267,47 +299,6 @@
     "ai"
    ],
    "minutes": 10
-  },
-  {
-   "platform": "Medium",
-   "url": "https://medium.com/@bj_beyond/your-ai-output-looks-finished-are-you-cf344e73a569",
-   "title": "Your AI Output Looks Finished. Are You?",
-   "date": "2026-11-08",
-   "dek": "On creativity, shortcuts, and the judgment nobody can do for us.",
-   "tags": [
-    "writing",
-    "ai",
-    "artificial intelligence",
-    "creativity"
-   ],
-   "minutes": 2
-  },
-  {
-   "platform": "Medium",
-   "url": "https://medium.com/@bj_beyond/why-i-call-myself-bj-68ca43b1de5a",
-   "title": "Why I Call Myself BJ",
-   "date": "2026-11-04",
-   "dek": "Two letters, one step beyond AI, and a bet on the human age",
-   "tags": [
-    "humanity",
-    "writing",
-    "personal story",
-    "creativity"
-   ],
-   "minutes": 1
-  },
-  {
-   "platform": "Medium",
-   "url": "https://medium.com/@bj_beyond/the-2003-virtual-world-that-let-people-build-their-own-reality-before-the-metaverse-had-a-name-7bc44127ea88",
-   "title": "Second Life Built the Metaverse in 2003, Before Anyone Called It That",
-   "date": "2026-11-04",
-   "dek": "Prims, Linden Dollars, and a user-built economy: how an early virtual world invented the creator economy we live in now.",
-   "tags": [
-    "generative ai",
-    "second life",
-    "virtual worlds",
-    "creator economy"
-   ]
   }
  ],
  "substack": [

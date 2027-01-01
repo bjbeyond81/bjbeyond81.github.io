@@ -1,7 +1,49 @@
 {
-  "updated": "2026-12-31T20:31:36Z",
+  "updated": "2027-01-01T13:38:12Z",
   "note": "External headlines from publishers' official RSS/Atom feeds. Title, source name, date and link only; no descriptions, snippets or images. Headlines belong to their publishers.",
   "items": [
+    {
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "date": "2027-01-01",
+      "topic": "AI"
+    },
+    {
+      "title": "Meet the new tech laws of 2027",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "date": "2027-01-01",
+      "topic": "AI"
+    },
+    {
+      "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
+      "date": "2027-01-01",
+      "topic": "AI"
+    },
+    {
+      "title": "US school group that educates children using AI prepares to open London branch",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+      "date": "2027-01-01",
+      "topic": "AI"
+    },
+    {
+      "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
+      "date": "2027-01-01",
+      "topic": "AI"
+    },
+    {
+      "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+      "date": "2027-01-01",
+      "topic": "AI"
+    },
     {
       "title": "Here’s to a Year of Innovating Interestingly",
       "source": "IEEE Spectrum",
@@ -27,34 +69,6 @@
       "title": "2026’s biggest power play",
       "source": "The Verge",
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "date": "2026-12-31",
-      "topic": "AI"
-    },
-    {
-      "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
-      "date": "2026-12-31",
-      "topic": "AI"
-    },
-    {
-      "title": "Black Box: The Chatbots | Life Raft | Episode 4",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/video/2026/dec/31/black-box-the-chatbots-life-raft-episode-4",
-      "date": "2026-12-31",
-      "topic": "AI"
-    },
-    {
-      "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
-      "date": "2026-12-31",
-      "topic": "AI"
-    },
-    {
-      "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
       "date": "2026-12-31",
       "topic": "AI"
     },
@@ -104,13 +118,6 @@
       "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "date": "2026-12-30",
-      "topic": "AI"
-    },
-    {
-      "title": "The year AI hacked it all",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
       "date": "2026-12-30",
       "topic": "AI"
     },
@@ -167,13 +174,6 @@
       "title": "See the data behind our investigation of deaths at the border",
       "source": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "date": "2026-12-23",
-      "topic": "AI"
-    },
-    {
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
       "date": "2026-12-23",
       "topic": "AI"
     },

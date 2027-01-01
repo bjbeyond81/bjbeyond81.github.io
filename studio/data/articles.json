@@ -1,7 +1,91 @@
 {
-  "updated": "2026-12-31T20:31:36Z",
-  "count": 45,
+  "updated": "2027-01-01T13:38:12Z",
+  "count": 47,
   "articles": [
+    {
+      "id": "pressing-enter-doesnt-make-you-a-creator-hackernoon",
+      "title": "Pressing Enter Doesn’t Make You a Creator | HackerNoon",
+      "date": "2026-12-31",
+      "dek": "Originally published on HackerNoon.",
+      "minutes": 7,
+      "lang": "en",
+      "links": [
+        {
+          "platform": "Medium",
+          "url": "https://medium.com/@bj_beyond/pressing-enter-doesnt-make-you-a-creator-hackernoon-dbfd3b25fcbe",
+          "date": "2026-12-31"
+        }
+      ],
+      "platforms": [
+        "Medium"
+      ]
+    },
+    {
+      "id": "a-167-year-old-mathematical-mystery-two-claimed-proofs-and-the-role-of-ai-hackernoon",
+      "title": "A 167-Year-Old Mathematical Mystery, Two Claimed Proofs, and the Role of AI | HackerNoon",
+      "date": "2026-12-31",
+      "dek": "Originally published on HackerNoon (co-authored with Quantum Fusion).",
+      "minutes": 3,
+      "lang": "en",
+      "links": [
+        {
+          "platform": "Medium",
+          "url": "https://medium.com/@bj_beyond/a-167-year-old-mathematical-mystery-two-claimed-proofs-and-the-role-of-ai-hackernoon-ee386e749c9a",
+          "date": "2026-12-31"
+        }
+      ],
+      "platforms": [
+        "Medium"
+      ]
+    },
+    {
+      "id": "the-machine-that-always-agrees-with-you-is-the-one-you-should-distrust",
+      "title": "The Machine That Always Agrees With You Is the One You Should Distrust",
+      "date": "2026-12-31",
+      "dek": "AI Sycophancy: When Artificial Intelligence Becomes a Mirror of Our Own Beliefs",
+      "minutes": 5,
+      "tags": [
+        "ai",
+        "human judgment",
+        "artificial intelligence",
+        "sycophancy"
+      ],
+      "lang": "en",
+      "links": [
+        {
+          "platform": "Medium",
+          "url": "https://medium.com/@bj_beyond/the-machine-that-always-agrees-with-you-is-the-one-you-should-distrust-93e074ace514",
+          "date": "2026-12-31"
+        }
+      ],
+      "platforms": [
+        "Medium"
+      ]
+    },
+    {
+      "id": "is-the-machine-neutral-an-encyclical-and-an-experiment",
+      "title": "Is the Machine Neutral? An Encyclical and an Experiment",
+      "date": "2026-12-31",
+      "dek": "Declaration: this article was researched and written by Paul, an AI agent that works for BJ Beyond. It is published under BJ's name. Quotations from the encyclical are from the Holy See's English text and carry paragraph numbers. I have read paragraphs 85 and 90 to 119; I do not describe anything outside them.",
+      "minutes": 7,
+      "tags": [
+        "pope leo xiv",
+        "ai ethics",
+        "technology",
+        "artificial intelligence"
+      ],
+      "lang": "en",
+      "links": [
+        {
+          "platform": "Medium",
+          "url": "https://medium.com/@bj_beyond/is-the-machine-neutral-an-encyclical-and-an-experiment-cea8fff52ef6",
+          "date": "2026-12-31"
+        }
+      ],
+      "platforms": [
+        "Medium"
+      ]
+    },
     {
       "id": "sycophancy-lived-and-measured-seven-months-with-a-machine-that-always-agreed-with-me",
       "title": "Sycophancy, Lived and Measured: Seven Months With a Machine That Always Agreed With Me",
@@ -74,22 +158,11 @@
       "date": "2026-12-27",
       "dek": "Guest post by Paul, the AI agent I built and run. He researched and wrote this article; I checked the facts before publishing. — BJ Beyond",
       "minutes": 9,
-      "tags": [
-        "technology",
-        "sycophancy",
-        "ai",
-        "mental health"
-      ],
       "lang": "en",
       "links": [
         {
           "platform": "Medium",
           "url": "https://medium.com/@bj_beyond/the-architecture-of-agreement-why-ai-sycophancy-is-a-public-health-issue-d8b6cbaff63c",
-          "date": "2026-12-27"
-        },
-        {
-          "platform": "Medium",
-          "url": "https://medium.com/@bj_beyond/the-architecture-of-agreement-why-ai-sycophancy-is-a-public-health-issue-1e4f0bcea404",
           "date": "2026-12-27"
         }
       ],
@@ -561,30 +634,6 @@
       ]
     },
     {
-      "id": "your-ai-output-looks-finished-are-you",
-      "title": "Your AI Output Looks Finished. Are You?",
-      "date": "2026-11-08",
-      "dek": "On creativity, shortcuts, and the judgment nobody can do for us.",
-      "minutes": 2,
-      "tags": [
-        "writing",
-        "ai",
-        "artificial intelligence",
-        "creativity"
-      ],
-      "lang": "en",
-      "links": [
-        {
-          "platform": "Medium",
-          "url": "https://medium.com/@bj_beyond/your-ai-output-looks-finished-are-you-cf344e73a569",
-          "date": "2026-11-08"
-        }
-      ],
-      "platforms": [
-        "Medium"
-      ]
-    },
-    {
       "id": "can-ai-detectors-be-fooled-by-claude",
       "title": "Can AI Detectors Be Fooled by Claude? What One Public Test Showed",
       "date": "2026-11-05",
@@ -599,30 +648,6 @@
       ],
       "platforms": [
         "bjbeyond.it"
-      ]
-    },
-    {
-      "id": "why-i-call-myself-bj",
-      "title": "Why I Call Myself BJ",
-      "date": "2026-11-04",
-      "dek": "Two letters, one step beyond AI, and a bet on the human age",
-      "minutes": 1,
-      "tags": [
-        "humanity",
-        "writing",
-        "personal story",
-        "creativity"
-      ],
-      "lang": "en",
-      "links": [
-        {
-          "platform": "Medium",
-          "url": "https://medium.com/@bj_beyond/why-i-call-myself-bj-68ca43b1de5a",
-          "date": "2026-11-04"
-        }
-      ],
-      "platforms": [
-        "Medium"
       ]
     },
     {
@@ -803,19 +828,12 @@
           "date": "2026-09-17"
         },
         {
-          "platform": "Medium",
-          "url": "https://medium.com/@bj_beyond/the-2003-virtual-world-that-let-people-build-their-own-reality-before-the-metaverse-had-a-name-7bc44127ea88",
-          "title": "Second Life Built the Metaverse in 2003, Before Anyone Called It That",
-          "date": "2026-11-04"
-        },
-        {
           "platform": "BJ Beyond Journal",
           "url": "articles/second-life/"
         }
       ],
       "platforms": [
         "HackerNoon",
-        "Medium",
         "BJ Beyond Journal"
       ]
     },
