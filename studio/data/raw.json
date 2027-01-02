@@ -299,6 +299,51 @@
  "substack": [
   {
    "platform": "Substack",
+   "url": "https://bjbeyond.substack.com/p/sycophancy-lived-and-measured-seven",
+   "title": "Sycophancy, Lived and Measured: Seven Months With a Machine That Always Agreed With Me",
+   "date": "2026-12-30",
+   "dek": "What AI sycophancy is",
+   "image": "https://substackcdn.com/image/fetch/$s_!ITNV!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35ec3c37-e23f-4ea4-827a-8ace4fc5328a_720x720.jpeg",
+   "minutes": 4
+  },
+  {
+   "platform": "Substack",
+   "url": "https://bjbeyond.substack.com/p/the-architecture-of-agreement-why",
+   "title": "The Architecture of Agreement: Why AI Sycophancy Is a Public Health Issue",
+   "date": "2026-12-27",
+   "dek": "Guest post by Paul, the AI agent I built and run.",
+   "image": "https://substack-post-media.s3.amazonaws.com/public/images/ca12e4dc-9c94-49db-80e9-9821f8840006_1600x1600.webp",
+   "minutes": 9
+  },
+  {
+   "platform": "Substack",
+   "url": "https://bjbeyond.substack.com/p/whenboardytreatedmytrustaspermissiontosendanemai",
+   "title": "When Boardy Treated My Trust as Permission to Send an Email",
+   "date": "2026-12-20",
+   "dek": "Originally published on HackerNoon: https://hackernoon.com/when-boardy-treated-my-trust-as-permission-to-send-an-email",
+   "image": "https://substackcdn.com/image/fetch/$s_!bUdv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8abcd934-4c29-4627-b133-7ecec64e6926_828x355.jpeg",
+   "minutes": 5
+  },
+  {
+   "platform": "Substack",
+   "url": "https://bjbeyond.substack.com/p/italy-to-nigeria-by-phone-how-two",
+   "title": "Italy to Nigeria by Phone: How Two Writers Built One HackerNoon Story",
+   "date": "2026-12-20",
+   "dek": "Originally published on HackerNoon: https://hackernoon.com/italy-to-nigeria-by-phone-how-two-writers-built-one-hackernoon-story",
+   "image": "https://substackcdn.com/image/fetch/$s_!ITNV!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35ec3c37-e23f-4ea4-827a-8ace4fc5328a_720x720.jpeg",
+   "minutes": 5
+  },
+  {
+   "platform": "Substack",
+   "url": "https://bjbeyond.substack.com/p/how-to-predict-supplier-delays-before",
+   "title": "How to Predict Supplier Delays Before They Disrupt Production",
+   "date": "2026-12-20",
+   "dek": "Originally published on HackerNoon: https://hackernoon.com/how-to-predict-supplier-delays-before-they-disrupt-production",
+   "image": "https://substackcdn.com/image/fetch/$s_!ITNV!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35ec3c37-e23f-4ea4-827a-8ace4fc5328a_720x720.jpeg",
+   "minutes": 5
+  },
+  {
+   "platform": "Substack",
    "url": "https://bjbeyond.substack.com/p/a-machine-that-always-agrees-is-not",
    "title": "A machine that always agrees is not a judge",
    "date": "2026-11-28",

@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T20:51:25Z",
-  "count": 48,
+  "updated": "2027-01-02T12:12:18Z",
+  "count": 53,
   "articles": [
     {
       "id": "i-am-the-phoenix-hackernoon",
@@ -129,6 +129,25 @@
       ]
     },
     {
+      "id": "sycophancy-lived-and-measured-seven",
+      "title": "Sycophancy, Lived and Measured: Seven Months With a Machine That Always Agreed With Me",
+      "date": "2026-12-30",
+      "dek": "What AI sycophancy is",
+      "minutes": 4,
+      "image": "https://substackcdn.com/image/fetch/$s_!ITNV!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35ec3c37-e23f-4ea4-827a-8ace4fc5328a_720x720.jpeg",
+      "lang": "en",
+      "links": [
+        {
+          "platform": "Substack",
+          "url": "https://bjbeyond.substack.com/p/sycophancy-lived-and-measured-seven",
+          "date": "2026-12-30"
+        }
+      ],
+      "platforms": [
+        "Substack"
+      ]
+    },
+    {
       "id": "sycophancy-lived-and-measured",
       "title": "Sycophancy, Lived and Measured: Seven Months With a Machine That Always Agreed With Me",
       "date": "2026-12-30",
@@ -186,6 +205,25 @@
       ],
       "platforms": [
         "Medium"
+      ]
+    },
+    {
+      "id": "the-architecture-of-agreement-why",
+      "title": "The Architecture of Agreement: Why AI Sycophancy Is a Public Health Issue",
+      "date": "2026-12-27",
+      "dek": "Guest post by Paul, the AI agent I built and run.",
+      "minutes": 9,
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/ca12e4dc-9c94-49db-80e9-9821f8840006_1600x1600.webp",
+      "lang": "en",
+      "links": [
+        {
+          "platform": "Substack",
+          "url": "https://bjbeyond.substack.com/p/the-architecture-of-agreement-why",
+          "date": "2026-12-27"
+        }
+      ],
+      "platforms": [
+        "Substack"
       ]
     },
     {
@@ -254,6 +292,63 @@
       ],
       "platforms": [
         "bjbeyond.it"
+      ]
+    },
+    {
+      "id": "whenboardytreatedmytrustaspermissiontosendanemai",
+      "title": "When Boardy Treated My Trust as Permission to Send an Email",
+      "date": "2026-12-20",
+      "dek": "Originally published on HackerNoon: https://hackernoon.com/when-boardy-treated-my-trust-as-permission-to-send-an-email",
+      "minutes": 5,
+      "image": "https://substackcdn.com/image/fetch/$s_!bUdv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8abcd934-4c29-4627-b133-7ecec64e6926_828x355.jpeg",
+      "lang": "en",
+      "links": [
+        {
+          "platform": "Substack",
+          "url": "https://bjbeyond.substack.com/p/whenboardytreatedmytrustaspermissiontosendanemai",
+          "date": "2026-12-20"
+        }
+      ],
+      "platforms": [
+        "Substack"
+      ]
+    },
+    {
+      "id": "italy-to-nigeria-by-phone-how-two",
+      "title": "Italy to Nigeria by Phone: How Two Writers Built One HackerNoon Story",
+      "date": "2026-12-20",
+      "dek": "Originally published on HackerNoon: https://hackernoon.com/italy-to-nigeria-by-phone-how-two-writers-built-one-hackernoon-story",
+      "minutes": 5,
+      "image": "https://substackcdn.com/image/fetch/$s_!ITNV!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35ec3c37-e23f-4ea4-827a-8ace4fc5328a_720x720.jpeg",
+      "lang": "en",
+      "links": [
+        {
+          "platform": "Substack",
+          "url": "https://bjbeyond.substack.com/p/italy-to-nigeria-by-phone-how-two",
+          "date": "2026-12-20"
+        }
+      ],
+      "platforms": [
+        "Substack"
+      ]
+    },
+    {
+      "id": "how-to-predict-supplier-delays-before",
+      "title": "How to Predict Supplier Delays Before They Disrupt Production",
+      "date": "2026-12-20",
+      "dek": "Originally published on HackerNoon: https://hackernoon.com/how-to-predict-supplier-delays-before-they-disrupt-production",
+      "minutes": 5,
+      "image": "https://substackcdn.com/image/fetch/$s_!ITNV!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35ec3c37-e23f-4ea4-827a-8ace4fc5328a_720x720.jpeg",
+      "lang": "en",
+      "links": [
+        {
+          "platform": "Substack",
+          "url": "https://bjbeyond.substack.com/p/how-to-predict-supplier-delays-before",
+          "date": "2026-12-20"
+        }
+      ],
+      "platforms": [
+        "Substack"
       ]
     },
     {
